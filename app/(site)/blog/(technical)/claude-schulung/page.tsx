@@ -23,14 +23,14 @@ export const metaCustom: BlogMeta = {
 };
 
 const description =
-  "Claude Schulung in zwei Gruppen: Claude, Cowork, Skills, Routinen und Konnektoren für alle, danach Business-Themen und ein Coaching zu Claude Code. Inhalte und Stimmen.";
+  "Claude Schulung in München mit rund 15 Teilnehmern: Claude, Cowork, Skills, Routinen und Konnektoren, dann Business-Gruppe und Coaching zu Claude Code.";
 
 export const metadata: Metadata = {
-  title: "Claude Schulung: Business- und Coder-Gruppe an einem Tag | Bluebatch",
+  title: "Claude Schulung in München: Business- und Coder-Gruppe | Bluebatch",
   description,
   openGraph: {
     title:
-      "Claude Schulung: Was eine Business- und eine Coder-Gruppe an einem Tag gelernt haben",
+      "Claude Schulung in München: Was eine Business- und eine Coder-Gruppe an einem Tag gelernt haben",
     description,
     type: "article",
     locale: "de_DE",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
         url: "/blog/claude-schulung/claude-schulung-dezember-2026.jpg",
         width: 1600,
         height: 901,
-        alt: "Teilnehmer der Claude Schulung arbeiten an Laptops, vorne Max Hänsel von Bluebatch",
+        alt: "Teilnehmer der Claude Schulung in München arbeiten an Laptops, vorne Max Hänsel von Bluebatch",
       },
     ],
   },
@@ -96,16 +96,17 @@ export default function Page() {
     <>
       <BlogHero>
         <BlogHero.Headline>
-          Claude Schulung: Was eine Business- und eine Coder-Gruppe an einem
-          Tag gelernt haben
+          Claude Schulung in München: Was eine Business- und eine Coder-Gruppe
+          an einem Tag gelernt haben
         </BlogHero.Headline>
 
         <GeoSummary>
-          Am 1. Dezember 2026 hat Bluebatch eine Claude Schulung in zwei Gruppen
-          gegeben. Alle Teilnehmer lernten Claude, Cowork, Skills, Routinen,
-          Konnektoren und die Einrichtung kennen. Die Business-Gruppe arbeitete
-          danach an Aufgaben aus dem Büroalltag, die Coder-Gruppe bekam ein
-          intensives Coaching zu Claude Code am eigenen Code.
+          Am 1. Dezember 2026 hat Bluebatch in München eine Claude Schulung für
+          rund 15 Teilnehmer gegeben. Alle lernten Claude, Cowork, Skills,
+          Routinen, Konnektoren und die Einrichtung kennen. Danach arbeiteten
+          etwa 10 Teilnehmer in der Business-Gruppe an Aufgaben aus dem
+          Büroalltag, etwa 5 in der Coder-Gruppe mit Claude Code am eigenen
+          Code.
         </GeoSummary>
 
         <BlogHero.Meta>
@@ -121,7 +122,7 @@ export default function Page() {
 
         <BlogHero.Image
           src="/blog/claude-schulung/claude-schulung-dezember-2026.jpg"
-          alt="Teilnehmer der Claude Schulung arbeiten an Laptops, vorne Max Hänsel von Bluebatch"
+          alt="Teilnehmer der Claude Schulung in München arbeiten an Laptops, vorne Max Hänsel von Bluebatch"
           width={1600}
           height={901}
         />
@@ -132,17 +133,18 @@ export default function Page() {
           <div>
             <Typo.H2 id="schulungstag">Wieder ein Schulungstag</Typo.H2>
             <Typo.Paragraph>
-              Heute hatten wir wieder eine Claude Schulung. Volle Tische,
+              Heute hatten wir wieder eine Claude Schulung, diesmal in
+              München und mit rund 15 Teilnehmern. Volle Tische,
               offene Laptops, und auf dem Bildschirm lief die Uhr für die
               nächste Fallarbeit. Das ist unser Format: wenig Folien, viel
               Arbeiten am eigenen Rechner, und jedes Ergebnis landet als fertige
               Datei im Ordner.
             </Typo.Paragraph>
             <Typo.Paragraph>
-              Diesmal haben wir in zwei Gruppen gearbeitet. Eine
-              Business-Gruppe für alle, die mit Claude Mails, Angebote, Berichte
-              und Recherchen erledigen wollen. Und eine Coder-Gruppe für alle,
-              die selbst programmieren. Die Grundlagen waren für beide gleich,
+              Gearbeitet haben wir in zwei Gruppen. Eine Business-Gruppe mit
+              etwa 10 Leuten, die mit Claude Mails, Angebote, Berichte und
+              Recherchen erledigen wollen. Und eine Coder-Gruppe mit etwa 5
+              Leuten, die selbst programmieren. Die Grundlagen waren für beide gleich,
               die Tiefe danach nicht.
             </Typo.Paragraph>
           </div>
@@ -217,7 +219,7 @@ export default function Page() {
 
             <BlogImage
               src="/blog/claude-schulung/zwei-gruppen.png"
-              alt="Diagramm: Gemeinsamer Start mit Claude, Cowork, Skills, Routinen, Konnektoren und Einrichtung, danach Aufteilung in eine Business-Gruppe und eine Coder-Gruppe mit jeweils eigenen Schwerpunkten"
+              alt="Diagramm: Gemeinsamer Start mit Claude, Cowork, Skills, Routinen, Konnektoren und Einrichtung, danach Aufteilung in eine Business-Gruppe mit etwa 10 und eine Coder-Gruppe mit etwa 5 Personen, jeweils mit eigenen Schwerpunkten"
               width={1200}
               height={675}
             />
@@ -311,9 +313,9 @@ export default function Page() {
                     "Nein. Die Business-Gruppe arbeitet ohne Code an Mails, Dokumenten, Recherchen und Berichten. Die Coder-Gruppe richtet sich an alle, die selbst programmieren und Claude Code im eigenen Projekt einsetzen wollen.",
                 },
                 {
-                  question: "Was kostet eine Claude Schulung bei Bluebatch?",
+                  question: "Wie groß sind die Gruppen in der Claude Schulung?",
                   answer:
-                    "Die Schulung gehört zu unserem Coaching. Paket M kostet 5.000 €, Paket L 10.000 €. Die KI-Kompetenzschulung nach Art. 4 EU AI Act mit Zertifikat ist enthalten.",
+                    "In der Schulung am 1. Dezember 2026 in München waren rund 15 Teilnehmer: etwa 10 in der Business-Gruppe und etwa 5 in der Coder-Gruppe. So blieb in der Coder-Gruppe Zeit für ein Coaching direkt am Code jedes Einzelnen.",
                 },
                 {
                   question: "Ist eine Claude Schulung für Mitarbeiter Pflicht?",
