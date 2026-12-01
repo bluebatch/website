@@ -26,6 +26,10 @@ export const metadata: Metadata = {
   // Generisches Default-Social-Bild (blau-orange, KI-/Workflow-Anmutung) für
   // Seiten ohne eigenes Bild. Einzelne Seiten überschreiben das mit einem
   // titelbezogenen /og-Bild (siehe lib/og.ts).
+  // Bewusst kein twitter-Block: Next.js füllt twitter:image dann pro Seite aus
+  // deren og:image. Ein globales twitter.images hier würde an alle Seiten ohne
+  // eigenes twitter-Feld vererbt, und Teams, Slack und X zeigten dann dieses
+  // Default-Bild statt des Seitenbilds.
   openGraph: {
     type: "website",
     locale: "de_DE",
@@ -37,12 +41,6 @@ export const metadata: Metadata = {
         height: 630,
         alt: "Bluebatch - KI-Agenten und Workflows",
       },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    images: [
-      "/og?title=KI-Agenten,%20Workflows%20%26%20Automatisierung&eyebrow=Bluebatch",
     ],
   },
 };
