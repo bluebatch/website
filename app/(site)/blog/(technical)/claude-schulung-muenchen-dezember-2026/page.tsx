@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import type { BlogTagId } from "@/lib/blog-tags";
 import type { BlogMeta } from "@/lib/meta-custom";
+import type { RewriteSiteConfig } from "@/lib/get-rewrites";
 import Link from "next/link";
 import Typo from "@/components/ui/typo";
 import GeoSummary from "@/components/ui/geo-summary";
@@ -13,11 +14,18 @@ import {
   BlogHero,
 } from "@/components/blog";
 
+// Erst unter /blog/claude-schulung veröffentlicht und so geteilt. Der Slug
+// trägt jetzt Ort und Monat, weil weitere Schulungsberichte folgen.
+export const rewriteSiteConfig: RewriteSiteConfig = {
+  legacyRedirects: ["/blog/claude-schulung"],
+  rewrites: [],
+};
+
 export const metaCustom: BlogMeta = {
-  slug: "claude-schulung",
+  slug: "claude-schulung-muenchen-dezember-2026",
   author: "Max Hänsel",
   date: "2026-12-01",
-  image: "/blog/claude-schulung/claude-schulung-dezember-2026.jpg",
+  image: "/blog/claude-schulung-muenchen-dezember-2026/claude-schulung-dezember-2026.jpg",
   tags: ["ki"] as BlogTagId[],
   publish: true,
 };
@@ -37,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "Bluebatch",
     images: [
       {
-        url: "/blog/claude-schulung/claude-schulung-dezember-2026.jpg",
+        url: "/blog/claude-schulung-muenchen-dezember-2026/claude-schulung-dezember-2026.jpg",
         width: 1600,
         height: 901,
         alt: "Teilnehmer der Claude Schulung in München arbeiten an Laptops, vorne Max Hänsel von Bluebatch",
@@ -45,7 +53,7 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: "/blog/claude-schulung",
+    canonical: "/blog/claude-schulung-muenchen-dezember-2026",
   },
 };
 
@@ -121,7 +129,7 @@ export default function Page() {
         </BlogHero.Meta>
 
         <BlogHero.Image
-          src="/blog/claude-schulung/claude-schulung-dezember-2026.jpg"
+          src="/blog/claude-schulung-muenchen-dezember-2026/claude-schulung-dezember-2026.jpg"
           alt="Teilnehmer der Claude Schulung in München arbeiten an Laptops, vorne Max Hänsel von Bluebatch"
           width={1600}
           height={901}
@@ -179,7 +187,7 @@ export default function Page() {
             </Typo.Paragraph>
 
             <BlogImage
-              src="/blog/claude-schulung/bausteine.png"
+              src="/blog/claude-schulung-muenchen-dezember-2026/bausteine.png"
               alt="Diagramm: Eine klar formulierte Aufgabe geht an Claude im Chat oder in Cowork. Skills geben vor, wie gearbeitet wird, Konnektoren liefern die Daten, Routinen starten zu festen Zeiten. Ergebnis ist eine fertige Datei im Ordner Ergebnisse."
               width={1200}
               height={675}
@@ -218,7 +226,7 @@ export default function Page() {
             </Typo.Paragraph>
 
             <BlogImage
-              src="/blog/claude-schulung/zwei-gruppen.png"
+              src="/blog/claude-schulung-muenchen-dezember-2026/zwei-gruppen.png"
               alt="Diagramm: Gemeinsamer Start mit Claude, Cowork, Skills, Routinen, Konnektoren und Einrichtung, danach Aufteilung in eine Business-Gruppe mit etwa 10 und eine Coder-Gruppe mit etwa 5 Personen, jeweils mit eigenen Schwerpunkten"
               width={1200}
               height={675}
@@ -259,7 +267,7 @@ export default function Page() {
             </Zitat>
 
             <BlogImage
-              src="/blog/claude-schulung/max-in-der-schulung.jpg"
+              src="/blog/claude-schulung-muenchen-dezember-2026/max-in-der-schulung.jpg"
               alt="Max Hänsel von Bluebatch im Schulungsraum, hinter ihm arbeiten Teilnehmer an ihren Laptops"
               caption="Fallarbeit: Jeder arbeitet am eigenen Rechner, das Ergebnis landet als fertige Datei im Ordner."
               size="md"
