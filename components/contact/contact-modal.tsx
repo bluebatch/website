@@ -154,7 +154,7 @@ export default function ContactModal({ children }: { children: ReactNode }) {
         <div
           id="hs-meeting-frame"
           className="meetings-iframe-container"
-          data-src="https://meetings-eu1.hubspot.com/haensel?embed=true"
+          data-src="https://meetings-eu1.hubspot.com/haensel/website-inbound?embed=true"
         />
       </div>
       <Script
