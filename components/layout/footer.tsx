@@ -111,10 +111,10 @@ export default function Footer() {
                 />
               </svg>
               <a
-                href="tel:+491634412519"
+                href="tel:+491634412159"
                 className="hover:text-secondary-500 transition-colors"
               >
-                +49 163 44 12519
+                +49 163 44 12159
               </a>
             </div>
           </div>

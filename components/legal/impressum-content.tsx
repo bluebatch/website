@@ -23,9 +23,9 @@ export default function ImpressumContent() {
 
       <Typo.H3>Kontakt</Typo.H3>
       <Typo.Paragraph>
-        Telefon: +49(0)163-4412159
+        Telefon: +49 163 4412159
         <br />
-        E-Mail: max@bluebatch.io
+        E-Mail: info@bluebatch.io
       </Typo.Paragraph>
 
       <Typo.H3>Umsatzsteuer</Typo.H3>
