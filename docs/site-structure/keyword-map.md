@@ -49,6 +49,7 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 - „ki für unternehmen“ → `/blog/ki-fuer-unternehmen`, deshalb zielt die Startseite auf „claude für unternehmen“.
 - „dsgvo konforme ki“ → `/blog/dsgvo-konforme-ki-tools`; die neue Datenschutz-Seite nimmt nur Claude-Varianten.
 - „claude managed agents“ 1000/11 → `/blog/claude-managed-agents-aws` (Stand 2026-12-03). Nebenkeywords: anthropic managed agents 110, claude self hosted 90/6, claude on premise 50, on premise ki 50/0, aws ai factories 40. „claude agent(s)“ bleibt bei `managed-claude/use-cases`, „aws claude“/„aws bedrock claude“ bei `wie-es-funktioniert`.
+- „claude projects“ → `/blog/claude-projects` (keine Daten, Stand 2026-12-11, DataForSEO nicht verfügbar). Nebenkeywords: claude projekte, claude projektkoordinator, claude project coordinator.
 - „claude vs chatgpt“ → `/blog/claude-cowork-vs-copilot-chatgpt`.
 - „amazon bedrock“ → `/blog/amazon-bedrock`, deshalb nur „aws bedrock claude“ auf wie-es-funktioniert.
 - „mcp server erstellen“ → `integrationen/mcp-server-erstellen`.
