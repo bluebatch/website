@@ -6,7 +6,10 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "playwright test",
+    "test:technical": "playwright test --project=technical",
+    "test:seo": "playwright test --project=seo-audit"
   },
   "dependencies": {
     "@ai-sdk/openai-compatible": "^0.2.16",
