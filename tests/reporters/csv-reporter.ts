@@ -53,22 +53,26 @@ export default class CsvReporter implements Reporter {
 
   private writeSummary(today: string, result: FullResult) {
     const projects = [...new Set(this.results.map((r) => r.project))];
-    const header = "date,project,passed,failed,total,duration_s";
+    const header = "date,project,passed,failed,skipped,total,duration_s";
     const rows = projects.map((proj) => {
       const tests = this.results.filter((r) => r.project === proj);
       const passed = tests.filter((t) => t.status === "passed").length;
-      const failed = tests.length - passed;
+      const skipped = tests.filter((t) => t.status === "skipped").length;
+      const failed = tests.length - passed - skipped;
       const dur = (
         tests.reduce((sum, t) => sum + t.duration, 0) / 1000
       ).toFixed(0);
-      return `${today},${proj},${passed},${failed},${tests.length},${dur}`;
+      return `${today},${proj},${passed},${failed},${skipped},${tests.length},${dur}`;
     });
     const totalPassed = this.results.filter(
       (t) => t.status === "passed",
     ).length;
-    const totalFailed = this.results.length - totalPassed;
+    const totalSkipped = this.results.filter(
+      (t) => t.status === "skipped",
+    ).length;
+    const totalFailed = this.results.length - totalPassed - totalSkipped;
     rows.push(
-      `${today},total,${totalPassed},${totalFailed},${this.results.length},${(result.duration / 1000).toFixed(0)}`,
+      `${today},total,${totalPassed},${totalFailed},${totalSkipped},${this.results.length},${(result.duration / 1000).toFixed(0)}`,
     );
     fs.writeFileSync(
       path.join(RESULTS_DIR, "test-summary.csv"),
