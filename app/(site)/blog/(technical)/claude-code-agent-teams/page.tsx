@@ -165,9 +165,9 @@ export default function Page() {
                 Datei.
               </Typo.ListItem>
               <Typo.ListItem>
-                <strong>Im Unternehmen</strong> entscheiden Anbieter, Region,
-                Berechtigungen und verwaltete Einstellungen darüber, wohin die
-                Daten aller Teammates gehen.
+                <strong>Im Unternehmen</strong> legen Anbieter und Region fest,
+                wohin die Anfragen aller Teammates gehen. Berechtigungen und
+                verwaltete Einstellungen regeln, was das Team darf.
               </Typo.ListItem>
             </Typo.List>
           </div>
@@ -242,7 +242,11 @@ export default function Page() {
               Gesprächsverlauf des Leads bekommt er nicht. Was ein Teammate
               wissen muss, gehört deshalb in den Startauftrag. Regeln, die für
               alle gelten, etwa wer welche Verzeichnisse bearbeitet, stehen
-              am besten in der CLAUDE.md des Projekts.
+              am besten in der CLAUDE.md des Projekts. Wie Claude Code
+              grundsätzlich arbeitet, erklärt unser Beitrag{" "}
+              <Link href="/blog/was-ist-claude-code" className={linkClass}>
+                Was ist Claude Code?
+              </Link>
             </Typo.Paragraph>
           </div>
 
@@ -493,12 +497,14 @@ export default function Page() {
 
             <Typo.H3>Schritt 5: Qualität mit Hooks absichern</Typo.H3>
             <Typo.Paragraph>
-              Drei Hooks prüfen Arbeit automatisch: TeammateIdle, wenn ein
-              Teammate in den Leerlauf geht, TaskCreated beim Anlegen und
-              TaskCompleted beim Abschließen einer Aufgabe. Endet ein Hook mit
-              Exit-Code 2, geht Feedback zurück und der Teammate arbeitet
-              weiter. So lässt sich etwa erzwingen, dass Tests grün sind,
-              bevor eine Aufgabe als erledigt gilt.
+              Drei Hooks prüfen Arbeit automatisch. TeammateIdle läuft, wenn
+              ein Teammate in den Leerlauf gehen will: Endet der Hook mit
+              Exit-Code 2, bekommt der Teammate Feedback und arbeitet weiter.
+              TaskCreated läuft beim Anlegen, TaskCompleted beim Abschließen
+              einer Aufgabe: Hier verhindert Exit-Code 2 das Anlegen bzw. das
+              Abschließen und schickt Feedback zurück. So lässt sich etwa
+              erzwingen, dass Tests grün sind, bevor eine Aufgabe als erledigt
+              gilt.
             </Typo.Paragraph>
 
             <Typo.H3>Schritt 6: Team beenden und aufräumen</Typo.H3>
@@ -507,9 +513,11 @@ export default function Page() {
               herunterzufahren. Der Teammate kann zustimmen oder mit Begründung
               ablehnen und beendet zuerst seine laufende Anfrage, das kann
               dauern. Im Agent-Panel stoppt die Taste x einen gewählten
-              Teammate. Bleiben nach dem Ende des Leads Split-Pane-Sitzungen
-              übrig, laufen sie in einer tmux-Sitzung namens claude-swarm,
-              die sich gezielt beenden lässt.
+              Teammate. Laufen nach dem Ende des Leads noch Teammates in tmux,
+              hängt das Aufräumen davon ab, wo der Lead lief: Lief er in tmux,
+              schließen Sie die Panes im eigenen Fenster. Lief er außerhalb von
+              tmux, liegen die Panes in einer eigenen tmux-Sitzung namens
+              claude-swarm, die sich gezielt beenden lässt.
             </Typo.Paragraph>
           </div>
 
@@ -587,7 +595,12 @@ export default function Page() {
               <Link href="/blog/claude-code-kosten" className={linkClass}>
                 Claude Code Kosten
               </Link>{" "}
-              auf.
+              auf. Was Claude über das Private Claude AI Gateway von Bluebatch
+              kostet, steht auf unserer{" "}
+              <Link href="/managed-claude/preise" className={linkClass}>
+                Preisseite für Claude im Unternehmen
+              </Link>
+              .
             </Typo.Paragraph>
           </div>
 
@@ -708,14 +721,9 @@ export default function Page() {
                     "Subagents liefern ein Ergebnis an die aufrufende Sitzung zurück, die alles steuert. Teammates sind unabhängig, teilen eine Aufgabenliste und schreiben sich direkt. Teams kosten deutlich mehr Tokens.",
                 },
                 {
-                  question: "Funktionieren Agent Teams unter Windows?",
+                  question: "Brauche ich tmux für Agent Teams, auch unter Windows?",
                   answer:
-                    "Ja, im In-Process-Modus in jedem Terminal. Für getrennte Fenster je Teammate brauchen Sie tmux, unter Windows zusammen mit Claude Code in WSL.",
-                },
-                {
-                  question: "Brauche ich tmux für Agent Teams?",
-                  answer:
-                    "Nein. tmux oder iTerm2 sind nur für die Anzeige in getrennten Fenstern nötig. Der Standardmodus läuft im Hauptterminal.",
+                    "Nein. Der Standardmodus läuft im Hauptterminal, auch unter Windows. tmux oder iTerm2 sind nur für getrennte Fenster je Teammate nötig, unter Windows mit Claude Code und tmux in WSL.",
                 },
                 {
                   question: "Wie viele Teammates sind sinnvoll?",
@@ -742,18 +750,9 @@ export default function Page() {
             <Typo.H2 id="naechster-schritt">Nächster Schritt</Typo.H2>
             <Typo.Paragraph>
               Sie wollen Claude Code mit Agent Teams in Ihrem Entwicklerteam
-              einsetzen, mit Verarbeitung in Frankfurt und klaren Regeln für
-              Berechtigungen? Bluebatch betreibt Claude über AWS in Frankfurt:
-              1.500 € Einrichtung einmalig, 0 € Lizenz pro Kopf, in einer Woche
-              startklar, Details auf unserer{" "}
-              <Link href="/managed-claude/preise" className={linkClass}>
-                Preisseite
-              </Link>
-              . Was Claude Code grundsätzlich kann, lesen Sie in{" "}
-              <Link href="/blog/was-ist-claude-code" className={linkClass}>
-                Was ist Claude Code?
-              </Link>{" "}
-              Für Ihren Fall:{" "}
+              einsetzen, mit Verarbeitung in der EU und klaren Regeln für
+              Berechtigungen? Wir klären mit Ihnen, wie Anbieter, Region und
+              verwaltete Einstellungen für Ihr Team aussehen sollten.{" "}
               <Link href="/contact" className={linkClass}>
                 Gespräch vereinbaren
               </Link>
