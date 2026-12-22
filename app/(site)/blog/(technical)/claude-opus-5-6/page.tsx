@@ -70,7 +70,7 @@ const CLAUDE_DOCS = "https://platform.claude.com/docs/en";
 
 const SRC = {
   launch: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-  overview: `${CLAUDE_DOCS}/models/opus-5-6/overview`,
+  overview: `${CLAUDE_DOCS}/about-claude/models/overview`,
   whatsNew: `${CLAUDE_DOCS}/models/opus-5-6/whats-new-opus-5-6`,
   pricing: `${CLAUDE_DOCS}/about-claude/pricing`,
   residency: `${CLAUDE_DOCS}/manage-claude/data-residency`,
@@ -102,7 +102,8 @@ const PIN_CONFIG = `{
     "CLAUDE_CODE_USE_BEDROCK": "1",
     "AWS_REGION": "eu-central-1",
     "ANTHROPIC_BEDROCK_REGION_PREFIX": "eu",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "eu.anthropic.claude-opus-5-5"
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "eu.anthropic.claude-opus-5-5",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "eu.anthropic.claude-sonnet-5-5"
   }
 }`;
 
@@ -200,7 +201,8 @@ export default function Page() {
               anspruchsvolle Aufgaben. Es erschien zusammen mit Sonnet 5.6.
               Anthropic empfiehlt es in der{" "}
               <Ext href={SRC.overview}>Modellübersicht</Ext> als Startpunkt für
-              die meisten Aufgaben.
+              die meisten Aufgaben. Für besonders anspruchsvolles Denken und sehr
+              lange Aufgaben nennt sie Fable 5.2.
             </Typo.Paragraph>
             <DataTable>
               <DataTable.Head>
@@ -490,11 +492,17 @@ export default function Page() {
             <Typo.Paragraph>
               Null-Speicherung (Zero Data Retention) ist möglich, aber nicht
               selbst einschaltbar. AWS prüft jedes Konto und jedes Modell
-              einzeln, in Abstimmung mit Anthropic. Ein Weg führt über das
-              Programm{" "}
-              <Ext href={SRC.efs}>Enterprise Frontier Safeguards</Ext>, das auf
-              Bedrock noch in der Vorschau ist. Auch mit Freigabe bleibt das
-              zweite Problem: Ein EU-Profil gibt es damit trotzdem nicht.
+              einzeln, in Abstimmung mit Anthropic. Wer für das Programm{" "}
+              <Ext href={SRC.efs}>Enterprise Frontier Safeguards</Ext>{" "}
+              berechtigt ist, kann Opus 5.6 für eigene Zwecke ohne Speicherung
+              nutzen. Lassen Sie sich das von AWS für Ihr Konto bestätigen.
+              Vorsicht: Wer der Vorschau des Programms auf Bedrock beitritt,
+              schaltet die Null-Speicherung ab. Die Daten liegen dann im
+              eigenen S3-Bucket oder in einem Speicher von AWS.
+            </Typo.Paragraph>
+            <Typo.Paragraph>
+              Auch mit Freigabe bleibt das zweite Problem: Ein EU-Profil gibt
+              es damit trotzdem nicht.
               Anthropic rät allen, die Null-Speicherung brauchen,{" "}
               <Ext href={SRC.bedrockClaude}>bei Opus 5.5 zu bleiben</Ext>, bis
               das Konto bestätigt ist.
@@ -518,7 +526,7 @@ export default function Page() {
             <Typo.Paragraph>
               Claude Code bleibt auf Bedrock in der EU laut{" "}
               <Ext href={SRC.changelog}>Changelog 2.1.354</Ext> von sich aus
-              bei einem älteren Opus, solange ein EU-Profil für 5.6 fehlt.
+              bei älteren Modellen, solange ein EU-Profil für 5.6 fehlt.
               Verlassen sollten Sie sich darauf nicht. Geben Sie Modell und
               Präfix fest vor:
             </Typo.Paragraph>
@@ -576,7 +584,7 @@ export default function Page() {
               </Typo.ListItem>
               <Typo.ListItem>
                 <Ext href={SRC.ytEvery}>Every</Ext> sieht Opus 5.6 vor Opus 5.5
-                und Fable 5.2. In ihrem eigenen Test für große Umbauten an
+                und Fable 5.2. Im hauseigenen Test für große Umbauten an
                 Software lag GPT-6.3 Astra aber vorne: 92 zu etwa 85 Prozent,
                 mit 38 statt 140 Millionen Tokens.
               </Typo.ListItem>
@@ -593,11 +601,14 @@ export default function Page() {
               </Typo.ListItem>
             </Typo.List>
             <Typo.Paragraph>
-              Mehrere Tester stören sich an den neuen Sperren. Laut{" "}
-              <Ext href={SRC.launch}>Anthropic</Ext> betreffen sie Biologie,
-              Cybersicherheit, Kryptografie mit Teilen der höheren Mathematik
-              und das Vortraining von Sprachmodellen. Meist antwortet dann ein
-              älteres Modell. Anthropic räumt ein, dass die Filter anfangs auch
+              Zwei der vier Tester stören sich an den Sperren. Laut{" "}
+              <Ext href={SRC.launch}>Anthropic</Ext> sind sie bei Biologie,
+              Kryptografie mit Teilen der höheren Mathematik und dem
+              Vortraining von Sprachmodellen strenger als bisher. Für
+              Cybersicherheit gelten dieselben Filter wie bei Opus 5.5. In den
+              Claude-Apps antwortet dann meist ein älteres Modell. Über die API
+              kommt eine <Ext href={SRC.whatsNew}>Ablehnung</Ext>, wenn Sie
+              kein Ersatzmodell einrichten. Anthropic räumt ein, dass die Filter anfangs auch
               harmlose Anfragen treffen.
             </Typo.Paragraph>
           </div>
