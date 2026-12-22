@@ -725,15 +725,14 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.List>
               <Typo.ListItem>
-                <strong>Sonnet, Haiku und Opus bis 5.5:</strong> Die Liste der
-                Modelle mit Speicherung zur Missbrauchserkennung nennt sie
-                nicht. Mit{" "}
+                <strong>Sonnet, Opus und Haiku:</strong> Die Liste der Modelle
+                mit Speicherung zur Missbrauchserkennung nennt sie nicht. Mit{" "}
                 <code>none</code> und einer SCP auf den Schlüssel{" "}
                 <code>bedrock:DataRetentionMode</code> lässt sich das kontoweit
                 festschreiben.
               </Typo.ListItem>
               <Typo.ListItem>
-                <strong>Claude Opus 5.6 und Fable 5, 5.1, 5.2:</strong> Hier speichert AWS
+                <strong>Claude Fable 5, 5.1 und 5.2:</strong> Hier speichert AWS
                 alle Anfragen bis zu 30 Tage für die automatische
                 Missbrauchserkennung, auffällige Anfragen können AWS-Mitarbeiter
                 prüfen. Laut{" "}
@@ -746,13 +745,7 @@ export default function Page() {
                   AWS-Doku
                 </a>{" "}
                 geht dabei nichts an den Modellanbieter. Wer <code>none</code>{" "}
-                erzwingt, blockiert diese Modelle. Ausgenommen sind Konten, die AWS
-                für Null-Speicherung freigegeben hat. Opus 5.6 hat zudem noch
-                kein EU-Profil, mehr dazu im Beitrag zu{" "}
-                <Link href="/blog/claude-opus-5-6" className={linkClass}>
-                  Claude Opus 5.6
-                </Link>
-                .
+                erzwingt, blockiert Fable.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Training:</strong> Nach den Bedingungen von AWS werden
