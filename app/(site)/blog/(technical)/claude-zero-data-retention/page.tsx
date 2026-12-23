@@ -91,8 +91,7 @@ const SRC = {
   stgb: "https://www.gesetze-im-internet.de/stgb/__203.html",
   stberg: "https://www.gesetze-im-internet.de/stberg/__62a.html",
   brao: "https://www.gesetze-im-internet.de/brao/__43e.html",
-  dsgvo:
-    "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679",
+  dsgvo: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679",
 };
 
 const modelCard = (id: string) =>
@@ -230,10 +229,10 @@ export default function Page() {
             <Typo.Paragraph>
               Die Spalte zur Speicherpflicht folgt der{" "}
               <Ext href={SRC.abuse}>AWS-Liste zur Missbrauchserkennung</Ext>.
-              Dort stehen Opus 5.6 sowie Fable 5, 5.1 und 5.2. Eine
-              Sonderregel gilt für Kunden im Cyber Verification Program, einem
-              Programm für Sicherheitsforschung: Bei ihnen speichert AWS auch
-              bei anderen Modellen.
+              Dort stehen Opus 5.6 sowie Fable 5, 5.1 und 5.2. Eine Sonderregel
+              gilt für Kunden im Cyber Verification Program, einem Programm für
+              Sicherheitsforschung: Bei ihnen speichert AWS auch bei anderen
+              Modellen.
             </Typo.Paragraph>
             <Typo.H3>Was bei Opus 5.6 und Fable gespeichert wird</Typo.H3>
             <Typo.Paragraph>
@@ -243,8 +242,8 @@ export default function Page() {
               AWS bewahrt deshalb{" "}
               <Ext href={SRC.review}>alle Ein- und Ausgaben</Ext> auf, nicht nur
               auffällige. Markierte Fälle prüfen Mitarbeiter von AWS, bei
-              globalem Profil in den USA. Die Inhalte gehen nicht an Anthropic, nur
-              Angaben zum Fall wie Fallnummer, Konto-ID und Ergebnis.
+              globalem Profil in den USA. Die Inhalte gehen nicht an Anthropic,
+              nur Angaben zum Fall wie Fallnummer, Konto-ID und Ergebnis.
             </Typo.Paragraph>
             <Typo.Paragraph>
               Heimlich passiert das nicht. Bedrock lehnt Anfragen an diese
@@ -296,11 +295,14 @@ export default function Page() {
                   </DataTable.Cell>
                 </DataTable.Row>
                 <DataTable.Row>
-                  <DataTable.Cell bold>Claude Code in Enterprise</DataTable.Cell>
+                  <DataTable.Cell bold>
+                    Claude Code in Enterprise
+                  </DataTable.Cell>
                   <DataTable.Cell>Mit Freigabe</DataTable.Cell>
                   <DataTable.Cell>
                     Nur für <Ext href={SRC.codeZdr}>qualifizierte Konten</Ext>,
-                    nicht selbst einschaltbar. Opus 5.6 und Fable nur mit eigener Berechtigung.
+                    nicht selbst einschaltbar. Opus 5.6 und Fable nur mit
+                    eigener Berechtigung.
                   </DataTable.Cell>
                 </DataTable.Row>
                 <DataTable.Row>
@@ -316,8 +318,9 @@ export default function Page() {
                   <DataTable.Cell bold>Amazon Bedrock</DataTable.Cell>
                   <DataTable.Cell>Je nach Modell</DataTable.Cell>
                   <DataTable.Cell>
-                    Es gelten die <Ext href={SRC.awsRetention}>Regeln von AWS</Ext>,
-                    nicht die Zusage von Anthropic.
+                    Es gelten die{" "}
+                    <Ext href={SRC.awsRetention}>Regeln von AWS</Ext>, nicht die
+                    Zusage von Anthropic.
                   </DataTable.Cell>
                 </DataTable.Row>
               </DataTable.Body>
@@ -325,10 +328,9 @@ export default function Page() {
             <Typo.H3>So bekommen Sie die Freigabe bei Anthropic</Typo.H3>
             <Typo.Paragraph>
               Sie fragen beim Vertrieb oder bei Ihrem Account-Team an. Die
-              Freigabe gilt{" "}
-              <Ext href={SRC.zdrScope}>je Organisation</Ext>, eine neue
-              Organisation braucht also eine neue. Auf der Claude Platform sehen
-              Sie den Stand unter „Settings“, „Privacy Controls“, „Data
+              Freigabe gilt <Ext href={SRC.zdrScope}>je Organisation</Ext>, eine
+              neue Organisation braucht also eine neue. Auf der Claude Platform
+              sehen Sie den Stand unter „Settings“, „Privacy Controls“, „Data
               retention period“.
             </Typo.Paragraph>
             <Typo.H3>Was trotz Freigabe gespeichert wird</Typo.H3>
@@ -340,7 +342,8 @@ export default function Page() {
               berechtigt ist.
             </Typo.Paragraph>
             <Typo.Paragraph>
-              Außerdem brauchen einige Funktionen der Claude API Speicher und sind{" "}
+              Außerdem brauchen einige Funktionen der Claude API Speicher und
+              sind{" "}
               <Ext href={SRC.retention}>
                 von der Null-Speicherung ausgenommen
               </Ext>
@@ -397,17 +400,13 @@ export default function Page() {
                 Claude Code wegen eines Verstoßes markiert, kann Anthropic sie{" "}
                 <Ext href={SRC.codeZdr}>bis zu 2 Jahre</Ext> aufbewahren. AWS
                 darf Inhalte speichern, die als{" "}
-                <Ext href={SRC.abuse}>
-                  Darstellung von Kindesmissbrauch
-                </Ext>{" "}
+                <Ext href={SRC.abuse}>Darstellung von Kindesmissbrauch</Ext>{" "}
                 erkannt werden.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Gilt nicht für Ihren Rechner.</strong> Claude Code legt
                 Sitzungen{" "}
-                <Ext href={SRC.codeData}>
-                  standardmäßig 30 Tage im Klartext
-                </Ext>{" "}
+                <Ext href={SRC.codeData}>standardmäßig 30 Tage im Klartext</Ext>{" "}
                 auf dem Gerät ab. Die Frist ändern Sie mit{" "}
                 <code>cleanupPeriodDays</code>.
               </Typo.ListItem>
@@ -423,8 +422,8 @@ export default function Page() {
             <Typo.Paragraph>
               Bei Opus 5.5, Sonnet und Haiku speichert Bedrock zur
               Missbrauchserkennung nichts, egal welcher Modus gesetzt ist. Der
-              Modus <code>none</code> ist trotzdem sinnvoll: Er wirkt als Sperre.
-              Ruft jemand ein Modell mit Speicherpflicht auf, kommt eine{" "}
+              Modus <code>none</code> ist trotzdem sinnvoll: Er wirkt als
+              Sperre. Ruft jemand ein Modell mit Speicherpflicht auf, kommt eine{" "}
               <Ext href={SRC.awsRetention}>Fehlermeldung</Ext>, solange AWS Ihr
               Konto dafür nicht freigegeben hat.
             </Typo.Paragraph>
@@ -464,10 +463,10 @@ export default function Page() {
             <Typo.H3>5. Eigene Protokolle prüfen</Typo.H3>
             <Typo.Paragraph>
               Die{" "}
-              <Ext href={SRC.logging}>Protokollierung der Modellaufrufe</Ext> ist
-              in Bedrock standardmäßig aus. Ist sie an, landen Ein- und Ausgaben
-              in Ihrem eigenen AWS-Konto, unabhängig vom Speichermodus. Wie der
-              Aufbau insgesamt aussieht, zeigt der Beitrag zu{" "}
+              <Ext href={SRC.logging}>Protokollierung der Modellaufrufe</Ext>{" "}
+              ist in Bedrock standardmäßig aus. Ist sie an, landen Ein- und
+              Ausgaben in Ihrem eigenen AWS-Konto, unabhängig vom Speichermodus.
+              Wie der Aufbau insgesamt aussieht, zeigt der Beitrag zu{" "}
               <Link
                 href="/blog/claude-cowork-bedrock-dsgvo"
                 className={linkClass}
@@ -497,17 +496,18 @@ export default function Page() {
               einzeln, in Abstimmung mit Anthropic. Ansprechpartner ist Ihr AWS
               Account Manager. Das Programm Enterprise Frontier Safeguards ist
               dafür bei Opus 5.6{" "}
-              <Ext href={SRC.opusChangelog}>nicht erforderlich</Ext>. Gedacht ist
-              die Freigabe für die{" "}
-              <Ext href={SRC.covered}>eigene interne Nutzung</Ext> und für
-              Produkte, deren Nutzer Claude nicht selbst Anweisungen geben.
+              <Ext href={SRC.opusChangelog}>nicht erforderlich</Ext>. Bei Opus
+              5.6 ist die Freigabe für die{" "}
+              <Ext href={SRC.covered}>eigene interne Nutzung</Ext> gedacht und
+              für Produkte, deren Nutzer Claude nicht selbst Anweisungen geben
+              können.
             </Typo.Paragraph>
             <Typo.H3>Weg 2: Enterprise Frontier Safeguards (EFS)</Typo.H3>
             <Typo.Paragraph>
               Die Idee von EFS: Gespeichert wird weiter, aber in Ihrem eigenen
               Speicher und mit Ihrem Schlüssel. Auffällige Fälle prüfen Ihre
-              Leute. Null-Speicherung heißt hier also „nicht beim Anbieter“.
-              Bei <Ext href={SRC.efsAnthropic}>Anthropic direkt</Ext> ist das
+              Leute. Null-Speicherung heißt hier also „nicht beim Anbieter“. Bei{" "}
+              <Ext href={SRC.efsAnthropic}>Anthropic direkt</Ext> ist das
               Programm für berechtigte Organisationen in der Beta.
             </Typo.Paragraph>
             <Typo.Paragraph>
@@ -552,12 +552,12 @@ export default function Page() {
               Was das für Kanzleien und Berufsgeheimnisträger heißt
             </Typo.H2>
             <Typo.Paragraph>
-              Nach <Ext href={SRC.stgb}>§ 203 StGB</Ext> dürfen Steuerberater und
-              Rechtsanwälte Geheimnisse gegenüber mitwirkenden Personen
+              Nach <Ext href={SRC.stgb}>§ 203 StGB</Ext> dürfen Steuerberater
+              und Rechtsanwälte Geheimnisse gegenüber mitwirkenden Personen
               offenbaren, soweit das für deren Tätigkeit erforderlich ist. Das
-              Berufsrecht regelt in{" "}
-              <Ext href={SRC.stberg}>§ 62a StBerG</Ext> und{" "}
-              <Ext href={SRC.brao}>§ 43e BRAO</Ext>, was dafür nötig ist, unter anderem:
+              Berufsrecht regelt in <Ext href={SRC.stberg}>§ 62a StBerG</Ext>{" "}
+              und <Ext href={SRC.brao}>§ 43e BRAO</Ext>, was dafür nötig ist,
+              unter anderem:
             </Typo.Paragraph>
             <Typo.List>
               <Typo.ListItem>
@@ -588,8 +588,8 @@ export default function Page() {
             <Typo.Paragraph>
               Null-Speicherung kommt in diesen Vorschriften nicht vor. Sie ist
               also kein Freibrief. Sie macht die Lage aber einfacher: Was nicht
-              gespeichert ist, kann später niemand lesen, auch kein Prüfer in den
-              USA. Unsere Linie für Mandantendaten: ein Modell ohne
+              gespeichert ist, kann später niemand lesen, auch kein Prüfer in
+              den USA. Unsere Linie für Mandantendaten: ein Modell ohne
               Speicherpflicht, das EU-Profil, der Modus <code>none</code> mit
               Sperre und ein passender Vertrag. Das ist eine Einordnung, keine
               Rechtsberatung. Mehr dazu für{" "}
@@ -613,8 +613,8 @@ export default function Page() {
               Unser Private Claude AI Gateway läuft bei AWS in Frankfurt. Es
               hält Verbrauch und Kosten fest, keine Inhalte. Modelle ohne
               EU-Profil bieten wir dort nicht an, derzeit also weder Opus 5.6
-              noch Fable. Verträge und
-              Unterauftragnehmer finden Sie auf der Seite{" "}
+              und Sonnet 5.6 noch Fable. Verträge und Unterauftragnehmer finden
+              Sie auf der Seite{" "}
               <Link href="/managed-claude/datenschutz" className={linkClass}>
                 Claude Datenschutz
               </Link>
@@ -633,7 +633,8 @@ export default function Page() {
                     "Ja, aber nicht überall. Bei Anthropic gibt es Null-Speicherung für die Claude API und für Claude Code in Enterprise, jeweils nur nach Freigabe. Auf Amazon Bedrock laufen Opus 5.5, Sonnet und Haiku ohne Speicherpflicht. Für Opus 5.6 und Fable braucht Ihr Konto eine Freigabe.",
                 },
                 {
-                  question: "Gibt es Zero Data Retention für Claude Pro oder Team?",
+                  question:
+                    "Gibt es Zero Data Retention für Claude Pro oder Team?",
                   answer:
                     "Nein. Free, Pro, Max und Ultra sind ausgenommen, ebenso die Oberflächen von Claude Team und Enterprise. Die einzige Ausnahme ist Claude Code in Claude Enterprise, und auch das nur für qualifizierte Konten nach Freischaltung durch Anthropic.",
                 },
@@ -698,7 +699,9 @@ export default function Page() {
           <BlogLayout.NavigationItem idLink="kanzleien">
             Kanzleien
           </BlogLayout.NavigationItem>
-          <BlogLayout.NavigationItem idLink="faq">FAQ</BlogLayout.NavigationItem>
+          <BlogLayout.NavigationItem idLink="faq">
+            FAQ
+          </BlogLayout.NavigationItem>
           <BlogLayout.NavigationItem idLink="naechster-schritt">
             Nächster Schritt
           </BlogLayout.NavigationItem>
