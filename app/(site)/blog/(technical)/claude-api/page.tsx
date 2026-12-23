@@ -20,11 +20,11 @@ export const metaCustom: BlogMeta = {
 export const metadata: Metadata = {
   title: "Claude API: Anthropics Modelle direkt im Mittelstand nutzen",
   description:
-    "Die Claude API verständlich erklärt: wie die Messages-API funktioniert, welche Modellfamilien es gibt, wie EU-Datenresidenz und DSGVO geregelt sind und wann der direkte Anthropic-Zugang die richtige Wahl ist.",
+    "Die Claude API verständlich erklärt: wie die Messages-API funktioniert, welche Modellfamilien es gibt, wo die Daten verarbeitet werden, was die DSGVO verlangt und wann der direkte Anthropic-Zugang die richtige Wahl ist.",
   openGraph: {
     title: "Claude API: Anthropics Modelle direkt im Mittelstand nutzen",
     description:
-      "Direkter Anthropic-Zugang statt Umweg: wie die Claude API mit der Messages-API, Tool Use und MCP funktioniert, wie Daten in der EU bleiben, was AVV und Zero Data Retention leisten und wann sie besser passt als ein Cloud-Marktplatz.",
+      "Direkter Anthropic-Zugang statt Umweg: wie die Claude API mit der Messages-API, Tool Use und MCP funktioniert, warum es dort keine EU-Einstellung gibt, was AVV und Zero Data Retention leisten und wann sie besser passt als ein Cloud-Marktplatz.",
     type: "article",
     locale: "de_DE",
     siteName: "Bluebatch",
@@ -56,7 +56,7 @@ export default function Page() {
           dazwischen. Mittelständler binden damit Klassifikation,
           Dokumentenauswertung und eigene Assistenten in ihre Software ein.
           Dieser Beitrag erklärt die Messages-API, Tool Use und MCP, die
-          Modellfamilien, EU-Datenresidenz, AVV und Zero Data Retention und
+          Modellfamilien, den Verarbeitungsort, AVV und Zero Data Retention und
           wann der Direktzugang besser passt als Amazon Bedrock.
         </GeoSummary>
 
@@ -93,7 +93,7 @@ export default function Page() {
             <Typo.Paragraph>
               Dieser Beitrag erklärt, was die Claude API ist, wie die zentrale
               Messages-API funktioniert, welche Modellfamilien es gibt, wie es um
-              EU-Datenresidenz und DSGVO steht und wann der direkte Zugang die
+              Verarbeitungsort und DSGVO steht und wann der direkte Zugang die
               richtige Wahl ist, verglichen mit dem Umweg über einen Cloud-Marktplatz
               wie{" "}
               <Link
@@ -290,24 +290,36 @@ export default function Page() {
 
           <div>
             <Typo.H2 id="datenschutz">
-              EU-Datenresidenz, DSGVO und Datennutzung
+              Datenresidenz, DSGVO und Datennutzung
             </Typo.H2>
             <Typo.Paragraph>
               Für deutsche Unternehmen ist die wichtigste Frage nicht, was die API
               kann, sondern wo die Daten verarbeitet werden und was mit ihnen
-              passiert. Anthropic bietet hier mehrere Stellschrauben, die den
-              datenschutzbewussten Einsatz möglich machen. Über eine
-              Datenresidenz-Einstellung lässt sich die Verarbeitung gezielt in der
-              EU halten, sodass Prompts und Antworten nicht unkontrolliert ins
-              Ausland fließen.
+              passiert. Beim Ort ist die Antwort für den direkten Zugang
+              ernüchternd: Eine EU-Einstellung gibt es nicht. Laut{" "}
+              <a
+                href="https://platform.claude.com/docs/en/manage-claude/data-residency"
+                className="text-primary-600 hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Anthropic
+              </a>{" "}
+              lässt sich die Verarbeitung nur auf „us“ oder „global“ stellen,
+              gespeichert wird in den USA (Stand 23. Dezember 2026).
             </Typo.Paragraph>
-
-            <BlogImage
-              src="/blog/claude-api/eu-datenresidenz.png"
-              alt="Datenschutz-Stellschrauben der Claude API: Verarbeitung in der EU, keine Speicherung der Inhalte über Zero Data Retention und keine Nutzung der Daten für Modelltraining"
-              width={1200}
-              height={630}
-            />
+            <Typo.Paragraph>
+              Wer die Verarbeitung in der EU halten muss, nimmt deshalb einen
+              Cloud-Anbieter. Auf Amazon Bedrock gibt es EU-Profile, zum
+              Beispiel für Opus 5.5, Sonnet 5.5 und Haiku 5.5. Für{" "}
+              <Link
+                href="/blog/claude-opus-5-6"
+                className="text-primary-600 hover:underline"
+              >
+                Opus 5.6
+              </Link>{" "}
+              fehlt ein solches Profil bei AWS noch.
+            </Typo.Paragraph>
 
             <Typo.Paragraph>
               Bei der Datennutzung ist die Position für den geschäftlichen
@@ -315,14 +327,22 @@ export default function Page() {
               standardmäßig nicht zum Training der Modelle verwendet. Für
               Unternehmen mit besonders strengen Anforderungen gibt es zusätzlich
               die Option einer Datenaufbewahrung von null, bei der die Inhalte nach
-              der Verarbeitung nicht gespeichert werden. Damit lässt sich die
-              Datenspur auf das absolute Minimum reduzieren.
+              der Verarbeitung nicht gespeichert werden. Anthropic muss sie
+              freigeben, und sie gilt nicht für jedes Modell und jede Funktion.
+              Die Details stehen im Beitrag zu{" "}
+              <Link
+                href="/blog/claude-zero-data-retention"
+                className="text-primary-600 hover:underline"
+              >
+                Claude Zero Data Retention
+              </Link>
+              .
             </Typo.Paragraph>
             <Typo.Paragraph>
               Vertraglich gehört dazu ein Auftragsverarbeitungsvertrag, der die
               Rollen nach DSGVO regelt. Ein ehrlicher Vorbehalt bleibt: Anthropic
-              ist ein US-Unternehmen, sodass auch bei EU-Verarbeitung ein
-              Drittland-Restrisiko im Raum steht, das sich vertraglich verkleinern,
+              ist ein US-Unternehmen und verarbeitet die Daten nicht nur in der EU,
+              sodass ein Drittland-Risiko im Raum steht, das sich vertraglich verkleinern,
               aber nicht vollständig wegdefinieren lässt. Und die wichtigste
               Trennung: Anthropic liefert die Werkzeuge und den Vertrag, aber die
               DSGVO-Konformität der konkreten Anwendung verantwortet immer der Kunde
@@ -392,8 +412,9 @@ export default function Page() {
             <Typo.Paragraph>
               Der direkte Anthropic-Zugang punktet vor allem mit Aktualität und
               voller Funktionsbreite: neue Modelle und Funktionen zuerst, ein
-              Vertragspartner, EU-Datenresidenz und Zero Data Retention als Optionen.
-              Über einen Cloud-Marktplatz wie Amazon Bedrock bekommt man dafür die
+              Vertragspartner und Zero Data Retention als Option.
+              Über einen Cloud-Marktplatz wie Amazon Bedrock bekommt man dafür je nach
+              Modell eine Verarbeitung nur in der EU und die
               native Einbettung in eine bestehende Cloud-Welt mit Rechteverwaltung,
               Abrechnung und mehreren Modellanbietern unter einem Dach, allerdings
               erscheinen die neuesten Versionen dort oft zeitversetzt.
@@ -411,13 +432,13 @@ export default function Page() {
               <DataTable.Body>
                 <DataTable.Row>
                   <DataTable.Cell bold>Direkt-API</DataTable.Cell>
-                  <DataTable.Cell>EU-Region, ZDR möglich</DataTable.Cell>
+                  <DataTable.Cell>keine EU-Region, ZDR mit Freigabe</DataTable.Cell>
                   <DataTable.Cell>gering</DataTable.Cell>
                   <DataTable.Cell>am aktuellsten</DataTable.Cell>
                 </DataTable.Row>
                 <DataTable.Row>
                   <DataTable.Cell bold>Amazon Bedrock</DataTable.Cell>
-                  <DataTable.Cell>hoch, EU-Region möglich</DataTable.Cell>
+                  <DataTable.Cell>hoch, EU-Region je nach Modell</DataTable.Cell>
                   <DataTable.Cell>gering, managed</DataTable.Cell>
                   <DataTable.Cell>oft zeitversetzt</DataTable.Cell>
                 </DataTable.Row>
@@ -459,9 +480,9 @@ export default function Page() {
               echten Unternehmensdaten arbeiten und möglichst nah am aktuellen
               Modellstand bleiben soll, etwa ein Assistent auf den eigenen Produkt-
               und Vertragsdokumenten, eine Klassifikation eingehender Anfragen oder
-              die Anreicherung von Stammdaten. In solchen Fällen zählt die
-              Kombination aus EU-Datenresidenz, ausbleibendem Training und der
-              optionalen Datenaufbewahrung von null. Wie sich solche Anwendungen in
+              die Anreicherung von Stammdaten. Müssen die Daten in der EU
+              bleiben, ist dagegen der Weg über Amazon Bedrock mit EU-Profil die
+              bessere Wahl. Wie sich solche Anwendungen in
               konkrete Abläufe übersetzen, zeigen die Beispiele aus dem{" "}
               <Link
                 href="/branchen/grosshandel"
@@ -472,8 +493,8 @@ export default function Page() {
               .
             </Typo.Paragraph>
             <Typo.Paragraph>
-              Die ehrlichen Hausaufgaben bleiben: die Datenresidenz bewusst auf die
-              EU setzen, bei sensiblen Inhalten die Datenaufbewahrung von null prüfen,
+              Die ehrlichen Hausaufgaben bleiben: zuerst klären, ob die
+              Verarbeitung in der EU bleiben muss, bei sensiblen Inhalten die Datenaufbewahrung von null prüfen,
               das Restrisiko des US-Anbieters bewerten, die laufenden Kosten von
               Beginn an deckeln und die DSGVO-Konformität der eigenen Anwendung selbst
               verantworten. Wer den Bogen vom einzelnen Modellaufruf zum durchdachten
@@ -495,15 +516,16 @@ export default function Page() {
             <Typo.Paragraph>
               Die Claude API ist für den Mittelstand vor allem deshalb spannend, weil
               sie den direktesten und aktuellsten Zugang zu Anthropics Modellen
-              bietet und dabei die wichtigsten Datenschutz-Hebel in die Hand gibt:
+              bietet:
               eine schlanke Messages-API als zentraler Endpunkt, eine Modellfamilie
               vom schnellen Haiku bis zum fähigen Opus, Bausteine wie Tool Use, MCP
-              und Structured Outputs, EU-Datenresidenz, kein Training auf den eigenen
-              Daten und eine optionale Datenaufbewahrung von null. Ein Vorbehalt
-              gehört ehrlicherweise dazu: Anthropic bleibt ein US-Anbieter mit dem
-              bekannten Drittland-Restrisiko. Wer diese Punkte bewusst steuert,
-              bekommt einen pragmatischen und zukunftssicheren Weg, Claude produktiv
-              zu stellen. Wenn ihr überlegt, das in eurem Haus aufzusetzen, sprecht
+              und Structured Outputs, kein Training auf den eigenen Daten und eine
+              Datenaufbewahrung von null nach Freigabe. Ein Vorbehalt gehört
+              ehrlicherweise dazu: Anthropic bleibt ein US-Anbieter, und eine
+              Verarbeitung nur in der EU gibt es beim direkten Zugang nicht. Wer
+              sie braucht, nutzt Claude über einen Cloud-Anbieter mit EU-Profil. Für alle
+              anderen Fälle bleibt die Direkt-API ein pragmatischer Weg, Claude
+              produktiv zu nutzen. Wenn ihr überlegt, das in eurem Haus aufzusetzen, sprecht
               uns gern an, wir{" "}
               <Link
                 href="/contact"
@@ -534,17 +556,17 @@ export default function Page() {
                 {
                   question: "Ist die Claude API DSGVO-konform nutzbar?",
                   answer:
-                    "Die API bringt die wichtigsten Bausteine mit: eine Datenresidenz-Einstellung für die Verarbeitung in der EU, kein Training auf API-Daten, eine optionale Datenaufbewahrung von null und einen Auftragsverarbeitungsvertrag. Da Anthropic ein US-Anbieter ist, bleibt ein Drittland-Restrisiko. Die DSGVO-Konformität der konkreten Anwendung verantwortet immer der Kunde. Das ist eine Einordnung und kein Rechtsrat.",
+                    "Die API bringt wichtige Bausteine mit: standardmäßig kein Training auf API-Daten, eine Datenaufbewahrung von null nach Freigabe und einen Auftragsverarbeitungsvertrag. Eine Verarbeitung nur in der EU bietet Anthropic beim direkten Zugang aber nicht an. Es bleibt also ein Drittland-Risiko, das vorab zu bewerten ist. Die DSGVO-Konformität der konkreten Anwendung verantwortet immer der Kunde. Das ist eine Einordnung und kein Rechtsrat.",
                 },
                 {
                   question: "Bleiben meine Daten bei der Claude API in der EU?",
                   answer:
-                    "Über eine Datenresidenz-Einstellung lässt sich die Verarbeitung gezielt in der EU halten, sodass Prompts und Antworten dort verarbeitet werden. Für besonders strenge Anforderungen gibt es zusätzlich die Option, Inhalte nach der Verarbeitung gar nicht zu speichern. Welche Optionen für den eigenen Vertrag konkret gelten, sollte vor dem Produktivstart geprüft werden.",
+                    "Nein, beim direkten Zugang nicht. Die Verarbeitung lässt sich nur auf die USA oder auf weltweit stellen, gespeichert wird in den USA (Stand 23. Dezember 2026). Wer die Verarbeitung in der EU halten muss, kann Claude über Amazon Bedrock mit einem EU-Profil nutzen, zum Beispiel Opus 5.5, Sonnet 5.5 oder Haiku 5.5. Für Opus 5.6 gibt es dort noch kein EU-Profil.",
                 },
                 {
                   question: "Was unterscheidet die Claude API von Amazon Bedrock?",
                   answer:
-                    "Die Direkt-API von Anthropic bietet die neuesten Modelle und Funktionen zuerst und die volle Funktionsbreite. Amazon Bedrock stellt Claude und andere Modelle über einen AWS-Marktplatz bereit, mit nativer Einbettung in die AWS-Welt, gemeinsamer Abrechnung und mehreren Anbietern unter einem Dach, allerdings erscheinen neue Versionen dort oft zeitversetzt. Beide ermöglichen EU-Regionen.",
+                    "Die Direkt-API von Anthropic bietet die neuesten Modelle und Funktionen zuerst und die volle Funktionsbreite. Amazon Bedrock stellt Claude und andere Modelle über einen AWS-Marktplatz bereit, mit nativer Einbettung in die AWS-Welt, gemeinsamer Abrechnung und mehreren Anbietern unter einem Dach, allerdings erscheinen neue Versionen dort oft zeitversetzt. Eine Verarbeitung nur in der EU gibt es bei Bedrock je nach Modell, bei der Direkt-API nicht.",
                 },
                 {
                   question: "Was kostet die Nutzung der Claude API?",
@@ -572,7 +594,7 @@ export default function Page() {
             Tool Use, MCP, Formate
           </BlogLayout.NavigationItem>
           <BlogLayout.NavigationItem idLink="datenschutz">
-            EU-Datenresidenz und DSGVO
+            Datenresidenz und DSGVO
           </BlogLayout.NavigationItem>
           <BlogLayout.NavigationItem idLink="kosten">
             Was kostet die API
