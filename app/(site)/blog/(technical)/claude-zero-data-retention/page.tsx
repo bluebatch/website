@@ -157,7 +157,7 @@ export default function Page() {
 
         <BlogHero.Image
           src="/blog/claude-zero-data-retention/konzept.png"
-          alt="Übersicht in drei Spalten: Claude-Apps ohne Null-Speicherung, Claude API von Anthropic nur mit Freigabe je Organisation, Amazon Bedrock je nach Modell"
+          alt="Übersicht in drei Spalten: Claude-Apps ohne Null-Speicherung, Claude API von Anthropic nur mit Freigabe je Organisation und eigener Berechtigung für Opus 5.6 und Fable, Amazon Bedrock je nach Modell"
         />
       </BlogHero>
 
@@ -243,7 +243,8 @@ export default function Page() {
               AWS bewahrt deshalb{" "}
               <Ext href={SRC.review}>alle Ein- und Ausgaben</Ext> auf, nicht nur
               auffällige. Markierte Fälle prüfen Mitarbeiter von AWS, bei
-              globalem Profil in den USA. Die Inhalte gehen nicht an Anthropic.
+              globalem Profil in den USA. Die Inhalte gehen nicht an Anthropic, nur
+              Angaben zum Fall wie Fallnummer, Konto-ID und Ergebnis.
             </Typo.Paragraph>
             <Typo.Paragraph>
               Heimlich passiert das nicht. Bedrock lehnt Anfragen an diese
@@ -299,15 +300,16 @@ export default function Page() {
                   <DataTable.Cell>Mit Freigabe</DataTable.Cell>
                   <DataTable.Cell>
                     Nur für <Ext href={SRC.codeZdr}>qualifizierte Konten</Ext>,
-                    nicht selbst einschaltbar.
+                    nicht selbst einschaltbar. Opus 5.6 und Fable nur mit eigener Berechtigung.
                   </DataTable.Cell>
                 </DataTable.Row>
                 <DataTable.Row>
                   <DataTable.Cell bold>Claude API von Anthropic</DataTable.Cell>
                   <DataTable.Cell>Mit Freigabe</DataTable.Cell>
                   <DataTable.Cell>
-                    Ohne Freigabe löscht Anthropic{" "}
+                    Ohne Freigabe löscht Anthropic in der Regel{" "}
                     <Ext href={SRC.commercial}>innerhalb von 30 Tagen</Ext>.
+                    Opus 5.6 und Fable nur mit eigener Berechtigung.
                   </DataTable.Cell>
                 </DataTable.Row>
                 <DataTable.Row>
@@ -331,8 +333,17 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.H3>Was trotz Freigabe gespeichert wird</Typo.H3>
             <Typo.Paragraph>
-              Einige Funktionen der Claude API brauchen Speicher und sind{" "}
-              <Ext href={SRC.retention}>von der Null-Speicherung ausgenommen</Ext>
+              Die Freigabe gilt nicht automatisch für jedes Modell. Opus 5.6 und
+              Fable verlangen{" "}
+              <Ext href={SRC.retention}>auch bei Anthropic 30 Tage</Ext>{" "}
+              Speicherung, solange Ihre Organisation dafür nicht eigens
+              berechtigt ist.
+            </Typo.Paragraph>
+            <Typo.Paragraph>
+              Außerdem brauchen einige Funktionen der Claude API Speicher und sind{" "}
+              <Ext href={SRC.retention}>
+                von der Null-Speicherung ausgenommen
+              </Ext>
               . Verlassen Sie sich nicht darauf, dass die API solche Aufrufe
               blockiert:
             </Typo.Paragraph>
@@ -348,8 +359,9 @@ export default function Page() {
                 <strong>Code-Ausführung:</strong> bis zu 30 Tage.
               </Typo.ListItem>
               <Typo.ListItem>
-                <strong>Angebundene MCP-Server:</strong> nach den Regeln des
-                jeweiligen Anbieters.
+                <strong>MCP-Connector:</strong> Anthropic speichert die
+                ausgetauschten Daten nach seiner Standardregel. Beim Anbieter
+                des MCP-Servers gelten zusätzlich dessen Regeln.
               </Typo.ListItem>
             </Typo.List>
           </div>
@@ -445,7 +457,9 @@ export default function Page() {
               <code>bedrock:DataRetentionMode</code> verhindert, dass jemand den
               Modus später ändert. AWS zeigt dafür{" "}
               <Ext href={SRC.awsRetention}>ein fertiges Beispiel</Ext>. Für{" "}
-              <code>bedrock-mantle</code> gibt es einen eigenen Schlüssel.
+              <code>bedrock-mantle</code> gibt es einen eigenen Schlüssel. Neue
+              Projekte legen Sie danach ausdrücklich mit dem Modus{" "}
+              <code>none</code> an, sonst lehnt AWS sie ab.
             </Typo.Paragraph>
             <Typo.H3>5. Eigene Protokolle prüfen</Typo.H3>
             <Typo.Paragraph>
@@ -483,7 +497,10 @@ export default function Page() {
               einzeln, in Abstimmung mit Anthropic. Ansprechpartner ist Ihr AWS
               Account Manager. Das Programm Enterprise Frontier Safeguards ist
               dafür bei Opus 5.6{" "}
-              <Ext href={SRC.opusChangelog}>nicht erforderlich</Ext>.
+              <Ext href={SRC.opusChangelog}>nicht erforderlich</Ext>. Gedacht ist
+              die Freigabe für die{" "}
+              <Ext href={SRC.covered}>eigene interne Nutzung</Ext> und für
+              Produkte, deren Nutzer Claude nicht selbst Anweisungen geben.
             </Typo.Paragraph>
             <Typo.H3>Weg 2: Enterprise Frontier Safeguards (EFS)</Typo.H3>
             <Typo.Paragraph>
@@ -540,7 +557,7 @@ export default function Page() {
               offenbaren, soweit das für deren Tätigkeit erforderlich ist. Das
               Berufsrecht regelt in{" "}
               <Ext href={SRC.stberg}>§ 62a StBerG</Ext> und{" "}
-              <Ext href={SRC.brao}>§ 43e BRAO</Ext>, was dafür nötig ist:
+              <Ext href={SRC.brao}>§ 43e BRAO</Ext>, was dafür nötig ist, unter anderem:
             </Typo.Paragraph>
             <Typo.List>
               <Typo.ListItem>
@@ -552,12 +569,20 @@ export default function Page() {
                 Folgen.
               </Typo.ListItem>
               <Typo.ListItem>
+                Der Dienstleister darf sich nur so weit Kenntnis verschaffen,
+                wie es für den Vertrag erforderlich ist.
+              </Typo.ListItem>
+              <Typo.ListItem>
                 Der Vertrag legt fest, ob weitere Personen eingesetzt werden
                 dürfen.
               </Typo.ListItem>
               <Typo.ListItem>
                 Bei Leistungen im Ausland muss der Schutz der Geheimnisse
                 grundsätzlich mit dem im Inland vergleichbar sein.
+              </Typo.ListItem>
+              <Typo.ListItem>
+                Dient die Leistung unmittelbar einem einzelnen Mandat, muss der
+                Mandant einwilligen.
               </Typo.ListItem>
             </Typo.List>
             <Typo.Paragraph>
@@ -586,8 +611,9 @@ export default function Page() {
             <Typo.H3>So lösen wir das bei Bluebatch</Typo.H3>
             <Typo.Paragraph>
               Unser Private Claude AI Gateway läuft bei AWS in Frankfurt. Es
-              hält Verbrauch und Kosten fest, keine Inhalte. Claude Fable bieten
-              wir dort derzeit nicht an. Verträge und
+              hält Verbrauch und Kosten fest, keine Inhalte. Modelle ohne
+              EU-Profil bieten wir dort nicht an, derzeit also weder Opus 5.6
+              noch Fable. Verträge und
               Unterauftragnehmer finden Sie auf der Seite{" "}
               <Link href="/managed-claude/datenschutz" className={linkClass}>
                 Claude Datenschutz
@@ -620,7 +646,7 @@ export default function Page() {
                   question:
                     "Wie verhindere ich, dass Claude meine Daten speichert?",
                   answer:
-                    "In den Claude-Apps können Sie Chats löschen, sie verschwinden dann innerhalb von 30 Tagen von den Servern. Ganz ohne Speicherung geht es nur über die Claude API mit Freigabe oder über Amazon Bedrock mit einem Modell ohne Speicherpflicht und dem Modus none.",
+                    "In den Claude-Apps können Sie Chats löschen, sie verschwinden dann innerhalb von 30 Tagen von den Servern. Ohne Speicherung geht es zum Beispiel über die Claude API oder Claude Code in Enterprise, jeweils mit Freigabe, oder über Amazon Bedrock mit einem Modell ohne Speicherpflicht und dem Modus none. Opus 5.6 und Fable brauchen überall eine eigene Berechtigung.",
                 },
                 {
                   question: "Speichert Claude meine Daten für immer?",
