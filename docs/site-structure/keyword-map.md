@@ -52,6 +52,7 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 - „claude projects“ → `/blog/claude-projects` (keine Daten, Stand 2026-12-11, DataForSEO nicht verfügbar). Nebenkeywords: claude projekte, claude projektkoordinator, claude project coordinator.
 - „claude code agent teams“ (480, Stand 2026-12-21) → `/blog/claude-code-agent-teams`. Nebenkeywords: claude agent teams 590, claude code teams 390, agent teams claude code 70/15, claude code multi agent 110/32, claude code orchestrator 70/18, claude code swarm 50. „claude code subagents“ 320/5 bleibt für den geplanten Subagents-Beitrag.
 - „claude opus 5.6“ (260 im Schnitt, 2.400 im November, Stand 2026-12-22) → `/blog/claude-opus-5-6`. Nebenkeywords: opus 5.6 1600 (November 18.100), claude opus kosten 170, claude opus preis 90, claude eu 70.
+- „claude zero data retention“ (50 im Schnitt, 90 im November, Stand 2026-12-23) → `/blog/claude-zero-data-retention`. Nebenkeywords: zero data retention 320 (November 720), anthropic zero data retention 30, claude data retention 20, anthropic data retention 10. „claude datenschutz“ und „claude dsgvo“ bleiben bei `managed-claude/datenschutz`.
 - „claude vs chatgpt“ → `/blog/claude-cowork-vs-copilot-chatgpt`.
 - „amazon bedrock“ → `/blog/amazon-bedrock`, deshalb nur „aws bedrock claude“ auf wie-es-funktioniert.
 - „mcp server erstellen“ → `integrationen/mcp-server-erstellen`.
