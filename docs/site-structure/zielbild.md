@@ -6,7 +6,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 [`grundsaetze.md`](grundsaetze.md).
 
 <!-- zielbild:stand -->
-**Stand 2026-11-25:** 399 Seiten im Baum, davon 248 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
+**Stand 2026-12-24:** 410 Seiten im Baum, davon 259 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
 <!-- /zielbild:stand -->
 
 ## So wird der Baum gepflegt
@@ -52,6 +52,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
       - `ki-agent-kaufen` MONEY · live
       - `ki-agent-kostenlos` CONTENT · live
       - `ki-chatbot-fuer-unternehmen` MONEY · live
+    - `claude-audit` MONEY · live · Claude Audit für 1.000 € Festpreis: Skills, MCP-Server, Rechte und Konten. Preis und Umfang stehen in `lib/claude-audit.ts`
     - `governance-compliance/` HUB · live · Governance, Compliance und Guardrails für Claude Enterprise. Jede Unterseite zeigt ihren Preis, bestellt wird per Formular, bezahlt per Rechnung nach der Bestellung
       - `webinar` MONEY · live · Kostenloses Webinar: Governance, Compliance und Guardrails für Claude Enterprise von Anthropic konfigurieren
       - `studie` MONEY · live · Studie Claude Enterprise Compliance: geladener Kreis, Fragebogen über 6 Wochen, Teilnahme 1.000 €, Ergebnisse inklusive
@@ -261,7 +262,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 ## Blog
 
 - `blog/` HUB · live · Blog-Übersicht
-  - `*` CONTENT · 84 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
+  - `*` CONTENT · 92 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
 
 ## Standorte
 
@@ -275,6 +276,8 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
   - `sensitiv-ai-2` LANDING · live, noindex · Vergleichsfassung: Handy zuerst, Portal, Startpaket 5.000 €
   - `claude-insolvenzverwalter` LANDING · live, noindex · Private Claude für Insolvenzkanzleien (Meta iv-run-0001)
   - `claude-ma-private-equity` LANDING · live, noindex · Private Claude für M&A, PE und VC (Meta ma-run-0001)
+  - `claude-code-audit` LANDING · live, noindex · Claude Audit für Entwicklungsteams, Aufhänger skills.sh
+  - `claude-audit-kanzlei` LANDING · live, noindex · Claude Audit für Steuerberater und Rechtsanwälte
   - `claude-cowork-schulung` LANDING · live, noindex · Passt zum Cowork-Hub, branchenoffen, 399 €
   - `impressum-funnel` SYS · live, noindex · Impressum im Funnel-Layout
   - `datenschutz-funnel` SYS · live, noindex · Datenschutz im Funnel-Layout

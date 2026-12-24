@@ -2,6 +2,7 @@
 // Mock-Screenshots als Komponenten: gestochen scharf, ohne Bilddateien,
 // Texte bleiben änderbar.
 
+export { default as AuditReportMock } from "./audit-report-mock";
 export { default as BrowserFrame } from "./browser-frame";
 export { default as ClaudeDesktopMock } from "./claude-desktop-mock";
 export { default as CodeWindow } from "./code-window";
