@@ -25,6 +25,7 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 | `managed-claude/zentrale-steuerung` | ki compliance 260/0 | ki-richtlinien für unternehmen 40/0, claude admin console 40, claude skills 8100/0 (nur Nebenkeyword, Absicht ist informativ) |
 | `managed-claude/wie-es-funktioniert` | aws bedrock claude 140/16 | amazon bedrock claude 50, claude aws bedrock 50, bedrock claude 40 |
 | `managed-claude/onboarding` | ki einführung 140/8 | einführung in die ki 90/6, claude cowork einrichten 40 |
+| `managed-claude/claude-audit` | claude audit 10 (November 20, Stand 2026-12-24) | ki audit 110, claude sicherheit 50, ist claude sicher 110, mcp security 70. Kaum Suchvolumen, die Seite lebt von Blog, Ads und Direktansprache |
 | `managed-claude/coaching` | ki schulung 2400/8 | ki schulung für mitarbeiter 390/0, ki kompetenz schulung 260/2, ki coaching 260/0, ki schulung pflicht 210/7, ki-schulung für unternehmen 170/9 |
 | `managed-claude/coaching/paket-m` | ki workshop für unternehmen 50/0 | ki seminare für unternehmen 30 |
 | `managed-claude/coaching/paket-l` | ki beratung für unternehmen 170/6 | ki-beauftragter schulung 70/2, ki strategie für unternehmen 40 |
@@ -54,6 +55,7 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 - „claude opus 5.6“ (260 im Schnitt, 2.400 im November, Stand 2026-12-22) → `/blog/claude-opus-5-6`. Nebenkeywords: opus 5.6 1600 (November 18.100), claude opus kosten 170, claude opus preis 90, claude eu 70.
 - „claude zero data retention“ (50 im Schnitt, 90 im November, Stand 2026-12-23) → `/blog/claude-zero-data-retention`. Nebenkeywords: zero data retention 320 (November 720), anthropic zero data retention 30, claude data retention 20, anthropic data retention 10. „claude datenschutz“ und „claude dsgvo“ bleiben bei `managed-claude/datenschutz`.
 - „claude fable 5.2“ (720 im Schnitt, 8.100 im November, Stand 2026-12-24) → `/blog/claude-fable-5-2`. Nebenkeywords: fable 5.2 3600 (November 40.500), claude fable 5400, claude fable kosten 50, claude fable preis 30, claude fable eu 10.
+- „skills.sh malware“ (keine Daten, neues Ereignis, Stand 2026-12-24) → `/blog/skills-sh-malware`. Nebenkeywords: claude code security 720 (November 110), claude skills security 10, claude code sicherheit 30. „skills.sh“ (1900) bleibt Nebenkeyword von `/blog/claude-skills`.
 - „claude vs chatgpt“ → `/blog/claude-cowork-vs-copilot-chatgpt`.
 - „amazon bedrock“ → `/blog/amazon-bedrock`, deshalb nur „aws bedrock claude“ auf wie-es-funktioniert.
 - „mcp server erstellen“ → `integrationen/mcp-server-erstellen`.

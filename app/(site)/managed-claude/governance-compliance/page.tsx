@@ -117,7 +117,11 @@ export default function Page() {
           />
         </SimpleGrid>
         <Typo.Paragraph className="mt-8 text-center text-sm text-gray-500">
-          Alle Preise zzgl. USt.
+          Alle Preise zzgl. USt. Claude läuft schon bei Ihnen? Dann prüft das{" "}
+          <InternalLink href="/managed-claude/claude-audit" variant="underline">
+            Claude Audit für 1.000 €
+          </InternalLink>{" "}
+          Ihre Einrichtung.
         </Typo.Paragraph>
       </ContentWrapper>
 
