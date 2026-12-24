@@ -423,7 +423,8 @@ export default function Page() {
               <Ext href={SRC.awsRetention}>für ein einzelnes Projekt</Ext>.
               Sonst ist mit derselben Einstellung auch Opus 5.6 freigeschaltet,
               samt Speicherung. Modelle ohne Speicherpflicht wie Opus 5.5 sind
-              davon nicht betroffen. Projekte sind an diesem Endpunkt{" "}
+              davon nicht betroffen. Projekte sind am Endpunkt{" "}
+              <code>bedrock-runtime</code>{" "}
               <Ext href={SRC.projects}>noch eine Vorschau</Ext>, das Projekt
               legen Sie vorher mit <code>create-project</code> an.
             </Typo.Paragraph>
