@@ -228,7 +228,7 @@ const faqs = [
   {
     question: "Darf ich Mandantendaten über die API schicken?",
     answer:
-      "Ja, dafür ist der Weg über das Gateway gebaut. Bei Haiku 5.5, Sonnet 5.5 und Opus 5.5 bleiben die Anfragen in der EU, und AWS Bedrock speichert Prompts und Antworten nicht. Zum Training werden sie nicht genutzt. Anders ist es bei Opus 5.6 und Fable: Dort verlangt AWS im Standard bis zu 30 Tage Speicherung, und ein EU-Profil fehlt (Stand 23. Dezember 2026). Die Vertragskette mit Auftragsverarbeitung nach Art. 28 DSGVO ist auf Berufsgeheimnisträger nach § 203 StGB, § 62a StBerG und § 43e BRAO ausgelegt.",
+      "Ja, dafür ist der Weg über das Gateway gebaut. Opus 5.6 und Fable gehören derzeit nicht zum Angebot im Gateway. Bei Haiku 5.5, Sonnet 5.5 und Opus 5.5 bleiben die Anfragen in der EU, und AWS Bedrock speichert Prompts und Antworten nicht. Zum Training werden sie nicht genutzt. Allgemein gilt auf Bedrock: Für Opus 5.6 und Fable verlangt AWS im Standard bis zu 30 Tage Speicherung. Für Fable 5.2 gibt es inzwischen ein EU-Profil, für Opus 5.6 noch nicht (Stand 24. Dezember 2026). Die Vertragskette mit Auftragsverarbeitung nach Art. 28 DSGVO ist auf Berufsgeheimnisträger nach § 203 StGB, § 62a StBerG und § 43e BRAO ausgelegt.",
   },
 ];
 
