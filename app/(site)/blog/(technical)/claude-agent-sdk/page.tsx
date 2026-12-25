@@ -83,6 +83,7 @@ const SRC = {
   secure: `${SDK_DOCS}/secure-deployment`,
   bedrock: "https://code.claude.com/docs/en/amazon-bedrock",
   dataUsage: "https://code.claude.com/docs/en/data-usage",
+  monitoring: "https://code.claude.com/docs/en/monitoring-usage",
   legal: "https://code.claude.com/docs/en/legal-and-compliance",
   rename:
     "https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk",
@@ -149,6 +150,7 @@ options = ClaudeAgentOptions(
     allowed_tools=["mcp__erp__artikel_nachschlagen"],
     permission_mode="dontAsk",
     setting_sources=[],
+    settings='{"cleanupPeriodDays": 30}',
     env={"CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1"},
     max_turns=15,
     max_budget_usd=0.50,
@@ -190,9 +192,9 @@ export default function Page() {
           Das Claude Agent SDK ist eine Bibliothek von Anthropic für Python und
           TypeScript. Sie bringt die Arbeitsschleife und die Werkzeuge von
           Claude Code in eigene Programme. Ein Agent liest damit Dateien, ruft
-          Ihre Funktionen auf und erledigt Aufgaben in mehreren Schritten.
-          Bezahlt wird der Tokenverbrauch. Der Betrieb in der EU ist über Amazon
-          Bedrock möglich.
+          Ihre Funktionen auf und erledigt Aufgaben in mehreren Schritten. Mit
+          API-Schlüssel zahlen Sie den Tokenverbrauch. Der Betrieb in der EU ist
+          über Amazon Bedrock möglich.
         </GeoSummary>
 
         <BlogHero.Meta>
@@ -235,12 +237,13 @@ export default function Page() {
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Grenzen:</strong> Rechte, Rundenzahl und Budget legen
-                Sie im Code fest. Ohne Angabe gibt es{" "}
+                Sie im Code fest. Für Runden und Budget gibt es ohne Angabe{" "}
                 <Ext href={SRC.loop}>kein Limit</Ext>.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>EU:</strong> Über Amazon Bedrock läuft derselbe Code mit
-                einem EU-Profil. Dafür ändern Sie nur Umgebungsvariablen.
+                einem EU-Profil. Im Code ändert sich nichts, Sie brauchen ein
+                freigeschaltetes AWS-Konto und einige Umgebungsvariablen.
               </Typo.ListItem>
             </Typo.List>
           </div>
@@ -397,9 +400,11 @@ export default function Page() {
                 Eine .env-Datei lädt es nicht von selbst.
               </Ext>{" "}
               Für TypeScript installieren Sie stattdessen
-              @anthropic-ai/claude-agent-sdk über npm. Die Optionen heißen dort
-              gleich, nur in anderer Schreibweise, etwa allowedTools statt
-              allowed_tools.
+              @anthropic-ai/claude-agent-sdk über npm. Die Optionen aus dem
+              Beispiel heißen dort fast gleich, etwa allowedTools statt
+              allowed_tools. Ein Unterschied: env ersetzt in TypeScript{" "}
+              <Ext href={SRC.hosting}>die ganze Umgebung</Ext>, übergeben Sie
+              deshalb auch process.env.
             </Typo.Paragraph>
 
             <Typo.H3>Schritt 2: Eine Testanfrage anlegen</Typo.H3>
@@ -461,8 +466,17 @@ export default function Page() {
                 <DataTable.Row>
                   <DataTable.Cell bold>setting_sources=[]</DataTable.Cell>
                   <DataTable.Cell>
-                    Der Agent übernimmt keine Benutzer- und Projekteinstellungen
+                    Der Agent übernimmt{" "}
+                    <Ext href={SRC.features}>
+                      keine Benutzer- und Projekteinstellungen
+                    </Ext>{" "}
                     vom Rechner. Zentrale Richtlinien der IT gelten weiter.
+                  </DataTable.Cell>
+                </DataTable.Row>
+                <DataTable.Row>
+                  <DataTable.Cell bold>settings</DataTable.Cell>
+                  <DataTable.Cell>
+                    Setzt die Aufbewahrung lokaler Protokolle auf 30 Tage.
                   </DataTable.Cell>
                 </DataTable.Row>
                 <DataTable.Row>
@@ -521,8 +535,12 @@ export default function Page() {
             </Typo.H2>
             <Typo.Paragraph>
               Für Kundendaten zählt, wo das Modell rechnet. Das SDK unterstützt
-              Amazon Bedrock direkt. Der Python-Code bleibt gleich, Sie setzen
-              nur AWS-Zugangsdaten und diese Variablen:
+              Amazon Bedrock direkt. Der Python-Code bleibt gleich. Einmalig
+              füllen Sie je AWS-Konto{" "}
+              <Ext href={SRC.bedrock}>
+                das Formular zum Anwendungsfall aus und vergeben die IAM-Rechte
+              </Ext>
+              . Danach setzen Sie AWS-Zugangsdaten und diese Variablen:
             </Typo.Paragraph>
             <CodeBlock
               language="bash"
@@ -576,8 +594,14 @@ export default function Page() {
                 <Ext href={SRC.dataUsage}>
                   im Klartext, standardmäßig 30 Tage
                 </Ext>
-                . Darin stehen auch die gelesenen Kundendaten. Die Frist regelt
-                cleanupPeriodDays.
+                . Darin stehen auch die gelesenen Kundendaten. Achtung: Mit
+                setting_sources=[] löscht Claude Code alte Protokolle{" "}
+                <Ext href={SRC.monitoring}>
+                  nur, wenn Sie cleanupPeriodDays selbst mitgeben
+                </Ext>
+                , wie im Beispiel über settings. Das Löschen läuft im
+                Hintergrund, ein sehr kurzer Lauf kann vorher enden.
+                Kontrollieren Sie den Ordner deshalb regelmäßig.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Fremde Inhalte:</strong> Eine E-Mail oder Datei kann
@@ -714,9 +738,11 @@ export default function Page() {
               </Typo.ListItem>
               <Typo.ListItem>
                 Seit Oktober 2026 enthalten Max, Ultra und Team ein monatliches
-                API-Guthaben. Es gilt für das Agent SDK, wenn Sie einen
-                API-Schlüssel der verknüpften Console-Organisation verwenden,
-                aber <Ext href={SRC.credits}>nicht für Bedrock</Ext>.
+                API-Guthaben. Sie rufen es ab, indem Sie das Abo mit einer
+                Console-Organisation verknüpfen, bei Team macht das ein Owner.
+                Es gilt für das Agent SDK, wenn Sie einen API-Schlüssel der
+                verknüpften Console-Organisation verwenden, aber{" "}
+                <Ext href={SRC.credits}>nicht für Bedrock</Ext>.
               </Typo.ListItem>
               <Typo.ListItem>
                 Wer ein Produkt oder einen Dienst baut, soll einen{" "}
@@ -741,6 +767,7 @@ export default function Page() {
 
           <div id="faq">
             <FaqContainer
+              headline="Häufige Fragen zum Claude Agent SDK"
               faqs={[
                 {
                   question: "Was ist das Claude Agent SDK?",
@@ -775,11 +802,7 @@ export default function Page() {
                     "Das Claude Code SDK heißt seit September 2025 Claude Agent SDK. In Python ersetzen Sie claude-code-sdk durch claude-agent-sdk und ClaudeCodeOptions durch ClaudeAgentOptions.",
                 },
               ]}
-            >
-              <FaqContainer.Headline>
-                Häufige Fragen zum Claude Agent SDK
-              </FaqContainer.Headline>
-            </FaqContainer>
+            />
           </div>
 
           <Separator />
