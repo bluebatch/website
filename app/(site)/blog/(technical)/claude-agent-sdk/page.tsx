@@ -242,8 +242,8 @@ export default function Page() {
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>EU:</strong> Über Amazon Bedrock läuft derselbe Code mit
-                einem EU-Profil. Im Code ändert sich nichts, Sie brauchen ein
-                freigeschaltetes AWS-Konto und einige Umgebungsvariablen.
+                einem EU-Profil. Sie brauchen ein freigeschaltetes AWS-Konto und
+                einige Umgebungsvariablen.
               </Typo.ListItem>
             </Typo.List>
           </div>
@@ -599,9 +599,10 @@ export default function Page() {
                 <Ext href={SRC.monitoring}>
                   nur, wenn Sie cleanupPeriodDays selbst mitgeben
                 </Ext>
-                , wie im Beispiel über settings. Das Löschen läuft im
-                Hintergrund, ein sehr kurzer Lauf kann vorher enden.
-                Kontrollieren Sie den Ordner deshalb regelmäßig.
+                , wie im Beispiel über settings, oder die IT den Wert zentral
+                vorgibt. Das Löschen läuft im Hintergrund, ein sehr kurzer Lauf
+                kann vorher enden. Kontrollieren Sie den Ordner deshalb
+                regelmäßig.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Fremde Inhalte:</strong> Eine E-Mail oder Datei kann
