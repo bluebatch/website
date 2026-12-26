@@ -71,6 +71,7 @@ const SRC = {
   flex: `${MS_COPILOT}/manage/copilot-flex-routing`,
   privacy: `${MS_COPILOT}/plan/microsoft-365-copilot-privacy`,
   web: "https://learn.microsoft.com/en-us/microsoft-365-copilot/manage-public-web-access",
+  eudb: `${MS_EUDB}/eu-data-boundary-learn`,
   transfers: `${MS_EUDB}/eu-data-boundary-ongoing-partial-transfers`,
   launch56:
     "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
@@ -82,7 +83,7 @@ const SRC = {
 };
 
 const STARTING_POINTS = [
-  ["Nie etwas ausgewählt", "An, für alle Benutzer", "Nur Modelle in der EU"],
+  ["Nie etwas ausgewählt", "An, für alle Benutzer", "Nur Modelle mit EU-Zusage"],
   [
     "Claude schon freigegeben",
     "An, Benutzer und Gruppen wie bisher",
@@ -126,7 +127,7 @@ export default function Page() {
           Claude in Copilot kann seit dem 9. Dezember 2026 innerhalb der
           EU-Datengrenze von Microsoft laufen, aber nur mit Opus 5.5 und Sonnet
           5.5. Viele Unternehmen haben Claude seitdem automatisch an. Wer
-          Verarbeitung nur in der EU will, wählt die EU-Modelle, schaltet Flex
+          innerhalb dieser Grenze bleiben will, wählt die EU-Modelle, schaltet Flex
           Routing aus und lässt Modelle mit Datenspeicherung gesperrt.
         </GeoSummary>
 
@@ -234,8 +235,10 @@ export default function Page() {
             </Typo.H2>
             <Typo.Paragraph>
               Die EU-Datengrenze (EU Data Boundary) ist die Zusage von
-              Microsoft, Kundendaten in einem festgelegten Gebiet zu speichern
-              und zu verarbeiten. Für Claude gilt sie bisher{" "}
+              Microsoft, Kundendaten{" "}
+              <Ext href={SRC.eudb}>in der EU und den EFTA-Staaten</Ext> zu
+              speichern und zu verarbeiten, also auch in der Schweiz, Norwegen,
+              Island und Liechtenstein. Für Claude gilt sie bisher{" "}
               <Ext href={SRC.claude}>nur für zwei Modelle</Ext>. Der Stand der
               Microsoft-Dokumentation vom 23. Dezember 2026:
             </Typo.Paragraph>
@@ -246,7 +249,7 @@ export default function Page() {
                   <DataTable.HeaderCell>EU-Zusage</DataTable.HeaderCell>
                   <DataTable.HeaderCell>Bedingungen von</DataTable.HeaderCell>
                   <DataTable.HeaderCell>
-                    Speicherung bei Anthropic
+                    Inhalte bei Anthropic gespeichert
                   </DataTable.HeaderCell>
                 </DataTable.Row>
               </DataTable.Head>
@@ -266,7 +269,10 @@ export default function Page() {
               Unterauftragsverarbeiter von Microsoft. Es gelten also die
               Produktbedingungen und der Auftragsverarbeitungsvertrag von
               Microsoft. Einen eigenen Vertrag mit Anthropic brauchen Sie dafür
-              nicht.
+              nicht. Eingaben und Antworten verwendet Microsoft laut eigener
+              Angabe <Ext href={SRC.privacy}>nicht zum Training</Ext> der
+              Basismodelle, speichert sie aber als Copilot-Verlauf in Ihrer
+              Microsoft-365-Umgebung.
             </Typo.Paragraph>
             <Typo.H3>Sonderfall Opus 5.6</Typo.H3>
             <Typo.Paragraph>
@@ -288,7 +294,8 @@ export default function Page() {
               <Link href="/blog/claude-opus-5-6" className={linkClass}>
                 Claude Opus 5.6
               </Link>
-              .
+              . Für die Fable-Modelle von Anthropic gelten in Copilot dieselben
+              Regeln.
             </Typo.Paragraph>
           </div>
 
@@ -329,6 +336,8 @@ export default function Page() {
               rechnen, auch wenn Sie die EU-Modelle gewählt haben. Bei
               Umgebungen, die nach dem 25. März 2026 angelegt wurden, ist es ab
               Werk an. Bei älteren empfiehlt Microsoft, den Stand zu prüfen.
+              Sperren Sie es hier, ist es auch für Copilot Studio und die Power
+              Platform aus.
             </Typo.Paragraph>
             <Typo.H3>
               3. Modelle mit Speicherung: „Anthropic models with Data Retention“
@@ -425,8 +434,9 @@ export default function Page() {
                 hier greift, klären Sie am besten vor dem Start.
               </Typo.ListItem>
               <Typo.ListItem>
-                <strong>Wer prüft nach?</strong> Microsoft will weitere Modelle
-                in die EU-Datengrenze aufnehmen. Ein fester Termin im Quartal
+                <strong>Wer prüft nach?</strong> Microsoft will{" "}
+                <Ext href={SRC.message}>weitere Modelle</Ext> in die
+                EU-Datengrenze aufnehmen. Ein fester Termin im Quartal
                 reicht, um Modelle und Einstellungen abzugleichen.
               </Typo.ListItem>
             </Typo.List>
@@ -484,9 +494,14 @@ export default function Page() {
               <Link href="/managed-claude/claude-app" className={linkClass}>
                 Claude App für Unternehmen
               </Link>
-              . Auch dort gilt eine Grenze: Für{" "}
-              <Ext href={SRC.card55}>Opus 5.5</Ext> gibt es bei AWS ein
-              EU-Profil, für <Ext href={SRC.card56}>Opus 5.6</Ext> bisher nicht.
+              .
+            </Typo.Paragraph>
+            <Typo.Paragraph>
+              Auch dort gibt es Grenzen. Das Gateway steht in Frankfurt, das
+              Modell <Ext href={SRC.card55}>Opus 5.5</Ext> rechnet aber über das
+              EU-Profil von AWS in mehreren EU-Regionen, nicht nur in
+              Deutschland. Für <Ext href={SRC.card56}>Opus 5.6</Ext> gibt es
+              bisher kein EU-Profil.
             </Typo.Paragraph>
             <Typo.Paragraph>
               Beides schließt sich nicht aus. Welches Werkzeug bei welchen
@@ -540,7 +555,7 @@ export default function Page() {
                   question:
                     "Was passiert mit den Daten, die ich in Claude in Copilot eingebe?",
                   answer:
-                    "Microsoft speichert Eingaben und Antworten als Copilot-Verlauf in Microsoft 365. Zum Training der Basismodelle werden sie laut Microsoft nicht verwendet. Anthropic speichert sie nur bei Modellen mit Datenspeicherung, meist bis zu 30 Tage.",
+                    "Microsoft speichert Eingaben und Antworten als Copilot-Verlauf in Microsoft 365. Zum Training der Basismodelle werden sie laut Microsoft nicht verwendet. Anthropic speichert sie nur bei Modellen mit Datenspeicherung, meist bis zu 30 Tage, bei möglichen Regelverstößen bis zu zwei Jahre.",
                 },
                 {
                   question: "Kann ich Claude in Copilot wieder abschalten?",
