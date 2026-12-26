@@ -79,7 +79,8 @@ const SRC = {
   card56: `${AWS_DOCS}/model-card-anthropic-claude-opus-5-6.html`,
   stgb: "https://www.gesetze-im-internet.de/stgb/__203.html",
   betrvg: "https://www.gesetze-im-internet.de/betrvg/__87.html",
-  gdpr: "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=de",
+  gdpr:
+    "https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Broschueren/INFO1.pdf?__blob=publicationFile",
 };
 
 const STARTING_POINTS = [
