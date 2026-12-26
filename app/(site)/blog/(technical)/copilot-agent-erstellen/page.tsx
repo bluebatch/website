@@ -515,6 +515,18 @@ export default function Page() {
               </Link>
               .
             </Typo.Paragraph>
+            <Typo.Paragraph>
+              <strong>Hinweis vom 26. Dezember 2026:</strong> Für Claude in
+              Copilot gelten seit dem 9. Dezember neue Regeln. Den aktuellen
+              Stand lesen Sie im Beitrag{" "}
+              <Link
+                href="/blog/claude-in-copilot"
+                className="text-primary-600 hover:underline"
+              >
+                Claude in Copilot: Was in der EU gilt
+              </Link>
+              .
+            </Typo.Paragraph>
           </div>
 
           <Separator />
