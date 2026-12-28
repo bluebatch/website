@@ -433,12 +433,13 @@ export default function Page() {
             </Typo.List>
             <Typo.Paragraph>
               Geplante Aufgaben laufen in der Cloud, auch wenn Ihr Rechner aus
-              ist. Bei Enterprise muss die Cloud dafür erst{" "}
-              <Ext href={SRC.team}>freigeschaltet</Ext> sein. Die Ausnahme: Wählen Sie einen Ordner auf Ihrem Computer,{" "}
+              ist. Die Ausnahme: Wählen Sie einen Ordner auf Ihrem Computer,{" "}
               <Ext href={SRC.schedule}>
                 muss er wach und Claude Desktop geöffnet sein
               </Ext>
-              . Lesen Sie in den ersten vier Wochen jedes Ergebnis. Was Sie
+              . Bei Enterprise muss die Cloud erst{" "}
+              <Ext href={SRC.team}>freigeschaltet</Ext> sein. Lesen Sie in den
+              ersten vier Wochen jedes Ergebnis. Was Sie
               korrigieren, gehört zurück in den Skill.
             </Typo.Paragraph>
           </div>
