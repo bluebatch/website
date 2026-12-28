@@ -6,7 +6,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 [`grundsaetze.md`](grundsaetze.md).
 
 <!-- zielbild:stand -->
-**Stand 2026-12-25:** 411 Seiten im Baum, davon 260 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
+**Stand 2026-12-28:** 415 Seiten im Baum, davon 264 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
 <!-- /zielbild:stand -->
 
 ## So wird der Baum gepflegt
@@ -262,7 +262,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 ## Blog
 
 - `blog/` HUB · live · Blog-Übersicht
-  - `*` CONTENT · 93 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
+  - `*` CONTENT · 95 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
 
 ## Standorte
 
@@ -276,6 +276,8 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
   - `sensitiv-ai-2` LANDING · live, noindex · Vergleichsfassung: Handy zuerst, Portal, Startpaket 5.000 €
   - `claude-insolvenzverwalter` LANDING · live, noindex · Private Claude für Insolvenzkanzleien (Meta iv-run-0001)
   - `claude-ma-private-equity` LANDING · live, noindex · Private Claude für M&A, PE und VC (Meta ma-run-0001)
+  - `claude-anwaelte` LANDING · live, noindex · Private Claude für Anwaltskanzleien, Schwerpunkt actaport (Meta anwaelte-r0002)
+  - `claude-healthcare` LANDING · live, noindex · Private Claude für Arztpraxen, Zahnarztpraxen und MVZ (Meta healthcare-r0002)
   - `claude-code-audit` LANDING · live, noindex · Claude Audit für Entwicklungsteams, Aufhänger skills.sh
   - `claude-audit-kanzlei` LANDING · live, noindex · Claude Audit für Steuerberater und Rechtsanwälte
   - `claude-cowork-schulung` LANDING · live, noindex · Passt zum Cowork-Hub, branchenoffen, 399 €
