@@ -85,6 +85,10 @@ const SRC = {
   overview3p: `${DESKTOP_3P}/overview`,
   schedule3p: `${DESKTOP_3P}/scheduled-tasks`,
   features3p: `${DESKTOP_3P}/feature-matrix`,
+  bedrock3p: `${DESKTOP_3P}/bedrock`,
+  subagents: "https://code.claude.com/docs/en/sub-agents",
+  managedAgents:
+    "https://platform.claude.com/docs/en/managed-agents/overview",
   opus55:
     "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html",
   stgb: "https://www.gesetze-im-internet.de/stgb/__203.html",
@@ -115,7 +119,7 @@ Jeden Montag eine Übersicht aller offenen Angebote,
 die älter als 14 Tage sind.
 
 Quellen
-Nur der Ordner "Angebote 2027" und der Kalender des Vertriebs.
+Nur der Ordner "Offene Angebote" und der Kalender des Vertriebs.
 
 Ergebnis
 Eine Tabelle mit Kunde, Betrag, Datum, letztem Kontakt und
@@ -127,8 +131,9 @@ Regeln
 - Am Ende melden, wie viele Angebote geprüft wurden.
 
 Anhalten und nachfragen
-Wenn der Ordner leer ist oder zwei Angebote
-sich widersprechen.
+Wenn der Ordner leer ist oder zwei Angebote sich
+widersprechen. Bei einem Lauf nach Zeitplan offene Punkte
+oben im Ergebnis nennen.
 `;
 
 const TASKS = [
@@ -153,7 +158,7 @@ const LOCATIONS = [
   [
     "Verarbeitung",
     "Server von Anthropic und dessen Cloud-Anbietern",
-    "AWS, in der Region, die Sie festlegen",
+    "AWS, je nach Profil in einer Region oder verteilt innerhalb der EU",
   ],
   ["Gesprächsverlauf", "Claude-Konto, Speicherung in den USA", "Auf dem Rechner"],
   [
@@ -268,7 +273,10 @@ export default function Page() {
               </DataTable.Body>
             </DataTable>
             <Typo.Paragraph>
-              Für Büro, Vertrieb, Einkauf und Kanzlei ist der zweite Weg der
+              <Ext href={SRC.subagents}>Subagenten</Ext> und{" "}
+              <Ext href={SRC.managedAgents}>Managed Agents</Ext> (noch in der
+              Beta) richten sich an Entwickler. Für Büro, Vertrieb, Einkauf und
+              Kanzlei ist der zweite Weg der
               richtige, um ihn geht es hier. Cowork gehört zu allen{" "}
               <Ext href={SRC.cowork}>bezahlten Plänen</Ext>. Anthropic führt
               Chat und Cowork gerade{" "}
@@ -425,7 +433,8 @@ export default function Page() {
             </Typo.List>
             <Typo.Paragraph>
               Geplante Aufgaben laufen in der Cloud, auch wenn Ihr Rechner aus
-              ist. Die Ausnahme: Wählen Sie einen Ordner auf Ihrem Computer,{" "}
+              ist. Bei Enterprise muss die Cloud dafür erst{" "}
+              <Ext href={SRC.team}>freigeschaltet</Ext> sein. Die Ausnahme: Wählen Sie einen Ordner auf Ihrem Computer,{" "}
               <Ext href={SRC.schedule}>
                 muss er wach und Claude Desktop geöffnet sein
               </Ext>
@@ -486,7 +495,7 @@ export default function Page() {
             </Typo.Paragraph>
             <BlogImage
               src="/blog/claude-agenten-einrichten/betrieb.png"
-              alt="Zwei Betriebsarten für Claude Agenten: Cowork in der Cloud läuft bei Anthropic mit Speicherung in den USA und auch bei ausgeschaltetem Rechner, Claude Desktop über AWS Bedrock verarbeitet in der gewählten EU-Region und braucht einen wachen Rechner"
+              alt="Zwei Betriebsarten für Claude Agenten: Cowork in der Cloud läuft bei Anthropic mit Speicherung in den USA und auch bei ausgeschaltetem Rechner, Claude Desktop über AWS Bedrock verarbeitet je nach Einstellung innerhalb der EU und braucht einen wachen Rechner"
               width={1200}
               height={675}
             />
@@ -522,13 +531,18 @@ export default function Page() {
               <Ext href={SRC.schedule3p}>letzten verpassten Lauf nach</Ext>,
               sobald er wieder wach ist. Für die EU wählt man ein passendes
               Profil: Bei <Ext href={SRC.opus55}>Opus 5.5</Ext> verteilt AWS die
-              Anfragen dann auf mehrere EU-Regionen, darunter Frankfurt.
+              Anfragen dann auf mehrere EU-Regionen, darunter Frankfurt. Lassen
+              Sie in der <Ext href={SRC.bedrock3p}>Modellliste</Ext> nur Profile
+              für die EU zu, sonst können auch globale Profile zur Auswahl
+              stehen.
             </Typo.Paragraph>
             <Typo.H3>Kanzleien und andere Berufsgeheimnisträger</Typo.H3>
             <Typo.Paragraph>
               Nach <Ext href={SRC.stgb}>§ 203 StGB</Ext> dürfen
-              Berufsgeheimnisträger Geheimnisse gegenüber mitwirkenden Personen
-              nur offenbaren, soweit das für deren Tätigkeit erforderlich ist.
+              Berufsgeheimnisträger Geheimnisse gegenüber mitwirkenden
+              Dienstleistern offenbaren, soweit das erforderlich ist, um deren
+              Leistung in Anspruch zu nehmen. Sie müssen außerdem dafür sorgen,
+              dass diese zur Geheimhaltung verpflichtet werden.
               Ein Agent mit Zugriff auf das ganze Postfach passt dazu schlecht.
               Klären Sie Verträge und Zugriffe vorher. Das ist eine Einordnung,
               keine Rechtsberatung. Mehr steht unter{" "}
@@ -556,7 +570,8 @@ export default function Page() {
             <Typo.List>
               <Typo.ListItem>
                 <strong>Modus bewusst wählen:</strong> Bei „Manual“ fragt Claude
-                nach, bei „Auto“ prüft eine Automatik jede Aktion und{" "}
+                nach, bei „Auto“ prüft eine Automatik
+                die meisten Aktionen und{" "}
                 <Ext href={SRC.cowork}>kann riskante übersehen</Ext>. Auto wird
                 bei Pro, Max, Ultra und Team gerade zum Standard. „Skip“ prüft
                 nichts und hat im Unternehmen nichts verloren.
@@ -627,7 +642,8 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.List>
               <Typo.ListItem>
-                <strong>Pro:</strong> 20 US-Dollar im Monat, für eine Person.
+                <strong>Pro:</strong> 20 US-Dollar im Monat, bei jährlicher
+                Zahlung 17 US-Dollar, für eine Person.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Team:</strong> 25 US-Dollar je Platz und Monat, bei
@@ -701,6 +717,7 @@ export default function Page() {
 
           <div id="faq">
             <FaqContainer
+              headline="Häufige Fragen zu Claude Agenten"
               faqs={[
                 {
                   question: "Kann man in Claude Agenten erstellen?",
@@ -724,16 +741,12 @@ export default function Page() {
                     "Der Chat beantwortet Fragen Schritt für Schritt. Cowork übernimmt ganze Aufgaben, arbeitet sie selbstständig ab und liefert fertige Dateien. Anthropic führt beide gerade zu einer Oberfläche zusammen, in der Claude selbst entscheidet, was nötig ist.",
                 },
                 {
-                  question: "Kann ein Claude Agent E-Mails verschicken?",
+                  question: "Was kostet ein Claude Agent?",
                   answer:
-                    "Technisch ja, wenn der verbundene Dienst das erlaubt und Sie das Werkzeug freigeben. Für geplante Aufgaben rät Anthropic davon ab, Nachrichten in Ihrem Namen senden zu lassen. Besser ist ein Entwurf, den ein Mensch prüft und abschickt.",
+                    "Der Agent kostet nichts extra, er steckt im bezahlten Plan. Pro kostet 20 US-Dollar im Monat, Team 25 US-Dollar je Platz und Monat, bei jährlicher Zahlung jeweils weniger. Preise ohne Steuern, Stand 28. Dezember 2026.",
                 },
               ]}
-            >
-              <FaqContainer.Headline>
-                Häufige Fragen zu Claude Agenten
-              </FaqContainer.Headline>
-            </FaqContainer>
+            />
           </div>
 
           <Separator />
