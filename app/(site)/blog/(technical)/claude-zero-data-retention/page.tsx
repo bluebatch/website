@@ -227,6 +227,15 @@ export default function Page() {
               </DataTable.Body>
             </DataTable>
             <Typo.Paragraph>
+              <strong>Hinweis vom 29. Dezember 2026:</strong> Für Claude Fable
+              5.2 gibt es auf Bedrock seit dem 23. Dezember ein EU-Profil. Die
+              Speicherpflicht bleibt. Den aktuellen Stand lesen Sie im Beitrag{" "}
+              <Link href="/blog/claude-fable-5-2" className={linkClass}>
+                Claude Fable 5.2 in der EU
+              </Link>
+              .
+            </Typo.Paragraph>
+            <Typo.Paragraph>
               Die Spalte zur Speicherpflicht folgt der{" "}
               <Ext href={SRC.abuse}>AWS-Liste zur Missbrauchserkennung</Ext>.
               Dort stehen Opus 5.6 sowie Fable 5, 5.1 und 5.2. Eine Sonderregel
