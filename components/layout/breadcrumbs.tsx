@@ -12,6 +12,7 @@ const BASE_URL = "https://bluebatch.io";
 
 /** Slug → Anzeige-Label; alles andere wird automatisch formatiert */
 const LABELS: Record<string, string> = {
+  "claude-desktop-geraetepruefung": "Claude Desktop Geräteprüfung",
   branchen: "Branchen",
   grosshandel: "Großhandel",
   steuerberater: "Steuerberater",
