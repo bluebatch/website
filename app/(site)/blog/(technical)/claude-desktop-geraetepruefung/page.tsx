@@ -98,7 +98,7 @@ const COMPARISON = [
   ["Chatverlauf", "Bei Anthropic", "Lokal auf dem Rechner"],
   [
     "Konfiguration",
-    "Admin-Konsole von Anthropic",
+    "Admin-Konsole von Anthropic, einzelne Regeln per Geräteverwaltung",
     "Geräteverwaltung, eigener Konfigurationsserver oder Admin-Konsole",
   ],
   ["Neue Funktionen", "Früher", "Später"],
@@ -143,8 +143,8 @@ export default function Page() {
           <div>
             <Typo.H2 id="kurzfassung">Kurzfassung für Entscheider</Typo.H2>
             <Typo.Paragraph>
-              Die Claude Desktop Geräteprüfung hat über die Feiertage viele
-              Nutzer verunsichert. Inzwischen gibt es eine{" "}
+              Die Claude Desktop Geräteprüfung hat über die Feiertage für
+              Diskussionen gesorgt. Inzwischen gibt es eine{" "}
               <Ext href={SRC.test}>offizielle Erklärung von Anthropic</Ext>. Das
               Wichtigste:
             </Typo.Paragraph>
@@ -254,7 +254,7 @@ export default function Page() {
             </DataTable>
             <Typo.Paragraph>
               Die zweite Zeile ist die heikle. Wo es kein offizielles Claude
-              gibt, nutzen Mitarbeiter oft ihr eigenes Konto. Dann kann ein
+              gibt, greifen Mitarbeiter womöglich zum eigenen Konto. Dann kann ein
               Dienstrechner im Test gewesen sein, ohne dass die IT davon weiß.
               Ob Anthropic einzelne Betroffene informiert, steht in der
               Erklärung nicht.
@@ -360,7 +360,9 @@ export default function Page() {
                 Verbindungen lassen sich{" "}
                 <Ext href={SRC.telemetry}>einzeln abschalten</Ext>. Mit dem
                 Standard-Installer bleibt danach <code>downloads.claude.ai</code>{" "}
-                für Programmteile nötig.
+                für Programmteile nötig. Wer über die Admin-Konsole von Anthropic
+                konfiguriert, behält außerdem Verbindungen für Konfiguration und
+                Anmeldung.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Der Anbieter entscheidet.</strong> Bei Amazon Bedrock
@@ -376,7 +378,9 @@ export default function Page() {
                 Nutzer sich wieder mit einem Konto bei claude.ai anmelden. Der
                 Schlüssel <code>deploymentMode</code> mit dem Wert{" "}
                 <code>3p</code>{" "}
-                <Ext href={SRC.mdm}>legt den Modus für das Gerät fest</Ext>.
+                <Ext href={SRC.mdm}>legt den Modus für das Gerät fest</Ext>, wenn
+                dasselbe Profil auch den Anbieter oder den Konfigurationsserver
+                enthält.
               </Typo.ListItem>
             </Typo.List>
             <Typo.Paragraph>
@@ -466,6 +470,7 @@ export default function Page() {
 
           <div id="faq">
             <FaqContainer
+              headline="Häufige Fragen zur Geräteprüfung in Claude Desktop"
               faqs={[
                 {
                   question: "Ist Claude Desktop Spyware?",
@@ -494,11 +499,7 @@ export default function Page() {
                     "Ein Betriebsmodus, in dem die App ihre Anfragen an einen Anbieter Ihrer Wahl schickt, etwa Amazon Bedrock oder ein eigenes Gateway. Der Chatverlauf liegt lokal auf dem Rechner. Laut Anthropic lief die Geräteprüfung in diesem Modus nie.",
                 },
               ]}
-            >
-              <FaqContainer.Headline>
-                Häufige Fragen zur Geräteprüfung in Claude Desktop
-              </FaqContainer.Headline>
-            </FaqContainer>
+            />
           </div>
 
           <Separator />
