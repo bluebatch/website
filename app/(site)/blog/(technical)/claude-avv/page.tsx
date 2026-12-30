@@ -112,7 +112,7 @@ const CLAUSES = [
   ],
   [
     "Prüfung",
-    "Prüfberichte wie SOC 2 auf Anfrage, eigenes Audit auf eigene Kosten und in der Regel höchstens alle zwölf Monate",
+    "Prüfberichte wie SOC 2 auf Anfrage, eigenes Audit in der Regel auf eigene Kosten und höchstens alle zwölf Monate",
     "F.1, F.2",
   ],
   [
@@ -258,9 +258,10 @@ export default function Page() {
               Auch bei Claude Code zählt das Konto, nicht das Programm. Meldet
               sich jemand mit Pro oder Max an, gelten{" "}
               <Ext href={SRC.code}>die Verbraucherbedingungen</Ext>, selbst auf
-              dem Firmenrechner. Die Datenschutzaufsicht empfiehlt deshalb,{" "}
+              dem Firmenrechner. Auch die Datenschutzaufsicht empfiehlt,{" "}
               <Ext href={SRC.dsk}>betriebliche Konten bereitzustellen</Ext>,
-              damit niemand mit dem privaten Konto arbeiten muss. Wie Sie
+              damit Beschäftigte nicht mit privaten Konten arbeiten müssen. Ihr
+              Grund: Sonst können Profile einzelner Beschäftigter entstehen. Wie Sie
               Privatkonten auf Dienstrechnern sperren, steht im Beitrag zur{" "}
               <Link
                 href="/blog/claude-desktop-geraetepruefung"
@@ -349,25 +350,30 @@ export default function Page() {
                 Vertragspartner in Irland ändert daran nichts.
               </Typo.ListItem>
               <Typo.ListItem>
-                <strong>Speicherdauer:</strong> Chats bleiben, bis Sie sie
-                löschen, danach verschwinden sie binnen 30 Tagen. Verstößt ein
+                <strong>Speicherdauer:</strong> In Team und Enterprise bleiben
+                Chats, bis Sie sie löschen, danach verschwinden sie binnen 30
+                Tagen. Bei der API löscht Anthropic Ein- und Ausgaben in der Regel
+                automatisch binnen 30 Tagen. Verstößt ein
                 Chat laut den Prüfsystemen gegen die Nutzungsregeln, bewahrt
                 Anthropic ihn{" "}
                 <Ext href={SRC.storage}>bis zu zwei Jahre auf</Ext>.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Training:</strong> Das Verbot steht in den{" "}
-                <Ext href={SRC.terms}>Commercial Terms</Ext>, nicht im AVV. Es
-                gibt eine Ausnahme: Wer eine Antwort mit Daumen hoch oder runter
-                bewertet, gibt den ganzen Chat frei. Er wird bis zu fünf Jahre
+                <Ext href={SRC.terms}>Commercial Terms</Ext>, nicht im AVV. Ausnahmen
+                gelten, wenn Sie Daten selbst freigeben, etwa über ein
+                Partnerprogramm, einen Fehlerbericht oder eine Bewertung. Wer eine
+                Antwort mit Daumen hoch oder runter bewertet, gibt den ganzen Chat
+                frei. Er wird bis zu fünf Jahre
                 gespeichert und kann ins Training gehen. Inhaber eines Team- oder
                 Enterprise-Kontos können{" "}
                 <Ext href={SRC.training}>diese Bewertung abschalten</Ext>.
               </Typo.ListItem>
             </Typo.List>
             <Typo.Paragraph>
-              Wer gar keine Speicherung will, braucht eine gesonderte
-              Vereinbarung. Was sie leistet, erklärt der Beitrag{" "}
+              Ganz ohne Speicherung geht es bei Anthropic nur mit Freigabe und nur
+              für die API und Claude Code in Enterprise, nicht für Chats in Team
+              und Enterprise. Details erklärt der Beitrag{" "}
               <Link
                 href="/blog/claude-zero-data-retention"
                 className={linkClass}
@@ -444,7 +450,7 @@ export default function Page() {
               Dann gilt nicht der AVV von Anthropic.{" "}
               <Ext href={SRC.sign}>Es zählen die Bedingungen der Plattform</Ext>,
               über die Sie Claude nutzen. Bei Bedrock ist das AWS, bei Google
-              Cloud entsprechend Google. Auch der{" "}
+              Cloud ist es Google, wenn Google den Dienst selbst betreibt. Auch der{" "}
               <Ext href={SRC.awsTerms}>AVV von AWS</Ext> ist automatisch Teil der
               Vertragsbedingungen.
             </Typo.Paragraph>
@@ -482,7 +488,9 @@ export default function Page() {
               <Typo.ListItem>
                 <strong>Verarbeitung in der EU ist möglich.</strong> Sie hängt vom
                 Modell ab. Für <Ext href={SRC.opus55}>Claude Opus 5.5</Ext> gibt
-                es ein EU-Profil, das Anfragen auf mehrere EU-Regionen verteilt.
+                es ein EU-Profil, das Anfragen auf mehrere EU-Regionen verteilt.{" "}
+                <Ext href={SRC.opus56}>Claude Opus 5.6</Ext> läuft ab Frankfurt
+                dagegen nur über das globale Profil, also ohne EU-Zusage.
               </Typo.ListItem>
             </Typo.List>
             <Typo.H3>Drei Grenzen, die Sie kennen sollten</Typo.H3>
@@ -495,8 +503,9 @@ export default function Page() {
                 Zero Data Retention freigegeben sind.
               </Typo.ListItem>
               <Typo.ListItem>
-                <strong>Der Name täuscht.</strong> Die „Claude Platform on AWS“
-                und Claude in Microsoft Foundry sind etwas anderes. Dort{" "}
+                <strong>Der Name täuscht.</strong> Die „Claude Platform on AWS“,
+                Claude in Microsoft Foundry und die von Anthropic betriebene
+                Variante auf Google Cloud sind etwas anderes. Dort{" "}
                 <Ext href={SRC.overview}>
                   verarbeitet weiterhin Anthropic die Inhalte
                 </Ext>
@@ -543,6 +552,8 @@ export default function Page() {
               gefunden, aber keine solche Belehrung. Dazu kommt der Ort: Werden
               Leistungen im Ausland erbracht, muss der Schutz der Geheimnisse dort
               vergleichbar sein, es sei denn, ihr Schutz gebietet das nicht.
+              Dient die Leistung unmittelbar einem einzelnen Mandat, muss der
+              Mandant einwilligen (jeweils Abs. 5).
               Offenbart ein Dienstleister unbefugt ein Geheimnis und wurde er
               nicht zur Geheimhaltung verpflichtet, kann das nach{" "}
               <Ext href={SRC.stgb}>§ 203 Abs. 4 StGB</Ext> auch für den
