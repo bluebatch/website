@@ -405,6 +405,13 @@ export default function Page() {
               Haus.
             </Typo.Paragraph>
             <Typo.Paragraph>
+              Wer gemeinsames Wissen direkt in Claude nutzen will, findet mit dem{" "}
+              <Link href="/managed-claude/ai-gateway/wissen" className="text-primary-600 hover:underline">
+                Wissens-MCP im AI Gateway
+              </Link>
+              einen dritten Weg.
+            </Typo.Paragraph>
+            <Typo.Paragraph>
               Die Knowledge Base ist die richtige Wahl, wenn die Daten ohnehin
               in oder nahe der AWS-Welt liegen, wenig Betriebskapazität
               vorhanden ist und die Standard-Pipeline die Anforderungen

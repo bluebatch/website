@@ -82,6 +82,10 @@ export default function Page() {
           ),
         },
       ]}
+      articles={[
+        { href: "/blog/aws-bedrock-knowledge-base", title: "AWS Bedrock Knowledge Base", text: "Wie KI in eigenen Dokumenten sucht." },
+        { href: "/blog/claude-projects", title: "Claude Projects", text: "Projektkoordinator und Threads erklärt." },
+      ]}
       faqs={[
         {
           question: "Was ist ein Wissens-MCP?",

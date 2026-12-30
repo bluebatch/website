@@ -6,7 +6,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 [`grundsaetze.md`](grundsaetze.md).
 
 <!-- zielbild:stand -->
-**Stand 2026-12-30:** 424 Seiten im Baum, davon 273 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
+**Stand 2026-12-30:** 425 Seiten im Baum, davon 274 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
 <!-- /zielbild:stand -->
 
 ## So wird der Baum gepflegt
@@ -45,7 +45,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
     - `was-kostet-ki` MONEY · live · Kostenfrage allgemein, früher `services/was-kostet-ki`
   - _Angebot, nach Priorität_
     - `claude-app/` HUB · live · Prio 1: Claude für Teams und Enterprise einführen und betreiben
-    - `ai-gateway/` HUB · live · Funktionen des Private Claude AI Gateway, eine Unterseite je Funktion
+    - `ai-gateway/` HUB · live · Funktionen des Private Claude AI Gateway. Je Thema eine Money Page, Content dazu als Blogbeiträge, Zuordnung in der [Keyword-Map](keyword-map.md)
       - `agenten` MONEY · live · Managed Agenten: Claude nach Zeitplan, Limit und Verlauf je Agent
       - `wissen` MONEY · live · Wissens-MCP: gemeinsames Gedächtnis mit Quellen und Rechten
       - `lokale-mcp-server` MONEY · live · Lokale MCP-Server (.mcpb) für Laufwerke und Fachsoftware; das Verteilen erklärt `plugins`
@@ -269,7 +269,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 ## Blog
 
 - `blog/` HUB · live · Blog-Übersicht
-  - `*` CONTENT · 97 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
+  - `*` CONTENT · 98 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
 
 ## Standorte
 

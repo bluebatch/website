@@ -53,6 +53,10 @@ export default function Page() {
           text: "Das Gateway verteilt den Server nur. Was Claude damit liest, geht als Teil des Gesprächs an das Modell, wie jede andere Eingabe.",
         },
       ]}
+      articles={[
+        { href: "/blog/was-ist-mcp-server", title: "Was ist ein MCP-Server?", text: "Der Standard hinter KI-Agenten erklärt." },
+        { href: "/blog/claude-plugins", title: "Claude Plugins", text: "Was sie sind und wie Sie sie im Team verteilen." },
+      ]}
       faqs={[
         {
           question: "Was ist der Unterschied zwischen lokalem und Remote-MCP-Server?",

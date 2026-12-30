@@ -71,6 +71,11 @@ export default function Page() {
           ),
         },
       ]}
+      articles={[
+        { href: "/blog/claude-agenten-einrichten", title: "Claude Agenten einrichten", text: "Anleitung ohne Programmieren, vom Projekt bis zum Zeitplan." },
+        { href: "/blog/ki-agenten-beispiele", title: "KI-Agenten Beispiele", text: "Zwölf Use Cases für den Mittelstand." },
+        { href: "/blog/claude-managed-agents-aws", title: "Claude Managed Agents auf AWS", text: "Der Entwicklerdienst von Anthropic im Vergleich." },
+      ]}
       faqs={[
         {
           question: "Was sind Managed Agenten?",

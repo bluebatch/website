@@ -65,6 +65,9 @@ export default function Page() {
         { title: "Mit klaren Regeln", text: "Vor dem Start legen wir gemeinsam fest, was Claude darf und wo ein Mensch zustimmt." },
         { title: "Claude in der EU", text: "Was Claude für die Aufgabe liest, geht über das AI Gateway an das Modell bei AWS Bedrock in der EU." },
       ]}
+      articles={[
+        { href: "/blog/claude-cowork-bedrock-dsgvo", title: "Claude Cowork über Bedrock", text: "Was DSGVO-konform geht und was fehlt." },
+      ]}
       faqs={[
         {
           question: "Was ist Desktop Use?",

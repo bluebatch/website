@@ -44,6 +44,22 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 | `managed-claude/integrationen/websearch` | claude web search 50 | claude websuche 10 (kaum Volumen, Seite bleibt Feature-Seite) |
 | `managed-claude/use-cases` | claude agent 2900/0 | ki-agenten für unternehmen 90/0, claude ai agent 320/14, claude agent erstellen 140/0, ki-agent claude 110/0 |
 
+## AI Gateway: Money Page und Content je Thema
+
+Stand 2026-12-30, Volumen im Jahresschnitt (Deutschland). Content-Beiträge
+liegen unter `/blog/` und verlinken auf ihre Money Page. Die Money Page
+verlinkt nur Beiträge, die es schon gibt. Neue Beiträge nach der
+Veröffentlichung in `articles` der jeweiligen Seite eintragen.
+
+| Money Page | Vorhandener Content | Geplanter Content (Hauptkeyword) |
+| --- | --- | --- |
+| `ai-gateway/agenten` | claude-agenten-einrichten, claude-managed-agents-aws, ki-agenten-beispiele | claude agenten erstellen 170, claude scheduled tasks 170 |
+| `ai-gateway/wissen` | aws-bedrock-knowledge-base, claude-projects | was ist rag 590 (rag ki 1000), claude memory 590 |
+| `ai-gateway/lokale-mcp-server` | was-ist-mcp-server, claude-plugins | claude desktop mcp server 40, lokaler oder remote mcp server (keine Daten) |
+| `ai-gateway/desktop-use` | claude-cowork-bedrock-dsgvo | computer use 320, ablage aufräumen mit claude (keine Daten) |
+| `ai-gateway/browser-use` | noch keiner | claude in chrome 3600, browser agent 1000 (ki browser 590) |
+| `ai-gateway/open-design` | noch keiner | claude design 40500, ki präsentation erstellen 3600 |
+
 ## Lücken: neue Seiten mit Keyword-Potenzial
 
 | Vorschlag | Typ | Keywords | Begründung |

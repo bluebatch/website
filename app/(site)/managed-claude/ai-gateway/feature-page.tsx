@@ -10,6 +10,7 @@ import {
   Typo,
 } from "@/components/ui";
 import { ContactButton, InternalLink } from "@/components/buttons";
+import { OfferCard } from "@/components/cards";
 import IconTitle from "../icon-title";
 import FeatureGrid from "./feature-grid";
 
@@ -31,6 +32,8 @@ interface FeaturePageProps {
   aside: ReactNode;
   control: { title: string; text: ReactNode }[];
   controlHeadline: string;
+  /** Vertiefende Beiträge zum Thema. Nur Seiten, die es schon gibt. */
+  articles?: { href: string; title: string; text: string }[];
   faqs: { question: string; answer: string }[];
   ctaHeadline: string;
   ctaText: string;
@@ -132,6 +135,50 @@ export default function FeaturePage(props: FeaturePageProps) {
           ))}
         </ProseColumns>
       </ContentWrapper>
+
+      <ContentWrapper>
+        <IntroBox textCentered>
+          <IntroBox.PreHeadline>Angebot</IntroBox.PreHeadline>
+          <IntroBox.Headline className="text-balance">So kommen Sie zu {props.name}</IntroBox.Headline>
+        </IntroBox>
+        <SimpleGrid cols={3} className="gap-6">
+          <OfferCard
+            href="/contact"
+            title="Erstgespräch"
+            description={`Sie zeigen uns Ihre Aufgabe, wir sagen Ihnen, was mit ${props.name} möglich ist und was nicht.`}
+            price="30 Minuten"
+            linkLabel="Termin vereinbaren"
+            highlight
+          />
+          <OfferCard
+            href="/managed-claude/onboarding"
+            title="AI Gateway einrichten"
+            description="Die Grundlage für alle Funktionen, in höchstens einer Woche startklar. Zzgl. USt."
+            price="1.500 € einmalig"
+            linkLabel="Zum Onboarding"
+          />
+          <OfferCard
+            href="/managed-claude/preise"
+            title="Laufender Betrieb"
+            description="Sie zahlen die Modellkosten nach Verbrauch. Was die Funktion bei Ihnen zusätzlich braucht, nennen wir vorab."
+            price="0 € Lizenz pro Kopf"
+            linkLabel="Zu den Preisen"
+          />
+        </SimpleGrid>
+      </ContentWrapper>
+
+      {props.articles && props.articles.length > 0 && (
+        <ContentWrapper colorScheme="gray-light">
+          <IntroBox textCentered>
+            <IntroBox.Headline className="text-balance">Mehr zum Thema {props.name}</IntroBox.Headline>
+          </IntroBox>
+          <SimpleGrid cols={3} className="gap-6">
+            {props.articles.map(({ href, title, text }) => (
+              <OfferCard key={href} href={href} title={title} description={text} linkLabel="Beitrag lesen" />
+            ))}
+          </SimpleGrid>
+        </ContentWrapper>
+      )}
 
       <ContentWrapper>
         <IntroBox textCentered>
