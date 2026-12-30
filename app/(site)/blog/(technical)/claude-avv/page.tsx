@@ -113,7 +113,7 @@ const CLAUSES = [
   [
     "Prüfung",
     "Prüfberichte wie SOC 2 auf Anfrage, eigenes Audit in der Regel auf eigene Kosten und höchstens alle zwölf Monate",
-    "F.1, F.2",
+    "F.1 bis F.3",
   ],
   [
     "Datenpanne",
@@ -371,9 +371,9 @@ export default function Page() {
               </Typo.ListItem>
             </Typo.List>
             <Typo.Paragraph>
-              Ganz ohne Speicherung geht es bei Anthropic nur mit Freigabe und nur
-              für die API und Claude Code in Enterprise, nicht für Chats in Team
-              und Enterprise. Details erklärt der Beitrag{" "}
+              Auf die übliche Speicherung verzichtet Anthropic nur nach Freigabe
+              und nur bei der API und bei Claude Code in Enterprise, nicht bei
+              Chats in Team und Enterprise. Details erklärt der Beitrag{" "}
               <Link
                 href="/blog/claude-zero-data-retention"
                 className={linkClass}
@@ -553,7 +553,8 @@ export default function Page() {
               Leistungen im Ausland erbracht, muss der Schutz der Geheimnisse dort
               vergleichbar sein, es sei denn, ihr Schutz gebietet das nicht.
               Dient die Leistung unmittelbar einem einzelnen Mandat, muss der
-              Mandant einwilligen (jeweils Abs. 5).
+              Mandant einwilligen (§ 43e Abs. 5
+              BRAO, § 62a Abs. 5 StBerG).
               Offenbart ein Dienstleister unbefugt ein Geheimnis und wurde er
               nicht zur Geheimhaltung verpflichtet, kann das nach{" "}
               <Ext href={SRC.stgb}>§ 203 Abs. 4 StGB</Ext> auch für den
