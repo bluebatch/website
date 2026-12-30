@@ -293,7 +293,7 @@ export default function Page() {
             <Typo.List>
               <Typo.ListItem>
                 <strong>EU-Recht:</strong> Die oft genannten 15 Millionen Euro
-                (oder 3 Prozent des Jahresumsatzes) stehen in <Ext href={SRC.art99}>Art. 99 Abs. 4 KI-Verordnung</Ext>
+                (oder 3 Prozent des weltweiten Jahresumsatzes) stehen in <Ext href={SRC.art99}>Art. 99 Abs. 4 KI-Verordnung</Ext>
                 . Dort sind die betroffenen Artikel einzeln aufgezählt. Art. 4 ist
                 nicht dabei.
               </Typo.ListItem>
@@ -333,7 +333,7 @@ export default function Page() {
             </Typo.List>
             <Typo.Paragraph>
               Zur Hochrisiko-KI zählen nach{" "}
-              <Ext href={SRC.anhang3}>Anhang III Nr. 4</Ext> zum Beispiel Systeme,
+              <Ext href={SRC.anhang3}>Anhang III Nr. 4 KI-Verordnung</Ext> zum Beispiel Systeme,
               die Bewerbungen filtern oder Bewerber bewerten sollen. Diese Pflichten greifen{" "}
               <Ext href={SRC.art113}>ab dem 2. Dezember 2027</Ext>. Wer KI in der
               Personalauswahl plant, sollte die Schulung gleich darauf ausrichten.
