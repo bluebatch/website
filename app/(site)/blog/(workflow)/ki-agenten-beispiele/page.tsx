@@ -620,6 +620,13 @@ export default function Page() {
               . Die Beispiele aus diesem Beitrag sind der Startpunkt, nicht das
               Ziel.
             </Typo.Paragraph>
+            <Typo.Paragraph>
+              Fertig betriebene Agenten auf Basis von Claude zeigt die Seite{" "}
+              <Link href="/managed-claude/ai-gateway/agenten" className="text-primary-600 hover:underline">
+                Managed Agenten
+              </Link>
+              .
+            </Typo.Paragraph>
           </div>
 
           <Separator />

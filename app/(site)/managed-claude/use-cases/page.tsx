@@ -11,7 +11,7 @@ import {
   ComparisonList,
   ComparisonListItem,
 } from "@/components/cards";
-import { ContactButton } from "@/components/buttons";
+import { ContactButton, InternalLink } from "@/components/buttons";
 import { ProblemFirstHero } from "@/components/heroes";
 import IconTitle from "../icon-title";
 import { AgentenKacheln, PosteingangVorschau } from "./agenten-kacheln";
@@ -140,8 +140,12 @@ export default function Page() {
           <IntroBox.Headline>Claude Agent erstellen: so wird das gebaut</IntroBox.Headline>
         </IntroBox>
         <ProseColumns cols={3}>
-          <ProseColumns.Item title={<IconTitle icon={Workflow}>Auf n8n</IconTitle>}>
-            Der Ablauf ist ein sichtbares Diagramm, kein Code. Sie lesen mit, was gebaut wurde.
+          <ProseColumns.Item title={<IconTitle icon={Workflow}>Im Gateway oder auf n8n</IconTitle>}>
+            Aufgaben nach Zeitplan laufen als{" "}
+            <InternalLink href="/managed-claude/ai-gateway/agenten" variant="underline">
+              Managed Agenten im AI Gateway
+            </InternalLink>
+            . Startet ein Ereignis den Ablauf, etwa eine neue Mail, bauen wir ihn auf n8n, als sichtbares Diagramm.
           </ProseColumns.Item>
           <ProseColumns.Item title={<IconTitle icon={ShieldCheck}>In derselben Umgebung</IconTitle>}>
             Betrieb neben dem Gateway: keine zweite Datenschutzprüfung, keine zweite Vertragskette.
@@ -228,7 +232,7 @@ export default function Page() {
             },
             {
               question: "Können wir einen Claude Agent selbst erstellen?",
-              answer: "Ja. Über die Claude API des Gateways bauen Ihre Entwickler eigene Agenten, mit eigenem API-Key und eigenem Budget je Anwendung. Wer nicht selbst bauen will, lässt uns bauen: Wir setzen Agenten auf n8n um, als sichtbares Diagramm, das Ihr Team mitlesen kann.",
+              answer: "Ja. Im Portal des Gateways legen Sie Agenten ohne Programmieren an, mit Auftrag, Verbindungen und Zeitplan. Über die Claude API bauen Ihre Entwickler eigene Agenten, mit eigenem API-Key und eigenem Budget je Anwendung. Wer nicht selbst bauen will, lässt uns bauen: Abläufe mit mehreren Systemen setzen wir auf n8n um, als sichtbares Diagramm, das Ihr Team mitlesen kann.",
             },
             {
               question: "Was kostet ein KI-Agent mit Claude?",

@@ -182,7 +182,7 @@ export function DatenwegGrafik() {
           icon={<ShieldCheck className="h-5 w-5" />}
           titel="Private Claude AI Gateway"
           ort="Von Bluebatch bei AWS in Frankfurt betrieben, eigene Organisation je Kunde"
-          bleibt="Inhalte: werden nicht gespeichert"
+          bleibt="Chats: werden nicht gespeichert"
           dunkel
         >
           Prüft Anmeldung, Rolle und Limit. Notiert je Anfrage Person, Modell, Tokens und Kosten, für Verbrauch und

@@ -7,6 +7,7 @@ import {
   FolderKanban,
   GraduationCap,
   KeyRound,
+  Network,
   LayoutDashboard,
   LayoutGrid,
   MessageCircle,
@@ -47,6 +48,7 @@ const icons = {
   // Managed Claude: Angebot
   claude: { logo: ClaudeLogo },
   dashboard: { glyph: LayoutDashboard, tile: "bg-indigo-50 text-indigo-600 ring-indigo-100" },
+  gateway: { glyph: Network, tile: "bg-violet-50 text-violet-600 ring-violet-100" },
   key: { glyph: KeyRound, tile: "bg-cyan-50 text-cyan-700 ring-cyan-100" },
   bot: { glyph: Bot, tile: "bg-rose-50 text-rose-600 ring-rose-100" },
   // Marken

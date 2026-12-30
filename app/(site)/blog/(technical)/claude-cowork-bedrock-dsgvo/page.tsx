@@ -1072,6 +1072,13 @@ export default function Page() {
               Passt, wenn US-Speicherung kein Thema ist und Sie neue
               Funktionen wie Computer Use oder Claude Design sofort brauchen.
             </Typo.Paragraph>
+            <Typo.Paragraph>
+              Für Handarbeit am Rechner haben wir auch im Gateway eine Lösung:{" "}
+              <Link href="/managed-claude/ai-gateway/desktop-use" className={linkClass}>
+                Desktop Use mit dem AI Gateway
+              </Link>
+              .
+            </Typo.Paragraph>
           </div>
 
           <Separator />

@@ -291,8 +291,8 @@ export default function Page() {
                 <FeatureRow.Point>Versionen mit aktiver Version, ein Server kann in mehreren Plugins stecken.</FeatureRow.Point>
                 <FeatureRow.Point>Der Code läuft nur auf den Rechnern, nie im Gateway.</FeatureRow.Point>
               </FeatureRow.Points>
-              <InternalLink href="/managed-claude/integrationen/plugin-entwicklung" className="mt-6">
-                Eigenen Server bauen lassen
+              <InternalLink href="/managed-claude/ai-gateway/lokale-mcp-server" className="mt-6">
+                Mehr zu lokalen MCP-Servern
               </InternalLink>
             </FeatureRow.Text>
             <FeatureRow.Media>

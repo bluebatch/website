@@ -87,6 +87,12 @@ const managedClaudeMenu = {
           href: "/managed-claude/claude-app",
         },
         {
+          icon: "gateway" as NavIconName,
+          title: "AI Gateway",
+          description: "Agenten, Wissen, Browser Use",
+          href: "/managed-claude/ai-gateway",
+        },
+        {
           icon: "dashboard" as NavIconName,
           title: "Managed Claude Interface",
           description: "Compliance zentral steuern",
