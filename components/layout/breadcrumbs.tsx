@@ -14,6 +14,7 @@ const BASE_URL = "https://bluebatch.io";
 const LABELS: Record<string, string> = {
   "claude-desktop-geraetepruefung": "Claude Desktop Geräteprüfung",
   "claude-avv": "Claude AVV",
+  "ki-schulungspflicht": "KI-Schulungspflicht",
   branchen: "Branchen",
   grosshandel: "Großhandel",
   steuerberater: "Steuerberater",
