@@ -67,6 +67,7 @@ const SRC = {
   art4: "https://www.buzer.de/4_KI-VO.htm",
   art26: "https://www.buzer.de/26_KI-VO.htm",
   art99: "https://www.buzer.de/99_KI-VO.htm",
+  anhang3: "https://www.buzer.de/III_KI-VO.htm",
   art113: "https://www.buzer.de/113_KI-VO.htm",
   omnibus: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
   kimig2: "https://www.buzer.de/2_KI-MIG.htm",
@@ -74,6 +75,8 @@ const SRC = {
   bgbl: "https://www.recht.bund.de/bgbl/1/2026/223/VO.html",
   faq: "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers",
   bnetza:
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/7_Kompetenz/start.html",
+  bnetzaPdf:
     "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/_functions/Hinweispapier.pdf?__blob=publicationFile&v=2",
   betrvg87: "https://www.buzer.de/87_BetrVG.htm",
   betrvg98: "https://www.buzer.de/98_BetrVG.htm",
@@ -124,7 +127,8 @@ const ROLES = [
 const RECORD = [
   ["Maßnahme", "Einweisung Claude für das Sekretariat, vor Ort", "Ja"],
   ["Inhalt und Dauer", "Grenzen, erlaubte Daten, Prüfpflicht, 60 Minuten", "Ja"],
-  ["Teilnehmende", "Namen und Datum", "Ja"],
+  ["Teilnehmende", "Namen", "Ja"],
+  ["Datum", "Tag der Einweisung", "Unsere Ergänzung"],
   ["KI-System und Zweck", "Claude, Entwürfe für Schreiben", "Unsere Ergänzung"],
   ["Nächste Auffrischung", "In zwölf Monaten oder bei neuem Werkzeug", "Unsere Ergänzung"],
 ];
@@ -184,8 +188,10 @@ export default function Page() {
                 müssen Sie nicht garantieren.
               </Typo.ListItem>
               <Typo.ListItem>
-                <strong>Die Form ist frei.</strong> Das Gesetz verlangt weder
-                Zertifikat noch Test noch einen KI-Beauftragten.
+                <strong>Die Form ist frei.</strong> Art. 4 verlangt Maßnahmen,
+                aber{" "}
+                <Ext href={SRC.faq}>keine bestimmte Schulung</Ext>. Auch
+                Zertifikat, Test und KI-Beauftragter sind nicht vorgeschrieben.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Aufschreiben lohnt sich.</strong> Eine einfache Liste
@@ -238,11 +244,13 @@ export default function Page() {
             <Typo.H3>Woran Sie veraltete Unterlagen erkennen</Typo.H3>
             <Typo.Paragraph>
               Steht in einer Schulung oder einem Angebot noch, Sie müssten „ein
-              ausreichendes Maß an KI-Kompetenz sicherstellen“, stammt der Text aus
-              der Zeit vor der Änderung. Das betrifft auch das{" "}
-              <Ext href={SRC.bnetza}>Hinweispapier der Bundesnetzagentur</Ext> vom
+              ausreichendes Maß an KI-Kompetenz sicherstellen“, gibt der Text den
+              alten Stand wieder. Das betrifft auch das{" "}
+              <Ext href={SRC.bnetzaPdf}>Hinweispapier der Bundesnetzagentur</Ext> vom
               Juni 2025. Seine praktischen Tipps bleiben brauchbar, der zitierte
-              Gesetzestext ist überholt.
+              Gesetzestext ist überholt. Auf ihrer{" "}
+              <Ext href={SRC.bnetza}>Website</Ext> nennt die Behörde bereits den
+              neuen Wortlaut.
             </Typo.Paragraph>
           </div>
 
@@ -285,7 +293,7 @@ export default function Page() {
             <Typo.List>
               <Typo.ListItem>
                 <strong>EU-Recht:</strong> Die oft genannten 15 Millionen Euro
-                stehen in <Ext href={SRC.art99}>Art. 99 Abs. 4 KI-Verordnung</Ext>
+                (oder 3 Prozent des Jahresumsatzes) stehen in <Ext href={SRC.art99}>Art. 99 Abs. 4 KI-Verordnung</Ext>
                 . Dort sind die betroffenen Artikel einzeln aufgezählt. Art. 4 ist
                 nicht dabei.
               </Typo.ListItem>
@@ -305,8 +313,8 @@ export default function Page() {
                 <strong>Es gibt eine Aufsicht.</strong> In der Regel ist{" "}
                 <Ext href={SRC.kimig2}>die Bundesnetzagentur zuständig</Ext>. Laut{" "}
                 <Ext href={SRC.faq}>EU-Kommission</Ext> überwachen die nationalen
-                Behörden Art. 4 seit dem 2. August 2026. Sie hält Strafen und
-                andere Maßnahmen nach nationalem Recht grundsätzlich für möglich.
+                Behörden Art. 4 seit dem 2. August 2026. Die Kommission
+                hält Strafen und andere Maßnahmen nach nationalem Recht grundsätzlich für möglich.
               </Typo.ListItem>
               <Typo.ListItem>
                 <strong>Im Schadensfall zählt, was Sie getan haben.</strong> Die{" "}
@@ -324,8 +332,9 @@ export default function Page() {
               </Typo.ListItem>
             </Typo.List>
             <Typo.Paragraph>
-              Zur Hochrisiko-KI zählen zum Beispiel Systeme, die Bewerbungen
-              filtern oder Bewerber bewerten sollen. Diese Pflichten greifen{" "}
+              Zur Hochrisiko-KI zählen nach{" "}
+              <Ext href={SRC.anhang3}>Anhang III Nr. 4</Ext> zum Beispiel Systeme,
+              die Bewerbungen filtern oder Bewerber bewerten sollen. Diese Pflichten greifen{" "}
               <Ext href={SRC.art113}>ab dem 2. Dezember 2027</Ext>. Wer KI in der
               Personalauswahl plant, sollte die Schulung gleich darauf ausrichten.
             </Typo.Paragraph>
@@ -343,8 +352,8 @@ export default function Page() {
               wissen die Beteiligten schon?
             </Typo.Paragraph>
             <Typo.Paragraph>
-              Nur auf die Bedienungsanleitung zu verweisen, reicht nach Ansicht der
-              Kommission oft nicht aus. Unterschiedlich tiefe Schulungen sind
+              Nur auf die Bedienungsanleitung zu verweisen, kann nach Ansicht
+              der Kommission oft wirkungslos sein. Unterschiedlich tiefe Schulungen sind
               dagegen erlaubt. So würden wir aufteilen:
             </Typo.Paragraph>
             <DataTable>
@@ -366,9 +375,9 @@ export default function Page() {
               </DataTable.Body>
             </DataTable>
             <Typo.Paragraph>
-              Die Aufteilung ist unsere Empfehlung, keine gesetzliche Vorgabe. Ein
-              kleiner Betrieb, der KI nur für einfache Texte nutzt, kommt mit der
-              ersten Zeile aus.
+              Die Aufteilung ist unsere Empfehlung, keine gesetzliche Vorgabe. Nutzt
+              ein kleiner Betrieb KI nur für einfache Texte ohne vertrauliche Daten,
+              kann nach unserer Einschätzung die erste Zeile reichen.
             </Typo.Paragraph>
           </div>
 
@@ -454,7 +463,7 @@ export default function Page() {
             <Typo.Paragraph>
               Legen Sie die Schulungsunterlagen und die Regeln mit Datum dazu. Eine
               amtliche Bestätigung, dass eine bestimmte Form der Dokumentation
-              genügt, gibt es bisher nicht.
+              genügt, haben wir bei Kommission und Bundesnetzagentur nicht gefunden.
             </Typo.Paragraph>
           </div>
 
@@ -479,8 +488,10 @@ export default function Page() {
             <Typo.Paragraph>
               <strong>Betriebsrat:</strong> Er bestimmt mit, wie Maßnahmen der
               betrieblichen Berufsbildung{" "}
-              <Ext href={SRC.betrvg98}>durchgeführt werden</Ext> (§ 98 BetrVG). Ob
-              Ihre KI-Schulung dazu zählt, hängt vom Inhalt ab. Mitbestimmt ist
+              <Ext href={SRC.betrvg98}>durchgeführt werden</Ext>. Das
+              gilt entsprechend für sonstige Bildungsmaßnahmen im Betrieb (§ 98 Abs.
+              1 und 6 BetrVG). Eine KI-Schulung kann also auch dann darunter
+              fallen, wenn sie keine Berufsbildung ist. Mitbestimmt ist
               auch Technik, die dazu bestimmt ist,{" "}
               <Ext href={SRC.betrvg87}>Verhalten oder Leistung zu überwachen</Ext>{" "}
               (§ 87 Abs. 1 Nr. 6 BetrVG). Sprechen Sie deshalb früh miteinander.
