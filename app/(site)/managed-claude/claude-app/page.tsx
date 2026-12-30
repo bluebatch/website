@@ -119,7 +119,7 @@ const faqs = [
   {
     question: "Welche Funktionen fehlen gegenüber den Abos von Anthropic?",
     answer:
-      "Über das Gateway gibt es keine mobile App, kein Diktieren und keinen Sprachmodus, keine Design-Funktionen und keine Standard-Apps aus dem Claude Marketplace. Chats liegen nur auf dem jeweiligen Rechner.",
+      "Über das Gateway gibt es keine mobile App, kein Diktieren und keinen Sprachmodus, kein Claude Design und keine Standard-Apps aus dem Claude Marketplace. Chats liegen nur auf dem jeweiligen Rechner.",
   },
 ];
 
@@ -455,8 +455,12 @@ export default function Page() {
           <ProseColumns.Item title="Chats nur lokal">
             Chats liegen auf dem jeweiligen Rechner und lassen sich nicht auf einem anderen Gerät abrufen.
           </ProseColumns.Item>
-          <ProseColumns.Item title="Kein Design">
-            Die Design-Funktionen von Claude sind nicht enthalten.
+          <ProseColumns.Item title="Kein Claude Design">
+            Claude Design von Anthropic ist nicht enthalten. Für Entwürfe und Folien haben wir{" "}
+            <InternalLink href="/managed-claude/ai-gateway/open-design" variant="underline">
+              Open Design
+            </InternalLink>
+            .
           </ProseColumns.Item>
           <ProseColumns.Item title="Kein Claude Marketplace">
             Standard-Apps aus dem Marketplace, etwa der Google-Drive-Connector, sind nicht verfügbar. Eigene

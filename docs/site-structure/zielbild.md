@@ -6,7 +6,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 [`grundsaetze.md`](grundsaetze.md).
 
 <!-- zielbild:stand -->
-**Stand 2026-12-28:** 415 Seiten im Baum, davon 264 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
+**Stand 2026-12-30:** 424 Seiten im Baum, davon 273 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
 <!-- /zielbild:stand -->
 
 ## So wird der Baum gepflegt
@@ -45,6 +45,13 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
     - `was-kostet-ki` MONEY · live · Kostenfrage allgemein, früher `services/was-kostet-ki`
   - _Angebot, nach Priorität_
     - `claude-app/` HUB · live · Prio 1: Claude für Teams und Enterprise einführen und betreiben
+    - `ai-gateway/` HUB · live · Funktionen des Private Claude AI Gateway, eine Unterseite je Funktion
+      - `agenten` MONEY · live · Managed Agenten: Claude nach Zeitplan, Limit und Verlauf je Agent
+      - `wissen` MONEY · live · Wissens-MCP: gemeinsames Gedächtnis mit Quellen und Rechten
+      - `lokale-mcp-server` MONEY · live · Lokale MCP-Server (.mcpb) für Laufwerke und Fachsoftware; das Verteilen erklärt `plugins`
+      - `desktop-use` MONEY · live · Claude nimmt Handarbeit am Rechner ab
+      - `browser-use` MONEY · live · Claude bedient Chrome (Plugins „Chrome“ und „Browser MCP“)
+      - `open-design` MONEY · live · Prototypen und Folien mit Open Design
     - `zentrale-steuerung` MONEY · live · Managed Claude Interface: Profile, Ordner-Freigaben, Tools sperren
     - `plugins` CONTENT · live · Plugins im Gateway: Bibliotheken, Skills, lokale MCP-Server (.mcpb), Auto-Install
     - `claude-api/` HUB · live · Prio 2: Claude per API in eigene Systeme und Prozesse
@@ -262,7 +269,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 ## Blog
 
 - `blog/` HUB · live · Blog-Übersicht
-  - `*` CONTENT · 95 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
+  - `*` CONTENT · 97 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
 
 ## Standorte
 

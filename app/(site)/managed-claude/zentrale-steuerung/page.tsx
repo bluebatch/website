@@ -584,10 +584,10 @@ export default function Page() {
             linkLabel="Zur Claude App"
           />
           <OfferCard
-            href="/managed-claude/wie-es-funktioniert"
-            title="Wie es funktioniert"
-            description="Claude über AWS Bedrock in der EU, Gateway in Frankfurt."
-            linkLabel="Architektur ansehen"
+            href="/managed-claude/ai-gateway"
+            title="AI Gateway"
+            description="Agenten, Wissens-MCP, Browser Use und die weiteren Funktionen im Überblick."
+            linkLabel="Zum AI Gateway"
           />
           <OfferCard
             href="/managed-claude/onboarding"

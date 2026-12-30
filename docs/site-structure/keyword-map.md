@@ -29,6 +29,13 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 | `managed-claude/coaching` | ki schulung 2400/8 | ki schulung für mitarbeiter 390/0, ki kompetenz schulung 260/2, ki coaching 260/0, ki schulung pflicht 210/7, ki-schulung für unternehmen 170/9 |
 | `managed-claude/coaching/paket-m` | ki workshop für unternehmen 50/0 | ki seminare für unternehmen 30 |
 | `managed-claude/coaching/paket-l` | ki beratung für unternehmen 170/6 | ki-beauftragter schulung 70/2, ki strategie für unternehmen 40 |
+| `managed-claude/ai-gateway` | ai gateway 590 (November 880, Stand 2026-12-30) | claude gateway 40, ki gateway 30 |
+| `managed-claude/ai-gateway/agenten` | managed agenten (nicht abgefragt) | „claude managed agents“ bleibt bei `/blog/claude-managed-agents-aws`, „claude agent“ bei `use-cases` |
+| `managed-claude/ai-gateway/wissen` | ki wissensmanagement 70 | wissens-mcp, claude wissensdatenbank (keine Daten) |
+| `managed-claude/ai-gateway/lokale-mcp-server` | lokaler mcp server (keine Daten) | „claude desktop mcp“ 110 bleibt bei `integrationen` |
+| `managed-claude/ai-gateway/desktop-use` | desktop use (nicht abgefragt) | claude computer use 720, nur abgrenzen |
+| `managed-claude/ai-gateway/browser-use` | browser use 1600 (November 2.400) | claude in chrome 3600 (November 9.900), claude chrome extension 4400, claude browser use 50 |
+| `managed-claude/ai-gateway/open-design` | open design 2400 | claude design 40500, nur abgrenzen |
 | `managed-claude/integrationen` | claude mcp 1000/9 | claude mcp server 320/19, claude desktop mcp 140/15, claude cowork connectors 30 |
 | `managed-claude/integrationen/microsoft` | claude outlook 210/2 | claude for outlook 140/3, claude microsoft 110/0, claude outlook integration 90/0, claude for microsoft 365 70/5, claude für excel 210/7 |
 | `managed-claude/integrationen/datev` | datev ki 880/0 | ki buchhaltung datev 90/0, ki datev 70/0, datev mcp server 40 (Achtung: „datev ki werkstatt“ 3600/0 ist DATEVs eigenes Produkt, nur im Fließtext abgrenzen) |

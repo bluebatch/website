@@ -96,7 +96,7 @@ const BETEILIGTE: [string, string, string, string][] = [
   [
     "Bluebatch",
     "Einrichtung, Betrieb und Support",
-    "Verbrauchsdaten und Einstellungen Ihrer Organisation, keine Inhalte von Unterhaltungen",
+    "Verbrauchsdaten und Einstellungen Ihrer Organisation, keine Inhalte von Unterhaltungen. Nutzen Sie Agenten oder den Wissens-MCP, auch deren Verlauf und Inhalte",
     "Nürnberg",
   ],
   [
@@ -296,7 +296,7 @@ export default function Page() {
               </Typo.H3>
               <Typo.Paragraph textColor="muted">
                 Im Portal sehen Admins, wer welches Modell wie viel genutzt hat und was es kostet. Was gefragt und
-                geantwortet wurde, sieht niemand: Das Gateway speichert keine Inhalte, die Chats liegen auf dem
+                geantwortet wurde, sieht niemand: Das Gateway speichert keine Chats, sie liegen auf dem
                 jeweiligen Rechner.
               </Typo.Paragraph>
               <Typo.Paragraph textColor="muted" spacing="none">
@@ -361,7 +361,7 @@ export default function Page() {
           </ProseColumns.Item>
           <ProseColumns.Item title={<IconTitle icon={Timer}>Kurze Löschfristen</IconTitle>}>
             Anwendungsprotokolle löschen sich nach 30 Tagen, Zugriffsprotokolle nach 90 Tagen. Verbrauchsdaten
-            bleiben für die Abrechnung, Inhalte von Unterhaltungen legt das Gateway gar nicht ab.
+            bleiben für die Abrechnung, Chats legt das Gateway gar nicht ab. Verlauf von Agenten und Seiten im Wissens-MCP bleiben gespeichert, wenn Sie diese Funktionen nutzen.
           </ProseColumns.Item>
         </ProseColumns>
         <div className="mt-10 flex justify-center">
@@ -512,7 +512,7 @@ export default function Page() {
             {
               question: "Wo werden meine Daten gespeichert?",
               answer:
-                "Der Chatverlauf liegt nur auf dem Rechner der Person, in Claude Desktop. Das Gateway in Frankfurt speichert je Anfrage Person, Modell, Tokens und Kosten, nicht den Inhalt. Amazon Bedrock verarbeitet die Anfrage über EU-Inference-Profile innerhalb der EU und speichert Prompts und Antworten nicht. Modelle, die Bedrock nicht über ein EU-Profil anbietet, nehmen wir nicht ins Gateway.",
+                "Der Chatverlauf liegt nur auf dem Rechner der Person, in Claude Desktop. Das Gateway in Frankfurt speichert je Anfrage Person, Modell, Tokens und Kosten, nicht den Inhalt. Nur wenn Sie Agenten oder die gemeinsame Wissensbasis nutzen, liegen deren Verlauf und Einträge im Gateway. Amazon Bedrock verarbeitet die Anfrage über EU-Inference-Profile innerhalb der EU und speichert Prompts und Antworten nicht. Modelle, die Bedrock nicht über ein EU-Profil anbietet, nehmen wir nicht ins Gateway.",
             },
             {
               question: "Dürfen Steuerberater und Anwälte Claude mit Mandantendaten nutzen?",
@@ -522,7 +522,7 @@ export default function Page() {
             {
               question: "Können Admins die Chats der Mitarbeiter lesen?",
               answer:
-                "Nein. Das Gateway speichert keine Inhalte, und die Chats liegen auf dem jeweiligen Rechner. Im Portal sehen Admins Verbrauch und Kosten je Person und Modell, Mitglieder nur ihren eigenen Verbrauch.",
+                "Nein. Das Gateway speichert keine Chats, sie liegen auf dem jeweiligen Rechner. Den Verlauf von Agenten der Organisation sehen Admins, den von persönlichen Agenten nicht. Im Portal sehen Admins Verbrauch und Kosten je Person und Modell, Mitglieder nur ihren eigenen Verbrauch.",
             },
           ]}
         />
