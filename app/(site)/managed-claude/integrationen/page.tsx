@@ -14,6 +14,7 @@ import {
   ComparisonListItem,
 } from "@/components/cards";
 import { ContactButton, InternalLink } from "@/components/buttons";
+import FeatureGrid from "./feature-grid";
 import {
   Hero2Column,
   Hero2ColumnTextColumn,
@@ -211,6 +212,15 @@ export default function Page() {
             linkLabel="MCP-Server erstellen lassen"
           />
         </SimpleGrid>
+        <div className="mt-20">
+          <IntroBox textCentered>
+            <IntroBox.Headline>Was Claude damit für Sie erledigt</IntroBox.Headline>
+            <IntroBox.Paragraph>
+              Zu jeder Integration finden Sie eine Beschreibung, Use Cases und das Angebot mit Preisen.
+            </IntroBox.Paragraph>
+          </IntroBox>
+          <FeatureGrid />
+        </div>
       </ContentWrapper>
 
       <ContentWrapper>

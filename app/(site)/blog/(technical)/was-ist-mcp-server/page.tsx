@@ -458,7 +458,7 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.Paragraph>
               Wie Claude Laufwerke und Fachsoftware im eigenen Haus erreicht, zeigt die Seite{" "}
-              <Link href="/managed-claude/ai-gateway/lokale-mcp-server" className="text-primary-600 hover:underline">
+              <Link href="/managed-claude/integrationen/lokale-mcp-server" className="text-primary-600 hover:underline">
                 Lokale MCP-Server für Claude Desktop
               </Link>
               .

@@ -38,17 +38,18 @@ export default function Page() {
           </ClaudeDesktopMock.Assistant>
         </ClaudeDesktopMock>
       }
-      usesHeadline="Was Sie abgeben können"
-      uses={[
-        { icon: FolderSearch, title: "Ordnung schaffen", text: "Dateien finden, einheitlich benennen und an den richtigen Platz legen." },
-        { icon: FileSpreadsheet, title: "Dokumente auswerten", text: "Angaben aus vielen Dokumenten holen und in einer Liste zusammenführen." },
-        { icon: Repeat, title: "Routine erledigen", text: "Kleine Handgriffe, die jede Woche gleich ablaufen und trotzdem Zeit kosten." },
-      ]}
       outcomesHeadline="Mehr Zeit für die eigentliche Arbeit"
       outcomes={[
-        { title: "Ergebnis statt Anleitung", text: "Claude erklärt nicht nur, wie es geht. Am Ende liegt die fertige Datei da." },
-        { title: "Weniger Abtippen", text: "Was in Dokumenten steht, muss niemand mehr von Hand in eine Tabelle übertragen." },
-        { title: "Eine Ablage, die alle verstehen", text: "Dateien heißen einheitlich und liegen dort, wo das Team sie sucht." },
+        { icon: FolderSearch, title: "Ergebnis statt Anleitung", text: "Claude erklärt nicht nur, wie es geht. Am Ende liegt die fertige Datei da." },
+        { icon: FileSpreadsheet, title: "Weniger Abtippen", text: "Was in Dokumenten steht, muss niemand mehr von Hand in eine Tabelle übertragen." },
+        { icon: Repeat, title: "Eine Ablage, die alle verstehen", text: "Dateien heißen einheitlich und liegen dort, wo das Team sie sucht." },
+      ]}
+      stepsHeadline="So arbeiten Sie damit"
+      steps={[
+        { title: "Ergebnis beschreiben", text: "Sie sagen in normaler Sprache, was am Ende da sein soll." },
+        { title: "Claude arbeiten lassen", text: "Claude geht die Dateien durch und erledigt die einzelnen Schritte." },
+        { title: "Freigeben", text: "Wo ein Mensch zustimmen soll, haben Sie vorher festgelegt." },
+        { title: "Prüfen", text: "Claude meldet, was erledigt ist und was offen bleibt." },
       ]}
       aside={
         <ClaudeDesktopMock mode="Cowork" compact>
@@ -65,6 +66,8 @@ export default function Page() {
         { title: "Mit klaren Regeln", text: "Vor dem Start legen wir gemeinsam fest, was Claude darf und wo ein Mensch zustimmt." },
         { title: "Claude in der EU", text: "Was Claude für die Aufgabe liest, geht über das AI Gateway an das Modell bei AWS Bedrock in der EU." },
       ]}
+      useCasesTeaser="Rechnungen, Verträge, Ablage: sechs Handarbeiten, die Claude übernehmen kann."
+      offerTeaser="Was Desktop Use kostet, was wir vorher klären und wie Sie starten."
       articles={[
         { href: "/blog/claude-cowork-bedrock-dsgvo", title: "Claude Cowork über Bedrock", text: "Was DSGVO-konform geht und was fehlt." },
       ]}

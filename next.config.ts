@@ -29,6 +29,19 @@ const nextConfig: NextConfig = {
     const { redirects } = collectRewriteRules();
     return [
       ...redirects,
+      // Die sechs Gateway-Themen liegen seit 2026-12-30 unter
+      // integrationen/, die Übersicht ai-gateway/ ist dort aufgegangen.
+      {
+        source: "/managed-claude/ai-gateway",
+        destination: "/managed-claude/integrationen",
+        permanent: true,
+      },
+      {
+        source:
+          "/managed-claude/ai-gateway/:slug(agenten|wissen|lokale-mcp-server|desktop-use|browser-use|open-design)",
+        destination: "/managed-claude/integrationen/:slug",
+        permanent: true,
+      },
       // Repositionierung Claude Managed Service (2026-10): services/ ist
       // jetzt managed-claude/. n8n-Services hängen unter dem n8n-Hub in
       // weitere-tools/. Explizite Slugs statt Catch-all, weil public/services/

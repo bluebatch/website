@@ -584,10 +584,10 @@ export default function Page() {
             linkLabel="Zur Claude App"
           />
           <OfferCard
-            href="/managed-claude/ai-gateway"
-            title="AI Gateway"
-            description="Agenten, Wissens-MCP, Browser Use und die weiteren Funktionen im Überblick."
-            linkLabel="Zum AI Gateway"
+            href="/managed-claude/integrationen"
+            title="Integrationen"
+            description="Agenten, Wissens-MCP, Browser Use DATEV und Microsoft 365 im Überblick."
+            linkLabel="Zu den Integrationen"
           />
           <OfferCard
             href="/managed-claude/onboarding"

@@ -599,7 +599,7 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.Paragraph>
               Fertig eingerichtete Agenten ohne eigene Entwicklung gibt es als{" "}
-              <Link href="/managed-claude/ai-gateway/agenten" className={linkClass}>
+              <Link href="/managed-claude/integrationen/agenten" className={linkClass}>
                 Managed Agenten im AI Gateway
               </Link>
               .

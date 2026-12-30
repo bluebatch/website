@@ -22,17 +22,18 @@ export default function Page() {
         </>
       }
       mock={<LocalServersScreen />}
-      usesHeadline="Wann ein lokaler Server der richtige Weg ist"
-      uses={[
-        { icon: FolderOpen, title: "Laufwerke", text: "Akten und Projektordner auf dem Netzlaufwerk durchsuchen und lesen, ohne sie irgendwo hochzuladen." },
-        { icon: Wrench, title: "Fachsoftware", text: "Programme, die nur auf dem Rechner oder im internen Netz erreichbar sind und keine Schnittstelle nach außen haben." },
-        { icon: Database, title: "Interne Datenbanken", text: "Daten hinter der Firewall abfragen, ohne sie für einen Dienst von außen zu öffnen." },
-      ]}
       outcomesHeadline="Claude arbeitet mit Ihren echten Unterlagen"
       outcomes={[
-        { title: "Kein Hochladen von Hand", text: "Claude liest, was auf dem Laufwerk liegt. Niemand muss Dateien erst zusammensuchen." },
-        { title: "Ihre Software bleibt", text: "Auch Programme ohne Anschluss nach außen lassen sich einbinden, ein Wechsel ist nicht nötig." },
-        { title: "Alle auf demselben Stand", text: "Sie verteilen einmal zentral, auch neue Versionen. Von Rechner zu Rechner geht niemand." },
+        { icon: FolderOpen, title: "Kein Hochladen von Hand", text: "Claude liest, was auf dem Laufwerk liegt. Niemand muss Dateien erst zusammensuchen." },
+        { icon: Wrench, title: "Ihre Software bleibt", text: "Auch Programme ohne Anschluss nach außen lassen sich einbinden, ein Wechsel ist nicht nötig." },
+        { icon: Database, title: "Alle auf demselben Stand", text: "Sie verteilen einmal zentral, auch neue Versionen. Von Rechner zu Rechner geht niemand." },
+      ]}
+      stepsHeadline="Vom Server zum Rechner"
+      steps={[
+        { title: "Hochladen", text: "Ein Admin lädt den Server einmal im Portal hoch. Das Gateway prüft die Datei." },
+        { title: "Ins Plugin aufnehmen", text: "Der Server wird einem Plugin zugeordnet, zusammen mit den Skills, die ihn nutzen." },
+        { title: "Verteilen", text: "Das Plugin geht an alle oder an ausgewählte Personen, auf Wunsch installiert es sich selbst." },
+        { title: "Aktualisieren", text: "Neue Version hochladen und aktiv schalten. Nach etwa zehn Minuten ist sie auf den Rechnern." },
       ]}
       aside={
         <ClaudeDesktopMock mode="Cowork" compact>
@@ -53,6 +54,8 @@ export default function Page() {
           text: "Das Gateway verteilt den Server nur. Was Claude damit liest, geht als Teil des Gesprächs an das Modell, wie jede andere Eingabe.",
         },
       ]}
+      useCasesTeaser="Akten auf dem Laufwerk, Fachsoftware, interne Datenbanken: sechs Aufgaben mit Beispielauftrag."
+      offerTeaser="Was ein lokaler MCP-Server kostet, fertig oder eigens gebaut, und wie Sie starten."
       articles={[
         { href: "/blog/was-ist-mcp-server", title: "Was ist ein MCP-Server?", text: "Der Standard hinter KI-Agenten erklärt." },
         { href: "/blog/claude-plugins", title: "Claude Plugins", text: "Was sie sind und wie Sie sie im Team verteilen." },

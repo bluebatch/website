@@ -1074,7 +1074,7 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.Paragraph>
               Für Handarbeit am Rechner haben wir auch im Gateway eine Lösung:{" "}
-              <Link href="/managed-claude/ai-gateway/desktop-use" className={linkClass}>
+              <Link href="/managed-claude/integrationen/desktop-use" className={linkClass}>
                 Desktop Use mit dem AI Gateway
               </Link>
               .

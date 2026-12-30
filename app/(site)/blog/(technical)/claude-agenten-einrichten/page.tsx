@@ -675,7 +675,7 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.Paragraph>
               Agenten, die ohne geöffnete App nach Zeitplan laufen, zeigen wir unter{" "}
-              <Link href="/managed-claude/ai-gateway/agenten" className={linkClass}>
+              <Link href="/managed-claude/integrationen/agenten" className={linkClass}>
                 Managed Agenten im AI Gateway
               </Link>
               .

@@ -457,7 +457,7 @@ export default function Page() {
           </ProseColumns.Item>
           <ProseColumns.Item title="Kein Claude Design">
             Claude Design von Anthropic ist nicht enthalten. Für Entwürfe und Folien haben wir{" "}
-            <InternalLink href="/managed-claude/ai-gateway/open-design" variant="underline">
+            <InternalLink href="/managed-claude/integrationen/open-design" variant="underline">
               Open Design
             </InternalLink>
             .
