@@ -24,29 +24,18 @@ export default function Page() {
         </>
       }
       mock={<KnowledgeScreen />}
-      usesHeadline="Was im Wissen steht"
-      uses={[
-        {
-          icon: Building2,
-          title: "Eine Seite je Sache",
-          text: "Eine Firma, ein Mandant, ein Projekt: oben der aktuelle Stand, darunter die Einträge. Welche Seitenarten es gibt, legen Sie selbst fest.",
-        },
-        {
-          icon: History,
-          title: "Mit Quelle und Verlauf",
-          text: "Jeder Eintrag nennt, woher er stammt. Eine Korrektur löst den alten Eintrag ab, der bleibt aber nachlesbar.",
-        },
-        {
-          icon: Users,
-          title: "Für mich, fürs Team, für ein Projekt",
-          text: "Mein Wissen ist privat, den Bereich Team sehen alle. Weitere Bereiche teilen Sie mit einzelnen Personen.",
-        },
-      ]}
       outcomesHeadline="Wissen, das nicht an einer Person hängt"
       outcomes={[
-        { title: "Weniger Rückfragen", text: "Wer etwas zu einem Kunden oder Ablauf wissen will, fragt Claude statt die Kollegin." },
-        { title: "Schneller eingearbeitet", text: "Neue im Team finden Absprachen und Abläufe, ohne sich durch alte Mails zu suchen." },
-        { title: "Antworten zum Nachprüfen", text: "Claude nennt die Quelle zur Antwort. Vorschläge werden erst nach der Freigabe sichtbar." },
+        { icon: Building2, title: "Weniger Rückfragen", text: "Wer etwas zu einem Kunden oder Ablauf wissen will, fragt Claude statt die Kollegin." },
+        { icon: History, title: "Schneller eingearbeitet", text: "Neue im Team finden Absprachen und Abläufe, ohne sich durch alte Mails zu suchen." },
+        { icon: Users, title: "Antworten zum Nachprüfen", text: "Claude nennt die Quelle zur Antwort. Vorschläge werden erst nach der Freigabe sichtbar." },
+      ]}
+      stepsHeadline="So kommt Wissen hinein und wieder heraus"
+      steps={[
+        { title: "Dokumente hochladen", text: "Markdown, Text, PDF und Word. Claude liest sie und schlägt Seiten vor." },
+        { title: "Vorschläge prüfen", text: "Ein Mensch nimmt jeden Vorschlag an, ändert ihn oder verwirft ihn." },
+        { title: "Im Gespräch ergänzen", text: "Claude schlägt Neues aus dem Chat vor, wenn Sie das einschalten. Sichtbar wird es nach der Freigabe." },
+        { title: "Einfach fragen", text: "Claude sucht nach Wörtern und nach Bedeutung und nennt Seite und Quelle zur Antwort." },
       ]}
       aside={
         <ClaudeDesktopMock mode="Cowork" compact>
@@ -82,6 +71,8 @@ export default function Page() {
           ),
         },
       ]}
+      useCasesTeaser="Kundenwissen, Einarbeitung, Vertretung: sechs Situationen, in denen gemeinsames Wissen hilft."
+      offerTeaser="Was der Wissens-MCP kostet, was wir vorher klären und wie Sie starten."
       articles={[
         { href: "/blog/aws-bedrock-knowledge-base", title: "AWS Bedrock Knowledge Base", text: "Wie KI in eigenen Dokumenten sucht." },
         { href: "/blog/claude-projects", title: "Claude Projects", text: "Projektkoordinator und Threads erklärt." },

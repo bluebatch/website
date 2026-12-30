@@ -6,7 +6,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 [`grundsaetze.md`](grundsaetze.md).
 
 <!-- zielbild:stand -->
-**Stand 2026-12-30:** 425 Seiten im Baum, davon 274 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
+**Stand 2026-12-30:** 436 Seiten im Baum, davon 285 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
 <!-- /zielbild:stand -->
 
 ## So wird der Baum gepflegt
@@ -45,13 +45,6 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
     - `was-kostet-ki` MONEY · live · Kostenfrage allgemein, früher `services/was-kostet-ki`
   - _Angebot, nach Priorität_
     - `claude-app/` HUB · live · Prio 1: Claude für Teams und Enterprise einführen und betreiben
-    - `ai-gateway/` HUB · live · Funktionen des Private Claude AI Gateway. Je Thema eine Money Page, Content dazu als Blogbeiträge, Zuordnung in der [Keyword-Map](keyword-map.md)
-      - `agenten` MONEY · live · Managed Agenten: Claude nach Zeitplan, Limit und Verlauf je Agent
-      - `wissen` MONEY · live · Wissens-MCP: gemeinsames Gedächtnis mit Quellen und Rechten
-      - `lokale-mcp-server` MONEY · live · Lokale MCP-Server (.mcpb) für Laufwerke und Fachsoftware; das Verteilen erklärt `plugins`
-      - `desktop-use` MONEY · live · Claude nimmt Handarbeit am Rechner ab
-      - `browser-use` MONEY · live · Claude bedient Chrome (Plugins „Chrome“ und „Browser MCP“)
-      - `open-design` MONEY · live · Prototypen und Folien mit Open Design
     - `zentrale-steuerung` MONEY · live · Managed Claude Interface: Profile, Ordner-Freigaben, Tools sperren
     - `plugins` CONTENT · live · Plugins im Gateway: Bibliotheken, Skills, lokale MCP-Server (.mcpb), Auto-Install
     - `claude-api/` HUB · live · Prio 2: Claude per API in eigene Systeme und Prozesse
@@ -65,7 +58,25 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
       - `studie` MONEY · live · Studie Claude Enterprise Compliance: geladener Kreis, Fragebogen über 6 Wochen, Teilnahme 1.000 €, Ergebnisse inklusive
       - `schulung` MONEY · live · 850 € pro Teilnehmer oder 7.500 € pro Gruppe eines Unternehmens. Keyword-Abgrenzung zu `coaching/` („ki schulung“) beachten
   - _Integrationen_
-    - `integrationen/` HUB · live · Claude an die Systeme der Kunden anbinden
+    - `integrationen/` HUB · live · Claude an die Systeme der Kunden anbinden. Je Gateway-Thema drei Seiten: Beschreibung, Use Cases, Angebot
+      - `agenten/` HUB · live · Beschreibung: Managed Agenten: Claude nach Zeitplan, Limit und Verlauf je Agent
+        - `use-cases` CONTENT · live · Was man damit machen kann
+        - `angebot` MONEY · live · Preise und Weg zum Kauf
+      - `wissen/` HUB · live · Beschreibung: Wissens-MCP: gemeinsames Gedächtnis mit Quellen und Rechten
+        - `use-cases` CONTENT · live · Was man damit machen kann
+        - `angebot` MONEY · live · Preise und Weg zum Kauf
+      - `lokale-mcp-server/` HUB · live · Beschreibung: Lokale MCP-Server (.mcpb) für Laufwerke und Fachsoftware; das Verteilen erklärt `plugins`
+        - `use-cases` CONTENT · live · Was man damit machen kann
+        - `angebot` MONEY · live · Preise und Weg zum Kauf
+      - `desktop-use/` HUB · live · Beschreibung: Claude nimmt Handarbeit am Rechner ab
+        - `use-cases` CONTENT · live · Was man damit machen kann
+        - `angebot` MONEY · live · Preise und Weg zum Kauf
+      - `browser-use/` HUB · live · Beschreibung: Claude bedient Chrome (Plugins „Chrome“ und „Browser MCP“)
+        - `use-cases` CONTENT · live · Was man damit machen kann
+        - `angebot` MONEY · live · Preise und Weg zum Kauf
+      - `open-design/` HUB · live · Beschreibung: Prototypen und Folien mit Open Design
+        - `use-cases` CONTENT · live · Was man damit machen kann
+        - `angebot` MONEY · live · Preise und Weg zum Kauf
       - `datev` MONEY · live · Claude und DATEV
       - `microsoft` MONEY · live · Claude und Microsoft 365 (Outlook, Teams, SharePoint)
       - `websearch` MONEY · live · Claude mit Websuche

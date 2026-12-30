@@ -23,29 +23,18 @@ export default function Page() {
         </>
       }
       mock={<AgentsScreen />}
-      usesHeadline="Wofür sich Agenten eignen"
-      uses={[
-        {
-          icon: Inbox,
-          title: "Posteingang vorbereiten",
-          text: "Ein persönlicher Agent liest morgens die neuen Mails, sortiert nach Dringlichkeit und legt Antwortentwürfe in Outlook an. Senden kann er nicht.",
-        },
-        {
-          icon: FileSearch,
-          title: "Regelmäßig recherchieren",
-          text: "Einmal pro Woche neue Urteile, Ausschreibungen oder Preise im Web suchen und als kurze Übersicht ablegen.",
-        },
-        {
-          icon: ListChecks,
-          title: "Systeme abfragen",
-          text: "Offene Aufgaben oder überfällige Vorgänge aus einem System holen, das per MCP angebunden ist, und zusammenfassen.",
-        },
-      ]}
       outcomesHeadline="Morgens ist die Vorarbeit schon gemacht"
       outcomes={[
-        { title: "Der Tag beginnt sortiert", text: "Dringendes steht oben, Antworten liegen als Entwurf bereit. Ihr Team prüft und sendet." },
-        { title: "Nichts bleibt liegen", text: "Was jede Woche ansteht, läuft nach Zeitplan, auch im Urlaub und in vollen Wochen." },
-        { title: "Kosten mit Deckel", text: "Jeder Agent hat ein eigenes Limit. Sie sehen, was ein Lauf gekostet und gebracht hat." },
+        { icon: Inbox, title: "Der Tag beginnt sortiert", text: "Dringendes steht oben, Antworten liegen als Entwurf bereit. Ihr Team prüft und sendet." },
+        { icon: FileSearch, title: "Nichts bleibt liegen", text: "Was jede Woche ansteht, läuft nach Zeitplan, auch im Urlaub und in vollen Wochen." },
+        { icon: ListChecks, title: "Kosten mit Deckel", text: "Jeder Agent hat ein eigenes Limit. Sie sehen, was ein Lauf gekostet und gebracht hat." },
+      ]}
+      stepsHeadline="In vier Schritten zum ersten Agenten"
+      steps={[
+        { title: "Auftrag schreiben", text: "In normaler Sprache, wie an eine neue Kollegin: was zu tun ist, was nicht und wann die Aufgabe fertig ist." },
+        { title: "Verbindungen freigeben", text: "Nur die MCP-Server und Konten, die der Agent braucht, auf Wunsch nur lesend." },
+        { title: "Zeitplan und Limit setzen", text: "Zum Beispiel werktags um 7 Uhr, höchstens 20 € im Monat. Von Hand starten geht immer." },
+        { title: "Ergebnis ansehen", text: "Antwort, Werkzeugaufrufe, Dauer und Kosten jedes Laufs stehen im Portal." },
       ]}
       aside={<AgentRunScreen />}
       controlHeadline="Was ein Agent darf, legen Sie fest"
@@ -71,6 +60,8 @@ export default function Page() {
           ),
         },
       ]}
+      useCasesTeaser="Vom vorbereiteten Posteingang bis zur Wochenübersicht: sechs Aufgaben mit Beispielauftrag."
+      offerTeaser="Was Agenten kosten, was wir vorher klären und wie Sie starten."
       articles={[
         { href: "/blog/claude-agenten-einrichten", title: "Claude Agenten einrichten", text: "Anleitung ohne Programmieren, vom Projekt bis zum Zeitplan." },
         { href: "/blog/ki-agenten-beispiele", title: "KI-Agenten Beispiele", text: "Zwölf Use Cases für den Mittelstand." },

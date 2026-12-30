@@ -579,7 +579,7 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.Paragraph>
               Was Ihr Team mit lokalen Servern erreicht, steht unter{" "}
-              <Link href="/managed-claude/ai-gateway/lokale-mcp-server" className={linkClass}>
+              <Link href="/managed-claude/integrationen/lokale-mcp-server" className={linkClass}>
                 Lokale MCP-Server
               </Link>
               .

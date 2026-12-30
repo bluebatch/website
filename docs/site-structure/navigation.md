@@ -26,11 +26,11 @@ Rechner, Standorte (nur im Footer) und Blogartikel außer den fünf neuesten.
 Managed Claude ▾  (Auslöser ohne Link, die Übersicht ist die Startseite)
 │  SO ARBEITEN WIR          ANGEBOT                       INTEGRATIONEN (→ Hub)   WEITERE TOOLS (→ Hub)
 │  ├─ Wie es funktioniert   ├─ Claude App                 ├─ DATEV                ├─ n8n (→ Hub)
-│  ├─ Datenschutz           ├─ AI Gateway (→ Hub)         ├─ Microsoft 365        ├─ Make
-│  ├─ Onboarding            ├─ Managed Claude Interface   ├─ Websuche             └─ Alle Tools
-│  ├─ Coaching              ├─ Claude API                 ├─ Agenten
-│  └─ Preise                ├─ Use Cases                  ├─ Wissens-MCP
-│                           └─ Governance & Compliance    ├─ Lokale MCP-Server
+│  ├─ Datenschutz           ├─ Managed Claude Interface   ├─ Microsoft 365        ├─ Make
+│  ├─ Onboarding            ├─ Claude API                 ├─ Websuche             └─ Alle Tools
+│  ├─ Coaching              ├─ Use Cases                  ├─ Agenten
+│  └─ Preise                └─ Governance & Compliance    ├─ Wissens-MCP
+│                                                         ├─ Lokale MCP-Server
 │                                                         ├─ Desktop Use
 │                                                         ├─ Browser Use
 │                                                         └─ Open Design
@@ -58,7 +58,7 @@ Link auf den Hub).
 ☰ Drawer
 ├─ Managed Claude ▾   (Akkordeon)
 │    Wie es funktioniert · Datenschutz · Onboarding · Coaching · Preise
-│    Claude App · AI Gateway · Managed Claude Interface · Claude API · Use Cases
+│    Claude App · Managed Claude Interface · Claude API · Use Cases
 │    Governance & Compliance
 │    Integrationen → Hub
 │    Weitere Tools → Hub   (n8n und einzelne Tools nicht im Drawer)

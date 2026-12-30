@@ -23,17 +23,18 @@ export default function Page() {
         </>
       }
       mock={<DesignScreen />}
-      usesHeadline="Was Sie damit entwerfen"
-      uses={[
-        { icon: SquareMousePointer, title: "Webseiten und Oberflächen", text: "Aus einer Beschreibung wird ein Entwurf, über den das Team sprechen kann." },
-        { icon: Presentation, title: "Präsentationen", text: "Aus Bericht oder Stichpunkten werden Folien in Ihren Farben und Schriften." },
-        { icon: LayoutDashboard, title: "Dashboards", text: "Kennzahlen als übersichtliche Seite statt als lange Tabelle." },
-      ]}
       outcomesHeadline="Schneller von der Idee zum Entwurf"
       outcomes={[
-        { title: "Zeigen statt beschreiben", text: "Ein erster Entwurf klärt in Minuten, worüber man sonst in mehreren Runden spricht." },
-        { title: "Sieht nach Ihnen aus", text: "Entwürfe orientieren sich an Ihren Farben, Schriften und Bausteinen statt an einer Standardvorlage." },
-        { title: "Entlastung für Ihr Design", text: "Fachabteilungen bereiten erste Fassungen selbst vor, das Design konzentriert sich auf das Wichtige." },
+        { icon: SquareMousePointer, title: "Zeigen statt beschreiben", text: "Ein erster Entwurf klärt in Minuten, worüber man sonst in mehreren Runden spricht." },
+        { icon: Presentation, title: "Sieht nach Ihnen aus", text: "Entwürfe orientieren sich an Ihren Farben, Schriften und Bausteinen statt an einer Standardvorlage." },
+        { icon: LayoutDashboard, title: "Entlastung für Ihr Design", text: "Fachabteilungen bereiten erste Fassungen selbst vor, das Design konzentriert sich auf das Wichtige." },
+      ]}
+      stepsHeadline="Von der Idee zum Entwurf"
+      steps={[
+        { title: "Vorgaben sammeln", text: "Logo, Farben und Schriften reichen für den Anfang." },
+        { title: "Idee beschreiben", text: "Sie sagen, was entstehen soll und für wen." },
+        { title: "Im Gespräch verfeinern", text: "Sie nennen Änderungen, bis der Entwurf passt." },
+        { title: "Prüfen und nutzen", text: "Ein Mensch gibt frei, dann geht der Entwurf ins Team." },
       ]}
       aside={
         <ClaudeDesktopMock mode="Cowork" compact>
@@ -51,6 +52,8 @@ export default function Page() {
         { title: "Ein Mensch gibt frei", text: "Entwürfe sind ein Anfang. Was nach außen geht, entscheiden Sie." },
         { title: "Passend zu Ihrem Haus", text: "Welche Lösung zu Ihren Daten und Abläufen passt, klären wir vor der Einrichtung mit Ihnen." },
       ]}
+      useCasesTeaser="Folien, Webseiten, Dashboards: sechs Entwürfe, die im Gespräch entstehen."
+      offerTeaser="Was Open Design kostet, was wir vorher klären und wie Sie starten."
       faqs={[
         {
           question: "Was kann ich mit Open Design erreichen?",

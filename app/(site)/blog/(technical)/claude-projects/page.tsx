@@ -473,7 +473,7 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.Paragraph>
               Für Wissen, das im ganzen Team gilt statt nur in einem Projekt, gibt es den{" "}
-              <Link href="/managed-claude/ai-gateway/wissen" className={linkClass}>
+              <Link href="/managed-claude/integrationen/wissen" className={linkClass}>
                 Wissens-MCP
               </Link>
               .

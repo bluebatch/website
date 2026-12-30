@@ -37,17 +37,18 @@ export default function Page() {
           </ClaudeDesktopMock.Assistant>
         </ClaudeDesktopMock>
       }
-      usesHeadline="Was Claude im Browser erledigt"
-      uses={[
-        { icon: SearchCheck, title: "Nachsehen und zusammenfassen", text: "Eine Akte in der Kanzleisoftware öffnen und die letzten Einträge zusammenfassen." },
-        { icon: ClipboardPen, title: "Formulare ausfüllen", text: "Angaben aus einer Mail oder Datei übertragen. Abschicken bleibt auf Wunsch bei Ihnen." },
-        { icon: FileDown, title: "Unterlagen holen", text: "Auf einem Portal das richtige Formular oder Dokument finden und herunterladen." },
-      ]}
       outcomesHeadline="Auch alte Software arbeitet mit"
       outcomes={[
-        { title: "Kein Kopieren von Feld zu Feld", text: "Angaben aus Mails und Dateien landen im Formular, Ihr Team prüft nur noch." },
-        { title: "Kein Projekt für eine Schnittstelle", text: "Was im Browser läuft, kann Claude oft direkt nutzen, ohne dass der Hersteller etwas liefern muss." },
-        { title: "Schneller im Bild", text: "Statt sich durch Masken zu klicken, bekommen Sie eine kurze Zusammenfassung." },
+        { icon: SearchCheck, title: "Kein Kopieren von Feld zu Feld", text: "Angaben aus Mails und Dateien landen im Formular, Ihr Team prüft nur noch." },
+        { icon: ClipboardPen, title: "Kein Projekt für eine Schnittstelle", text: "Was im Browser läuft, kann Claude oft direkt nutzen, ohne dass der Hersteller etwas liefern muss." },
+        { icon: FileDown, title: "Schneller im Bild", text: "Statt sich durch Masken zu klicken, bekommen Sie eine kurze Zusammenfassung." },
+      ]}
+      stepsHeadline="In vier Schritten startklar"
+      steps={[
+        { title: "Plugin zuweisen", text: "Bluebatch stellt das Plugin bereit, für alle oder für ausgewählte Personen." },
+        { title: "Freigabe festlegen", text: "Im Portal bestimmen Admins, ob Claude vor der Nutzung fragt." },
+        { title: "Chrome verbinden", text: "Jede Person schaltet die Verbindung in Chrome einmal selbst ein." },
+        { title: "Auftrag geben", text: "In Cowork oder im Code-Tab sagen, was im Browser passieren soll." },
       ]}
       aside={
         <ClaudeDesktopMock mode="Cowork" compact>
@@ -64,6 +65,8 @@ export default function Page() {
         { title: "Ein eigenes Profil für Claude", text: "Claude kann alle offenen Tabs des Profils sehen. Wir empfehlen ein Chrome-Profil nur mit den Anwendungen, die Claude nutzen soll." },
         { title: "Was an Claude geht", text: "Gelesene Seiten und Screenshots gehen als Teil des Gesprächs über das Gateway an Claude, in der EU." },
       ]}
+      useCasesTeaser="Formulare, Portale, Kanzleisoftware im Web: sechs Aufgaben mit Beispielauftrag."
+      offerTeaser="Was Browser Use kostet, was wir vorher klären und wie Sie starten."
       faqs={[
         {
           question: "Ist das dasselbe wie Claude in Chrome von Anthropic?",

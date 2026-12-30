@@ -29,13 +29,24 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 | `managed-claude/coaching` | ki schulung 2400/8 | ki schulung für mitarbeiter 390/0, ki kompetenz schulung 260/2, ki coaching 260/0, ki schulung pflicht 210/7, ki-schulung für unternehmen 170/9 |
 | `managed-claude/coaching/paket-m` | ki workshop für unternehmen 50/0 | ki seminare für unternehmen 30 |
 | `managed-claude/coaching/paket-l` | ki beratung für unternehmen 170/6 | ki-beauftragter schulung 70/2, ki strategie für unternehmen 40 |
-| `managed-claude/ai-gateway` | ai gateway 590 (November 880, Stand 2026-12-30) | claude gateway 40, ki gateway 30 |
-| `managed-claude/ai-gateway/agenten` | managed agenten (nicht abgefragt) | „claude managed agents“ bleibt bei `/blog/claude-managed-agents-aws`, „claude agent“ bei `use-cases` |
-| `managed-claude/ai-gateway/wissen` | ki wissensmanagement 70 | wissens-mcp, claude wissensdatenbank (keine Daten) |
-| `managed-claude/ai-gateway/lokale-mcp-server` | lokaler mcp server (keine Daten) | „claude desktop mcp“ 110 bleibt bei `integrationen` |
-| `managed-claude/ai-gateway/desktop-use` | desktop use (nicht abgefragt) | claude computer use 720, nur abgrenzen |
-| `managed-claude/ai-gateway/browser-use` | browser use 1600 (November 2.400) | claude in chrome 3600 (November 9.900), claude chrome extension 4400, claude browser use 50 |
-| `managed-claude/ai-gateway/open-design` | open design 2400 | claude design 40500, nur abgrenzen |
+| `managed-claude/integrationen/agenten` | managed agenten (nicht abgefragt) | „claude managed agents“ bleibt bei `/blog/claude-managed-agents-aws`, „claude agent“ bei `use-cases` |
+| `managed-claude/integrationen/wissen` | ki wissensmanagement 70 | wissens-mcp, claude wissensdatenbank (keine Daten) |
+| `managed-claude/integrationen/lokale-mcp-server` | lokaler mcp server (keine Daten) | „claude desktop mcp“ 110 bleibt bei `integrationen` |
+| `managed-claude/integrationen/desktop-use` | desktop use (nicht abgefragt) | claude computer use 720, nur abgrenzen |
+| `managed-claude/integrationen/browser-use` | browser use 1600 (November 2.400) | claude in chrome 3600 (November 9.900), claude chrome extension 4400, claude browser use 50 |
+| `managed-claude/integrationen/open-design` | open design 2400 | claude design 40500, nur abgrenzen |
+| `managed-claude/integrationen/agenten/use-cases` | managed agenten use cases (nicht abgefragt) | managed agenten beispiele |
+| `managed-claude/integrationen/agenten/angebot` | managed agenten kaufen (nicht abgefragt) | managed agenten kosten, managed agenten preise |
+| `managed-claude/integrationen/wissen/use-cases` | wissens-mcp use cases (nicht abgefragt) | wissens-mcp beispiele |
+| `managed-claude/integrationen/wissen/angebot` | wissens-mcp kaufen (nicht abgefragt) | wissens-mcp kosten, wissens-mcp preise |
+| `managed-claude/integrationen/lokale-mcp-server/use-cases` | lokale mcp-server use cases (nicht abgefragt) | lokale mcp-server beispiele |
+| `managed-claude/integrationen/lokale-mcp-server/angebot` | lokale mcp-server kaufen (nicht abgefragt) | lokale mcp-server kosten, lokale mcp-server preise |
+| `managed-claude/integrationen/desktop-use/use-cases` | desktop use use cases (nicht abgefragt) | desktop use beispiele |
+| `managed-claude/integrationen/desktop-use/angebot` | desktop use kaufen (nicht abgefragt) | desktop use kosten, desktop use preise |
+| `managed-claude/integrationen/browser-use/use-cases` | browser use use cases (nicht abgefragt) | browser use beispiele |
+| `managed-claude/integrationen/browser-use/angebot` | browser use kaufen (nicht abgefragt) | browser use kosten, browser use preise |
+| `managed-claude/integrationen/open-design/use-cases` | open design use cases (nicht abgefragt) | open design beispiele |
+| `managed-claude/integrationen/open-design/angebot` | open design kaufen (nicht abgefragt) | open design kosten, open design preise |
 | `managed-claude/integrationen` | claude mcp 1000/9 | claude mcp server 320/19, claude desktop mcp 140/15, claude cowork connectors 30 |
 | `managed-claude/integrationen/microsoft` | claude outlook 210/2 | claude for outlook 140/3, claude microsoft 110/0, claude outlook integration 90/0, claude for microsoft 365 70/5, claude für excel 210/7 |
 | `managed-claude/integrationen/datev` | datev ki 880/0 | ki buchhaltung datev 90/0, ki datev 70/0, datev mcp server 40 (Achtung: „datev ki werkstatt“ 3600/0 ist DATEVs eigenes Produkt, nur im Fließtext abgrenzen) |
@@ -44,21 +55,21 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 | `managed-claude/integrationen/websearch` | claude web search 50 | claude websuche 10 (kaum Volumen, Seite bleibt Feature-Seite) |
 | `managed-claude/use-cases` | claude agent 2900/0 | ki-agenten für unternehmen 90/0, claude ai agent 320/14, claude agent erstellen 140/0, ki-agent claude 110/0 |
 
-## AI Gateway: Money Page und Content je Thema
+## Gateway-Themen: Integration und Blogbeiträge
 
 Stand 2026-12-30, Volumen im Jahresschnitt (Deutschland). Content-Beiträge
-liegen unter `/blog/` und verlinken auf ihre Money Page. Die Money Page
+liegen unter `/blog/` und verlinken auf ihre Integration. Deren Beschreibung
 verlinkt nur Beiträge, die es schon gibt. Neue Beiträge nach der
 Veröffentlichung in `articles` der jeweiligen Seite eintragen.
 
-| Money Page | Vorhandener Content | Geplanter Content (Hauptkeyword) |
+| Integration | Vorhandener Content | Geplanter Content (Hauptkeyword) |
 | --- | --- | --- |
-| `ai-gateway/agenten` | claude-agenten-einrichten, claude-managed-agents-aws, ki-agenten-beispiele | claude agenten erstellen 170, claude scheduled tasks 170 |
-| `ai-gateway/wissen` | aws-bedrock-knowledge-base, claude-projects | was ist rag 590 (rag ki 1000), claude memory 590 |
-| `ai-gateway/lokale-mcp-server` | was-ist-mcp-server, claude-plugins | claude desktop mcp server 40, lokaler oder remote mcp server (keine Daten) |
-| `ai-gateway/desktop-use` | claude-cowork-bedrock-dsgvo | computer use 320, ablage aufräumen mit claude (keine Daten) |
-| `ai-gateway/browser-use` | noch keiner | claude in chrome 3600, browser agent 1000 (ki browser 590) |
-| `ai-gateway/open-design` | noch keiner | claude design 40500, ki präsentation erstellen 3600 |
+| `integrationen/agenten` | claude-agenten-einrichten, claude-managed-agents-aws, ki-agenten-beispiele | claude agenten erstellen 170, claude scheduled tasks 170 |
+| `integrationen/wissen` | aws-bedrock-knowledge-base, claude-projects | was ist rag 590 (rag ki 1000), claude memory 590 |
+| `integrationen/lokale-mcp-server` | was-ist-mcp-server, claude-plugins | claude desktop mcp server 40, lokaler oder remote mcp server (keine Daten) |
+| `integrationen/desktop-use` | claude-cowork-bedrock-dsgvo | computer use 320, ablage aufräumen mit claude (keine Daten) |
+| `integrationen/browser-use` | noch keiner | claude in chrome 3600, browser agent 1000 (ki browser 590) |
+| `integrationen/open-design` | noch keiner | claude design 40500, ki präsentation erstellen 3600 |
 
 ## Lücken: neue Seiten mit Keyword-Potenzial
 

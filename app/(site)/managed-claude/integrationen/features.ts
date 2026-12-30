@@ -1,7 +1,8 @@
 import { Bot, Brain, Globe, MonitorCog, Palette, Server, type LucideIcon } from "lucide-react";
 
-// Die sechs Funktionen des AI Gateways: eine Quelle für Hub, Startseite und
-// die Querverweise am Ende jeder Feature-Seite.
+// Die sechs Integrationen des AI Gateways: eine Quelle für die Seite
+// Integrationen, die Startseite und die Querverweise. Je Integration drei Seiten:
+// Beschreibung (/slug), Use Cases (/slug/use-cases), Angebot (/slug/angebot).
 
 export interface GatewayFeature {
   slug: string;
@@ -56,4 +57,5 @@ export const gatewayFeatures: GatewayFeature[] = [
   },
 ];
 
-export const featureHref = (slug: string) => `/managed-claude/ai-gateway/${slug}`;
+export const featureHref = (slug: string, page?: "use-cases" | "angebot") =>
+  `/managed-claude/integrationen/${slug}${page ? `/${page}` : ""}`;

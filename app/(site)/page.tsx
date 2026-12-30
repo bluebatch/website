@@ -61,7 +61,7 @@ import { ClaudeLogo, DatevLogo, MicrosoftLogo } from "@/components/icons/brand-l
 import { resolveHref } from "@/lib/get-canonical-path";
 import IconTitle from "./managed-claude/icon-title";
 import { ConnectorsMock, HubHeroVisual } from "./startseite-grafiken";
-import FeatureGrid from "./managed-claude/ai-gateway/feature-grid";
+import FeatureGrid from "./managed-claude/integrationen/feature-grid";
 
 // Startseite = Hauptseite von Managed Claude. Der frühere Hub /managed-claude
 // leitet per 308 hierher, im Mega-Menü ist „Managed Claude" nur noch Trigger.
@@ -292,12 +292,12 @@ export default function Home() {
 
       <ContentWrapper colorScheme="white">
         <IntroBox textCentered>
-          <IntroBox.PreHeadline>AI Gateway</IntroBox.PreHeadline>
-          <IntroBox.Headline>Sechs Funktionen, die über den Chat hinausgehen</IntroBox.Headline>
+          <IntroBox.PreHeadline>Integrationen</IntroBox.PreHeadline>
+          <IntroBox.Headline>Sechs Integrationen, die über den Chat hinausgehen</IntroBox.Headline>
           <IntroBox.Paragraph>
             Agenten, gemeinsames Wissen und direkter Zugriff auf Rechner, Browser und Fachsoftware.{" "}
-            <InternalLink href="/managed-claude/ai-gateway" variant="underline">
-              Alle Funktionen des AI Gateways
+            <InternalLink href="/managed-claude/integrationen" variant="underline">
+              Alle Integrationen ansehen
             </InternalLink>
           </IntroBox.Paragraph>
         </IntroBox>

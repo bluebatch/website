@@ -14,7 +14,7 @@ import {
   ComparisonListItem,
 } from "@/components/cards";
 import { ContactButton, InternalLink } from "@/components/buttons";
-import FeatureGrid from "../ai-gateway/feature-grid";
+import FeatureGrid from "./feature-grid";
 import {
   Hero2Column,
   Hero2ColumnTextColumn,
@@ -216,11 +216,7 @@ export default function Page() {
           <IntroBox textCentered>
             <IntroBox.Headline>Was Claude damit für Sie erledigt</IntroBox.Headline>
             <IntroBox.Paragraph>
-              Diese Funktionen bringt das{" "}
-              <InternalLink href="/managed-claude/ai-gateway" variant="underline">
-                AI Gateway
-              </InternalLink>{" "}
-              zusätzlich zu den Anbindungen mit.
+              Zu jeder Integration finden Sie eine Beschreibung, Use Cases und das Angebot mit Preisen.
             </IntroBox.Paragraph>
           </IntroBox>
           <FeatureGrid />

@@ -406,7 +406,7 @@ export default function Page() {
             </Typo.Paragraph>
             <Typo.Paragraph>
               Wer gemeinsames Wissen direkt in Claude nutzen will, findet mit dem{" "}
-              <Link href="/managed-claude/ai-gateway/wissen" className="text-primary-600 hover:underline">
+              <Link href="/managed-claude/integrationen/wissen" className="text-primary-600 hover:underline">
                 Wissens-MCP im AI Gateway
               </Link>
               einen dritten Weg.

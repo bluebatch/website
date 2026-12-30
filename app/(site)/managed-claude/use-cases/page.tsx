@@ -142,7 +142,7 @@ export default function Page() {
         <ProseColumns cols={3}>
           <ProseColumns.Item title={<IconTitle icon={Workflow}>Im Gateway oder auf n8n</IconTitle>}>
             Aufgaben nach Zeitplan laufen als{" "}
-            <InternalLink href="/managed-claude/ai-gateway/agenten" variant="underline">
+            <InternalLink href="/managed-claude/integrationen/agenten" variant="underline">
               Managed Agenten im AI Gateway
             </InternalLink>
             . Startet ein Ereignis den Ablauf, etwa eine neue Mail, bauen wir ihn auf n8n, als sichtbares Diagramm.
