@@ -141,6 +141,42 @@ const managedClaudeMenu = {
           description: "Aktuelle Quellen aus dem Web",
           href: "/managed-claude/integrationen/websearch",
         },
+        {
+          icon: "agents" as NavIconName,
+          title: "Agenten",
+          description: "Arbeiten nach Zeitplan",
+          href: "/managed-claude/ai-gateway/agenten",
+        },
+        {
+          icon: "knowledge" as NavIconName,
+          title: "Wissens-MCP",
+          description: "Gemeinsames Wissen",
+          href: "/managed-claude/ai-gateway/wissen",
+        },
+        {
+          icon: "server" as NavIconName,
+          title: "Lokale MCP-Server",
+          description: "Laufwerke, Fachsoftware",
+          href: "/managed-claude/ai-gateway/lokale-mcp-server",
+        },
+        {
+          icon: "desktop" as NavIconName,
+          title: "Desktop Use",
+          description: "Handarbeit am Rechner",
+          href: "/managed-claude/ai-gateway/desktop-use",
+        },
+        {
+          icon: "browser" as NavIconName,
+          title: "Browser Use",
+          description: "Claude im Browser",
+          href: "/managed-claude/ai-gateway/browser-use",
+        },
+        {
+          icon: "design" as NavIconName,
+          title: "Open Design",
+          description: "Entwürfe und Folien",
+          href: "/managed-claude/ai-gateway/open-design",
+        },
       ],
     },
     {

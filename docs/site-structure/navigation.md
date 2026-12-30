@@ -27,10 +27,13 @@ Managed Claude ▾  (Auslöser ohne Link, die Übersicht ist die Startseite)
 │  SO ARBEITEN WIR          ANGEBOT                       INTEGRATIONEN (→ Hub)   WEITERE TOOLS (→ Hub)
 │  ├─ Wie es funktioniert   ├─ Claude App                 ├─ DATEV                ├─ n8n (→ Hub)
 │  ├─ Datenschutz           ├─ AI Gateway (→ Hub)         ├─ Microsoft 365        ├─ Make
-│  ├─ Onboarding            ├─ Managed Claude Interface   └─ Websuche             └─ Alle Tools
-│  ├─ Coaching              ├─ Claude API
-│  └─ Preise                ├─ Use Cases
-│                           └─ Governance & Compliance
+│  ├─ Onboarding            ├─ Managed Claude Interface   ├─ Websuche             └─ Alle Tools
+│  ├─ Coaching              ├─ Claude API                 ├─ Agenten
+│  └─ Preise                ├─ Use Cases                  ├─ Wissens-MCP
+│                           └─ Governance & Compliance    ├─ Lokale MCP-Server
+│                                                         ├─ Desktop Use
+│                                                         ├─ Browser Use
+│                                                         └─ Open Design
 
 Branchen ▾  (Link auf branchen/)
 │  GROSSHANDEL (→ Hub)    STEUERBERATER (→ Hub)      ANWÄLTE (→ Hub)

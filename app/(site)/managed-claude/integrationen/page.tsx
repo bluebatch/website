@@ -14,6 +14,7 @@ import {
   ComparisonListItem,
 } from "@/components/cards";
 import { ContactButton, InternalLink } from "@/components/buttons";
+import FeatureGrid from "../ai-gateway/feature-grid";
 import {
   Hero2Column,
   Hero2ColumnTextColumn,
@@ -211,6 +212,19 @@ export default function Page() {
             linkLabel="MCP-Server erstellen lassen"
           />
         </SimpleGrid>
+        <div className="mt-20">
+          <IntroBox textCentered>
+            <IntroBox.Headline>Was Claude damit für Sie erledigt</IntroBox.Headline>
+            <IntroBox.Paragraph>
+              Diese Funktionen bringt das{" "}
+              <InternalLink href="/managed-claude/ai-gateway" variant="underline">
+                AI Gateway
+              </InternalLink>{" "}
+              zusätzlich zu den Anbindungen mit.
+            </IntroBox.Paragraph>
+          </IntroBox>
+          <FeatureGrid />
+        </div>
       </ContentWrapper>
 
       <ContentWrapper>
