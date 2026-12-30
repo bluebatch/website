@@ -60,6 +60,7 @@ H2, FAQ, Fließtext. Je Keyword genau **eine** Zielseite (Kannibalisierung).
 - „skills.sh malware“ (keine Daten, neues Ereignis, Stand 2026-12-24) → `/blog/skills-sh-malware`. Nebenkeywords: claude code security 720 (November 110), claude skills security 10, claude code sicherheit 30. „skills.sh“ (1900) bleibt Nebenkeyword von `/blog/claude-skills`.
 - „claude in copilot“ (140 im Schnitt, 390 im November, Stand 2026-12-26) → `/blog/claude-in-copilot`. Nebenkeywords: claude copilot 390, copilot claude 320, copilot datenschutz 210, eu data boundary 110, copilot dsgvo 70. „copilot vs claude“ bleibt bei `/blog/claude-cowork-vs-copilot-chatgpt`.
 - „claude desktop geräteprüfung“ (keine Daten, neues Ereignis, Stand 2026-12-29) → `/blog/claude-desktop-geraetepruefung`. Nebenkeywords: claude desktop bedrock 30, claude desktop datenschutz 10, claude desktop spyware 10. „claude desktop app“ bleibt bei `managed-claude/claude-app`, „claude datenschutz“ bei `managed-claude/datenschutz`.
+- „claude avv“ (170 im Schnitt, 480 im November, Stand 2026-12-30) → `/blog/claude-avv`. Nebenkeywords: anthropic dpa 170, claude dpa 110, anthropic avv 90 (November 210), claude auftragsverarbeitungsvertrag 20, claude av vertrag 10. „claude datenschutz“ und „claude dsgvo“ bleiben bei `managed-claude/datenschutz`.
 - „claude vs chatgpt“ → `/blog/claude-cowork-vs-copilot-chatgpt`.
 - „amazon bedrock“ → `/blog/amazon-bedrock`, deshalb nur „aws bedrock claude“ auf wie-es-funktioniert.
 - „mcp server erstellen“ → `integrationen/mcp-server-erstellen`.
