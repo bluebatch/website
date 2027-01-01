@@ -6,7 +6,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 [`grundsaetze.md`](grundsaetze.md).
 
 <!-- zielbild:stand -->
-**Stand 2026-12-30:** 436 Seiten im Baum, davon 285 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
+**Stand 2027-01-01:** 437 Seiten im Baum, davon 286 live, 81 unveröffentlicht und 70 geplant. 2 Seiten in `app/` fehlen im Baum.
 <!-- /zielbild:stand -->
 
 ## So wird der Baum gepflegt
@@ -280,7 +280,7 @@ die Quelle für die Mindmap [`zielbild.html`](zielbild.html) (im Browser
 ## Blog
 
 - `blog/` HUB · live · Blog-Übersicht
-  - `*` CONTENT · 98 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
+  - `*` CONTENT · 99 live, 6 unveröffentlicht · Blog-Artikel sind immer Content und werden hier nicht einzeln gepflegt
 
 ## Standorte
 

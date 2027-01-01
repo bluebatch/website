@@ -15,6 +15,7 @@ const LABELS: Record<string, string> = {
   "claude-desktop-geraetepruefung": "Claude Desktop Geräteprüfung",
   "claude-avv": "Claude AVV",
   "ki-schulungspflicht": "KI-Schulungspflicht",
+  "ki-praesentation-erstellen": "KI-Präsentation erstellen",
   branchen: "Branchen",
   grosshandel: "Großhandel",
   steuerberater: "Steuerberater",
