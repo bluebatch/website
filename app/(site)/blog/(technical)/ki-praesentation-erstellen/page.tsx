@@ -100,6 +100,8 @@ const SRC = {
   gammaImport: `${GAMMA}/11047840-how-can-i-import-slides-or-content-into-gamma`,
   retention: `${PRIVACY}/7996866-how-long-do-you-store-my-organization-s-data`,
   retentionPrivat: `${PRIVACY}/10023548-how-long-do-you-store-my-data`,
+  awsAbuse:
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/abuse-detection.html",
   art28: "https://dejure.org/gesetze/DSGVO/28.html",
   stgb: "https://dejure.org/gesetze/StGB/203.html",
 };
@@ -553,8 +555,9 @@ export default function Page() {
               . Für Folien aus eigenen Unterlagen ist das meist zu verschmerzen.
               In welcher Region die Daten verarbeitet werden, hängt bei Bedrock
               vom gewählten Modell und Profil ab. Auch dort kann gespeichert
-              werden: Bei Claude Opus 5.6 bewahrt AWS Ein- und Ausgaben bis zu
-              30 Tage auf. Mehr dazu lesen Sie im Beitrag zu{" "}
+              werden: Bei Claude Opus 5.6 bewahrt AWS Ein- und Ausgaben{" "}
+              <Ext href={SRC.awsAbuse}>bis zu 30 Tage</Ext> auf. Mehr dazu lesen
+              Sie im Beitrag zu{" "}
               <Link href="/blog/claude-opus-5-6" className={linkClass}>
                 Claude Opus 5.6
               </Link>
