@@ -97,6 +97,10 @@ const SRC = {
   slidesgo: "https://slidesgo.com/de/ki/prasentationsen-erstellen",
   genially: "https://genially.com/de/erstellen/praesentationen/",
   art50: "https://www.buzer.de/50_KI-VO.htm",
+  gammaImport: `${GAMMA}/11047840-how-can-i-import-slides-or-content-into-gamma`,
+  retention: `${PRIVACY}/7996866-how-long-do-you-store-my-organization-s-data`,
+  retentionPrivat: `${PRIVACY}/10023548-how-long-do-you-store-my-data`,
+  art28: "https://dejure.org/gesetze/DSGVO/28.html",
   stgb: "https://dejure.org/gesetze/StGB/203.html",
 };
 
@@ -113,7 +117,7 @@ const TOOLS = [
     href: SRC.ppt,
     template: "Ja, liest Folienmaster und Layouts",
     output: "Direkt in PowerPoint",
-    note: "Pro, Max, Team oder Enterprise nötig",
+    note: "Bezahltarif ab Pro oder eigener Cloud-Zugang der Firma nötig",
   },
   {
     name: "ChatGPT für PowerPoint",
@@ -132,7 +136,8 @@ const TOOLS = [
   {
     name: "Gamma",
     href: SRC.gammaTraining,
-    template: "Eigenes Design in Gamma, nicht Ihr Folienmaster",
+    template:
+      "Import als Vorlage laut Gamma möglich, Layouts nach dem Export prüfen",
     output: "PowerPoint, PDF, PNG, Google Slides",
     note: "In Einzeltarifen ist Training mit Ihren Inhalten ab Werk erlaubt, in Business und Enterprise aus",
   },
@@ -239,8 +244,8 @@ export default function Page() {
               Es gibt drei Wege. Die KI sitzt als Seitenleiste in PowerPoint.
               Oder Sie bitten einen Chat um eine fertige Datei. Oder Sie
               arbeiten in einem eigenen Werkzeug im Browser und exportieren am
-              Ende. Der erste Weg passt für die meisten Firmen am besten, weil
-              Ihre Vorlage schon da ist.
+              Ende. Für die meisten Firmen passt aus unserer Sicht der erste Weg
+              am besten, weil Ihre Vorlage schon da ist.
             </Typo.Paragraph>
             <DataTable>
               <DataTable.Head>
@@ -269,6 +274,12 @@ export default function Page() {
               </DataTable.Body>
             </DataTable>
             <Typo.Paragraph>
+              Gamma kann eine PowerPoint-Datei{" "}
+              <Ext href={SRC.gammaImport}>als Vorlage importieren</Ext>. Beim
+              Export zurück nach PowerPoint können sich{" "}
+              <Ext href={SRC.gammaExport}>Layouts verschieben</Ext>.
+            </Typo.Paragraph>
+            <Typo.Paragraph>
               Im Browser arbeiten auch <Ext href={SRC.canva}>Canva</Ext>,{" "}
               <Ext href={SRC.adobe}>Adobe Express</Ext>,{" "}
               <Ext href={SRC.manus}>Manus</Ext>, <Ext href={SRC.felo}>Felo</Ext>
@@ -283,19 +294,24 @@ export default function Page() {
               Claude erstellt PowerPoint-Dateien im Chat{" "}
               <Ext href={SRC.files}>in allen Tarifen, auch im kostenlosen</Ext>.
               Das Add-in in PowerPoint braucht dagegen{" "}
-              <Ext href={SRC.ppt}>einen Bezahltarif</Ext>. ChatGPT für
-              PowerPoint gibt es laut OpenAI{" "}
-              <Ext href={SRC.openai}>auch für kostenlose Konten</Ext>. Bei
-              Microsoft hängen die KI-Funktionen{" "}
+              <Ext href={SRC.ppt}>einen Bezahltarif</Ext> oder einen eigenen
+              Cloud-Zugang Ihrer Firma. ChatGPT für PowerPoint gibt es laut
+              OpenAI <Ext href={SRC.openai}>auch für kostenlose Konten</Ext>.
+              Bei Microsoft hängen die KI-Funktionen{" "}
               <Ext href={SRC.msfree}>von Plan und Lizenz</Ext> ab. Gamma setzt
               im Gratis-Tarif <Ext href={SRC.gammaExport}>ein eigenes Logo</Ext>{" "}
               auf den Export.
             </Typo.Paragraph>
             <Typo.Paragraph>
               Für eine Vereinsfeier oder einen Vortrag ohne interne Daten genügt
-              das. Für Firmenunterlagen ist ein Gratis-Konto der falsche Ort,
-              denn dort fehlt meist der Vertrag, den Sie für personenbezogene
-              Daten brauchen.
+              das. Für Firmenunterlagen ist ein Gratis-Konto der falsche Ort.
+              Verarbeitet ein Anbieter personenbezogene Daten in Ihrem Auftrag,
+              verlangt <Ext href={SRC.art28}>Art. 28 DSGVO</Ext> einen Vertrag.
+              Bei Claude gibt es ihn für Privatkonten nicht, wie der Beitrag{" "}
+              <Link href="/blog/claude-avv" className={linkClass}>
+                Claude AVV
+              </Link>{" "}
+              zeigt.
             </Typo.Paragraph>
           </div>
           <Separator />
@@ -448,8 +464,8 @@ export default function Page() {
             </Typo.H2>
             <Typo.Paragraph>
               Viele Vorlagen sind über Jahre gewachsen. Menschen kommen damit
-              zurecht, eine KI greift zum falschen Layout. Diese Vorbereitung
-              empfehlen wir, sie ist einmalige Arbeit:
+              zurecht, eine KI greift leicht zum falschen Layout. Diese
+              Vorbereitung empfehlen wir, sie ist einmalige Arbeit:
             </Typo.Paragraph>
             <Typo.List>
               <Typo.ListItem>
@@ -488,9 +504,9 @@ export default function Page() {
               Wohin gehen Ihre Folien? Vertrauliche Inhalte richtig behandeln
             </Typo.H2>
             <Typo.Paragraph>
-              Diese Frage fehlt in den meisten Anleitungen. Dabei stecken gerade
-              in Präsentationen Umsätze, Personalzahlen und Kundennamen. Am
-              Beispiel Claude für PowerPoint gibt es zwei Wege:
+              Diese Frage kommt in vielen Anleitungen zu kurz. Dabei stecken
+              gerade in Präsentationen Umsätze, Personalzahlen und Kundennamen.
+              Am Beispiel Claude für PowerPoint gibt es zwei Wege:
             </Typo.Paragraph>
             <BlogImage
               src="/blog/ki-praesentation-erstellen/datenweg.png"
@@ -503,12 +519,17 @@ export default function Page() {
               Ihr Gespräch, die gelesenen Folieninhalte und Ihre Anhänge gehen
               an Anthropic. Dort werden sie{" "}
               <Ext href={SRC.ppt}>innerhalb von 30 Tagen gelöscht</Ext>, mit
-              Ausnahmen. Eine eigene Löschfrist, die Ihre Firma mit Anthropic
+              Ausnahmen: Inhalte, die gegen die Nutzungsregeln verstoßen, kann
+              Anthropic <Ext href={SRC.retention}>bis zu 2 Jahre</Ext>{" "}
+              aufbewahren. Eine eigene Löschfrist, die Ihre Firma mit Anthropic
               eingestellt hat, übernimmt das Add-in nicht. In den
               Geschäftstarifen nutzt Anthropic Ihre Inhalte{" "}
-              <Ext href={SRC.training}>ab Werk nicht zum Training</Ext>. In den
-              Privattarifen Free, Pro und Max hängt das{" "}
+              <Ext href={SRC.training}>ab Werk nicht zum Training</Ext>. In
+              Privattarifen wie Free, Pro und Max hängt das{" "}
               <Ext href={SRC.trainingPrivat}>von Ihrer Einstellung</Ext> ab.
+              Erlauben Sie es, kann Anthropic die Daten ohne direkten
+              Personenbezug <Ext href={SRC.retentionPrivat}>bis zu 5 Jahre</Ext>{" "}
+              speichern.
             </Typo.Paragraph>
             <Typo.H3>Weg 2: über den eigenen Cloud-Zugang</Typo.H3>
             <Typo.Paragraph>
@@ -524,14 +545,16 @@ export default function Page() {
               betreibt Anthropic die Modelle selbst.
             </Typo.Paragraph>
             <Typo.Paragraph>
-              Dafür fehlen Funktionen. Über Bedrock gibt es im Add-in{" "}
+              Dafür fehlen Funktionen. Über Bedrock gibt es im Add-in unter
+              anderem{" "}
               <Ext href={SRC.m365tp}>
                 keine Websuche, keine Codeausführung und kein Diktat
               </Ext>
               . Für Folien aus eigenen Unterlagen ist das meist zu verschmerzen.
               In welcher Region die Daten verarbeitet werden, hängt bei Bedrock
-              vom gewählten Modell und Profil ab. Ein Beispiel lesen Sie im
-              Beitrag zu{" "}
+              vom gewählten Modell und Profil ab. Auch dort kann gespeichert
+              werden: Bei Claude Opus 5.6 bewahrt AWS Ein- und Ausgaben bis zu
+              30 Tage auf. Mehr dazu lesen Sie im Beitrag zu{" "}
               <Link href="/blog/claude-opus-5-6" className={linkClass}>
                 Claude Opus 5.6
               </Link>
@@ -558,8 +581,11 @@ export default function Page() {
               <Link href="/blog/claude-avv" className={linkClass}>
                 Claude AVV
               </Link>
-              . Bis dahin gilt: Namen und Zahlen durch Platzhalter ersetzen und
-              erst in PowerPoint von Hand eintragen.
+              . Bis dahin empfehlen wir: Ersetzen Sie Namen und Zahlen durch
+              Platzhalter. Tragen Sie die echten Werte erst am Schluss von Hand
+              ein und nutzen Sie das Add-in danach nicht mehr. Lässt sich der
+              Mandant trotzdem erkennen, lassen Sie die KI weg. Das ist eine
+              Einordnung, keine Rechtsberatung.
             </Typo.Paragraph>
             <Typo.Paragraph>
               Nutzen Sie Copilot mit Claude-Modellen, gelten wieder andere
@@ -675,7 +701,7 @@ export default function Page() {
                 {
                   question: "Kann Claude PowerPoint-Präsentationen erstellen?",
                   answer:
-                    "Ja, auf drei Wegen. Das Add-in arbeitet direkt in PowerPoint und nutzt Ihre Vorlage, es braucht einen Bezahltarif. Im Chat erstellt Claude in allen Tarifen eine PowerPoint-Datei zum Herunterladen. Mit Claude Slides bearbeiten Sie die Folien in Claude und exportieren sie.",
+                    "Ja, auf drei Wegen. Das Add-in arbeitet direkt in PowerPoint und nutzt Ihre Vorlage, es braucht einen Bezahltarif oder einen eigenen Cloud-Zugang der Firma. Im Chat erstellt Claude in allen Tarifen eine PowerPoint-Datei zum Herunterladen. Mit Claude Slides bearbeiten Sie die Folien in Claude und exportieren sie.",
                 },
                 {
                   question: "Wie integriert man Claude in PowerPoint?",
@@ -705,9 +731,9 @@ export default function Page() {
           <div>
             <Typo.H2 id="naechster-schritt">Nächster Schritt</Typo.H2>
             <Typo.Paragraph>
-              Bringen Sie Ihre Vorlage und eine echte Präsentation mit. Wir
-              zeigen Ihnen, was mit Claude daraus wird und welcher Datenweg zu
-              Ihnen passt.{" "}
+              Bringen Sie Ihre Vorlage und eine echte Präsentation ohne
+              vertrauliche Inhalte mit. Wir zeigen Ihnen, was mit Claude daraus
+              wird und welcher Datenweg zu Ihnen passt.{" "}
               <Link href="/contact" className={linkClass}>
                 Gespräch vereinbaren
               </Link>
