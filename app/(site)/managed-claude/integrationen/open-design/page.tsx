@@ -54,6 +54,9 @@ export default function Page() {
       ]}
       useCasesTeaser="Folien, Webseiten, Dashboards: sechs Entwürfe, die im Gespräch entstehen."
       offerTeaser="Was Open Design kostet, was wir vorher klären und wie Sie starten."
+      articles={[
+        { href: "/blog/ki-praesentation-erstellen", title: "KI-Präsentation erstellen", text: "In sechs Schritten zu Folien im Firmendesign." },
+      ]}
       faqs={[
         {
           question: "Was kann ich mit Open Design erreichen?",

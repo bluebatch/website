@@ -69,7 +69,7 @@ Veröffentlichung in `articles` der jeweiligen Seite eintragen.
 | `integrationen/lokale-mcp-server` | was-ist-mcp-server, claude-plugins | claude desktop mcp server 40, lokaler oder remote mcp server (keine Daten) |
 | `integrationen/desktop-use` | claude-cowork-bedrock-dsgvo | computer use 320, ablage aufräumen mit claude (keine Daten) |
 | `integrationen/browser-use` | noch keiner | claude in chrome 3600, browser agent 1000 (ki browser 590) |
-| `integrationen/open-design` | noch keiner | claude design 40500, ki präsentation erstellen 3600 |
+| `integrationen/open-design` | ki-praesentation-erstellen | claude design 40500 |
 
 ## Lücken: neue Seiten mit Keyword-Potenzial
 
@@ -96,6 +96,7 @@ Veröffentlichung in `articles` der jeweiligen Seite eintragen.
 - „claude desktop geräteprüfung“ (keine Daten, neues Ereignis, Stand 2026-12-29) → `/blog/claude-desktop-geraetepruefung`. Nebenkeywords: claude desktop bedrock 30, claude desktop datenschutz 10, claude desktop spyware 10. „claude desktop app“ bleibt bei `managed-claude/claude-app`, „claude datenschutz“ bei `managed-claude/datenschutz`.
 - „claude avv“ (170 im Schnitt, 480 im November, Stand 2026-12-30) → `/blog/claude-avv`. Nebenkeywords: anthropic dpa 170, claude dpa 110, anthropic avv 90 (November 210), claude auftragsverarbeitungsvertrag 20, claude av vertrag 10. „claude datenschutz“ und „claude dsgvo“ bleiben bei `managed-claude/datenschutz`.
 - „ki schulungspflicht“ (2400/15, November 2.900, Stand 2026-12-30) → `/blog/ki-schulungspflicht`. Nebenkeywords: art 4 ki vo 480/41, artikel 4 ki verordnung 110/56, ai act schulungspflicht 90, ki kompetenz pflicht 90. „ki schulung“ und „ki schulung pflicht“ bleiben bei `managed-claude/coaching`.
+- „ki präsentation erstellen“ (3600/14, November 2.400, Stand 2027-01-01) → `/blog/ki-praesentation-erstellen`. Nebenkeywords: präsentation erstellen ki 5400/14, claude powerpoint 1000/0, ki powerpoint erstellen 1300/7, präsentation mit ki erstellen 1300/14, claude präsentation erstellen 170/0. „claude design“ bleibt für den geplanten eigenen Beitrag.
 - „claude vs chatgpt“ → `/blog/claude-cowork-vs-copilot-chatgpt`.
 - „amazon bedrock“ → `/blog/amazon-bedrock`, deshalb nur „aws bedrock claude“ auf wie-es-funktioniert.
 - „mcp server erstellen“ → `integrationen/mcp-server-erstellen`.
